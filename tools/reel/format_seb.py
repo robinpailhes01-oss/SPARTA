@@ -27,8 +27,10 @@ pre_d = SH * n
 # 2) ambiance : son réel de chaque plan de séance, à sa place dans l'interview
 brs = re.findall(r'<video id="br-(\d+)" class="full" src="[^"]+" data-start="([\d.]+)" data-duration="([\d.]+)"', html)
 ai, af, lab = [], [], []
-for j, (k, st, d) in enumerate(brs):
+for (k, st, d) in brs:
     b = edl["broll"][int(k)]; st, d = float(st), float(d)
+    if "rush" not in b: continue          # plan sans son réel (photo, archive) : pas d'ambiance
+    j = len(lab)
     ai += ["-ss", str(b["de"]), "-t", str(d), "-i", b["rush"]]
     af.append(f"[{j + 1}:a]aresample=48000,aformat=channel_layouts=stereo,highpass=f=60,afade=t=in:d=0.08,afade=t=out:st={max(d - 0.15, 0)}:d=0.15,"
               f"adelay={int(st * 1000)}|{int(st * 1000)}[b{j}]")
