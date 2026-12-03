@@ -1,0 +1,121 @@
+{
+ "title": "Témoignage Nicolas — Sparta",
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "n": "rushes/nicolas/temoignage.mov"
+ },
+ "vf": {
+  "n": "fps=30,scale=1080:1920:flags=lanczos"
+ },
+ "cadres": {
+  "n": {
+   "N": {
+    "origin": "40% 33%",
+    "tight_scale": 1.22,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "morceaux": [
+  {
+   "prise": "n",
+   "in": 22.66,
+   "out": 25.5,
+   "qui": "N",
+   "cadrage": "serre",
+   "texte": "Je sortais d'une période difficile personnellement, professionnellement."
+  },
+  {
+   "prise": "n",
+   "in": 0.5,
+   "out": 3.92,
+   "qui": "N",
+   "cadrage": "large"
+  },
+  {
+   "prise": "n",
+   "in": 20.4,
+   "out": 22.66,
+   "qui": "N",
+   "cadrage": "serre",
+   "texte": "J'avais envie de me reprendre un peu en main."
+  },
+  {
+   "prise": "n",
+   "in": 35.3,
+   "out": 39.12,
+   "qui": "N",
+   "cadrage": "large",
+   "texte": "J'ai trouvé Coach Sparta qui était juste à côté de chez moi, donc ça tombait bien."
+  },
+  {
+   "prise": "n",
+   "in": 39.14,
+   "out": 45.52,
+   "qui": "N",
+   "cadrage": "serre",
+   "texte": "J'ai fait la connaissance de Marco, Akli et tous les coachs, ça s'est super bien passé, le feeling est bien passé."
+  },
+  {
+   "prise": "n",
+   "in": 46.7,
+   "out": 58.0,
+   "qui": "N",
+   "cadrage": "large",
+   "flips": [
+    51.95
+   ],
+   "texte": "J'ai pu me motiver et être motivé comme il fallait pour tenir d'abord les 3 premiers mois, avec un premier mois super difficile avec la diète, et puis après un peu de prise de masse."
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/nicolas/archive_b.mp4",
+   "de": 2.0,
+   "morceau": 4,
+   "at": 40.2,
+   "dur": 2.6
+  },
+  {
+   "src": "rushes/nicolas/archive_a.mp4",
+   "de": 1.0,
+   "morceau": 5,
+   "at": 48.0,
+   "dur": 2.4
+  },
+  {
+   "src": "rushes/nicolas/avant.mp4",
+   "de": 0.0,
+   "morceau": 5,
+   "at": 52.3,
+   "dur": 2.5
+  },
+  {
+   "src": "rushes/nicolas/apres.mp4",
+   "de": 0.0,
+   "morceau": 5,
+   "at": 54.8,
+   "dur": 3.05
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.0
+  },
+  "keywords": [
+   "période difficile",
+   "43 ans",
+   "reprendre",
+   "en main",
+   "motivé",
+   "3 premiers mois"
+  ],
+  "lumiere_segs": [
+   "m03"
+  ]
+ }
+}
