@@ -6,7 +6,7 @@
  "segments": [
   {
    "id": "m00",
-   "in": 26.12,
+   "in": 26.18,
    "out": 30.1,
    "src": "assets/fc/m00.mp4",
    "src_offset": 25.82,
@@ -17,22 +17,19 @@
   },
   {
    "id": "m01",
-   "in": 0.53,
+   "in": 4.9,
    "out": 7.95,
    "src": "assets/fc/m01.mp4",
    "src_offset": 0.23,
    "origin": "53% 30%",
    "tight_scale": 1.25,
    "wide_scale": 1.0,
-   "cadrage": "large",
-   "flips": [
-    3.8
-   ]
+   "cadrage": "large"
   },
   {
    "id": "m02",
    "in": 9.01,
-   "out": 14.99,
+   "out": 12.1,
    "src": "assets/fc/m02.mp4",
    "src_offset": 8.71,
    "origin": "53% 30%",
@@ -71,10 +68,7 @@
    "origin": "53% 30%",
    "tight_scale": 1.25,
    "wide_scale": 1.0,
-   "cadrage": "large",
-   "flips": [
-    35.6
-   ]
+   "cadrage": "large"
   }
  ],
  "broll": [],
@@ -90,16 +84,14 @@
   "logo": "assets/brand/logo_or_blanc.png",
   "dur": 2.0
  },
- "hook": {
-  "text": "Lisa, 34 ans | « On ressort | **plus léger** »",
-  "dur": 6.0,
-  "position": "bas"
- },
  "keywords": [
   "plus léger",
   "plus musclé",
   "vider la tête",
   "bonne ambiance",
   "réconfort"
+ ],
+ "lumiere_segs": [
+  "m03"
  ]
 }

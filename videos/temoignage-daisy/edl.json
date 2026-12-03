@@ -5,6 +5,17 @@
  "words": "assets/facecam.words.json",
  "segments": [
   {
+   "id": "m06",
+   "in": 41.58,
+   "out": 44.15,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 41.05,
+   "origin": "44% 30%",
+   "tight_scale": 1.45,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
    "id": "m00",
    "in": 1.38,
    "out": 8.75,
@@ -13,10 +24,7 @@
    "origin": "44% 30%",
    "tight_scale": 1.45,
    "wide_scale": 1.0,
-   "cadrage": "large",
-   "flips": [
-    5.0
-   ]
+   "cadrage": "large"
   },
   {
    "id": "m01",
@@ -31,7 +39,7 @@
   },
   {
    "id": "m02",
-   "in": 16.62,
+   "in": 16.86,
    "out": 21.0,
    "src": "assets/fc/m02.mp4",
    "src_offset": 16.32,
@@ -60,10 +68,7 @@
    "origin": "44% 30%",
    "tight_scale": 1.45,
    "wide_scale": 1.0,
-   "cadrage": "large",
-   "flips": [
-    31.4
-   ]
+   "cadrage": "large"
   },
   {
    "id": "m05",
@@ -71,17 +76,6 @@
    "out": 36.18,
    "src": "assets/fc/m05.mp4",
    "src_offset": 33.1,
-   "origin": "44% 30%",
-   "tight_scale": 1.45,
-   "wide_scale": 1.0,
-   "cadrage": "serre"
-  },
-  {
-   "id": "m06",
-   "in": 41.35,
-   "out": 44.15,
-   "src": "assets/fc/m06.mp4",
-   "src_offset": 41.05,
    "origin": "44% 30%",
    "tight_scale": 1.45,
    "wide_scale": 1.0,
@@ -97,11 +91,6 @@
  },
  "cap_style": "epure",
  "cap_max_chars": 26,
- "hook": {
-  "text": "Daisy, 52 ans | « J'ai trouvé | l'**équilibre** »",
-  "dur": 5.0,
-  "position": "bas"
- },
  "end_card": {
   "logo": "assets/brand/logo_or_blanc.png",
   "dur": 2.0
@@ -112,5 +101,8 @@
   "manger bien",
   "à la maison",
   "le sport"
+ ],
+ "lumiere_segs": [
+  "m02"
  ]
 }

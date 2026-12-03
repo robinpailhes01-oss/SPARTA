@@ -5,6 +5,17 @@
  "words": "assets/facecam.words.json",
  "segments": [
   {
+   "id": "h",
+   "in": 15.45,
+   "out": 20.5,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 11.17,
+   "origin": "50% 29%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
    "id": "m00",
    "in": 1.37,
    "out": 9.22,
@@ -13,25 +24,18 @@
    "origin": "50% 29%",
    "tight_scale": 1.6,
    "wide_scale": 1.0,
-   "cadrage": "serre",
-   "flips": [
-    5.0
-   ]
+   "cadrage": "serre"
   },
   {
    "id": "m01",
    "in": 11.47,
-   "out": 20.58,
+   "out": 14.7,
    "src": "assets/fc/m01.mp4",
    "src_offset": 11.17,
    "origin": "50% 29%",
    "tight_scale": 1.6,
    "wide_scale": 1.0,
-   "cadrage": "large",
-   "flips": [
-    14.9,
-    17.6
-   ]
+   "cadrage": "large"
   },
   {
    "id": "m02",
@@ -64,10 +68,7 @@
    "origin": "50% 29%",
    "tight_scale": 1.6,
    "wide_scale": 1.0,
-   "cadrage": "serre",
-   "flips": [
-    32.3
-   ]
+   "cadrage": "serre"
   }
  ],
  "broll": [],
@@ -83,14 +84,12 @@
   "logo": "assets/brand/logo_or_blanc.png",
   "dur": 2.0
  },
- "hook": {
-  "text": "Eline, 21 ans | **-14 kg** en 3 mois",
-  "dur": 6.5,
-  "position": "bas"
- },
  "keywords": [
   "14 kg",
   "confiance",
   "les yeux fermés"
+ ],
+ "lumiere_segs": [
+  "m01"
  ]
 }

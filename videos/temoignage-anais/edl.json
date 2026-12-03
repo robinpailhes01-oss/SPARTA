@@ -5,6 +5,17 @@
  "words": "assets/facecam.words.json",
  "segments": [
   {
+   "id": "h",
+   "in": 33.64,
+   "out": 37.28,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 21.09,
+   "origin": "61% 18%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
    "id": "m00",
    "in": 0.0,
    "out": 6.19,
@@ -17,7 +28,7 @@
   },
   {
    "id": "m01",
-   "in": 10.58,
+   "in": 10.82,
    "out": 12.93,
    "src": "assets/fc/m01.mp4",
    "src_offset": 10.28,
@@ -51,18 +62,13 @@
   {
    "id": "m04",
    "in": 21.39,
-   "out": 37.28,
+   "out": 32.85,
    "src": "assets/fc/m04.mp4",
    "src_offset": 21.09,
    "origin": "61% 18%",
    "tight_scale": 1.6,
    "wide_scale": 1.0,
-   "cadrage": "large",
-   "flips": [
-    25.0,
-    28.5,
-    33.0
-   ]
+   "cadrage": "large"
   }
  ],
  "broll": [],
@@ -78,11 +84,6 @@
   "logo": "assets/brand/logo_or_blanc.png",
   "dur": 2.0
  },
- "hook": {
-  "text": "Anaïs, 32 ans | **-10 %** | de masse grasse",
-  "dur": 6.0,
-  "position": "bas"
- },
  "keywords": [
   "perte de poids",
   "10 %",
@@ -91,5 +92,8 @@
   "cardio",
   "seule",
   "ne regrette pas"
+ ],
+ "lumiere_segs": [
+  "m01"
  ]
 }

@@ -21,7 +21,7 @@ for i, (f, o) in enumerate(pre):
 n = len(pre)
 flt.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[pv][pa0]")
 flt.append("[pa0]loudnorm=I=-18:TP=-2[pa]")
-run("ffmpeg", "-v", "error", *inp, "-filter_complex", ";".join(flt), "-map", "[pv]", "-map", "[pa]", "-c:v", "libx264", "-crf", "16",
+if n: run("ffmpeg", "-v", "error", *inp, "-filter_complex", ";".join(flt), "-map", "[pv]", "-map", "[pa]", "-c:v", "libx264", "-crf", "16",
     "-preset", "fast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-y", f"{tmp}/pre.mp4")
 pre_d = SH * n
 # 2) ambiance : son réel de chaque plan de séance, à sa place dans l'interview
@@ -42,7 +42,7 @@ run("ffmpeg", "-v", "error", "-i", image, *ai, "-filter_complex", ";".join(af), 
     "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-y", f"{tmp}/main.mp4")
 # 3) ouverture + interview, musique éventuelle, -14 LUFS
 with open(f"{tmp}/list.txt", "w") as fh:
-    fh.write(f"file '{os.path.abspath(tmp)}/pre.mp4'\nfile '{os.path.abspath(tmp)}/main.mp4'\n")
+    fh.write((f"file '{os.path.abspath(tmp)}/pre.mp4'\n" if n else "") + f"file '{os.path.abspath(tmp)}/main.mp4'\n")
 run("ffmpeg", "-v", "error", "-f", "concat", "-safe", "0", "-i", f"{tmp}/list.txt", "-c:v", "libx264", "-crf", "16", "-preset", "fast",
     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-y", f"{tmp}/cat.mp4")
 def musique_base(music, end_at, dst):
@@ -70,7 +70,12 @@ if mus_base and milieu:
     m_ = re.search(r'id="endcard" class="clip[^"]*" data-start="([\d.]+)"', html)
     tot = pre_d + float(m_[1]) + 2.0
     rel = float(opt("--milieu-db", -12))
-    run("ffmpeg", "-v", "error", "-i", mus_base, "-stream_loop", "-1", "-i", milieu, "-filter_complex",
+    if not n:   # pas d'ouverture (témoignage sans plans de séance) : musique légère dès la première image, remontée sur le logo
+        run("ffmpeg", "-v", "error", "-stream_loop", "-1", "-i", milieu, "-filter_complex",
+            f"[0:a]atrim=0:{tot},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I={-14 + rel}:TP=-4,"
+            f"volume='if(lt(t,{tot - 2.0}),1,min(1.8,1+(t-{tot - 2.0})*2))':eval=frame,afade=t=in:d=0.15,afade=t=out:st={tot - 1.2}:d=1.2[mus]",
+            "-map", "[mus]", "-y", f"{tmp}/mus.wav")
+    else: run("ffmpeg", "-v", "error", "-i", mus_base, "-stream_loop", "-1", "-i", milieu, "-filter_complex",
         # Analyse du 26/11 (Mickaël) : pas de trou après l'ouverture, lit continu ~12 dB sous la voix, remontée sur le logo.
         f"[0:a]atrim=0:{pre_d + 0.4},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume=3dB[a];"
         f"[1:a]atrim=0:{tot},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I={-14 + rel}:TP=-4[b];"
