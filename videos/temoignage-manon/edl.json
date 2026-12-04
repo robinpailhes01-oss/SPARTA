@@ -49,7 +49,24 @@
    "cadrage": "large"
   }
  ],
- "broll": [],
+ "broll": [
+  {
+   "src": "assets/broll/c00.mp4",
+   "seg": "m00",
+   "at": 4.2,
+   "dur": 1.71,
+   "offset": 0,
+   "plan": "effort"
+  },
+  {
+   "src": "assets/broll/c01.mp4",
+   "seg": "m03",
+   "at": 21.1,
+   "dur": 2.61,
+   "offset": 0,
+   "plan": "groupe"
+  }
+ ],
  "schemas": [],
  "punch": {
   "scale": 1.3,

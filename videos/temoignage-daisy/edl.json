@@ -82,7 +82,40 @@
    "cadrage": "serre"
   }
  ],
- "broll": [],
+ "broll": [
+  {
+   "src": "assets/broll/c00.mp4",
+   "seg": "m00",
+   "at": 5.78,
+   "dur": 1.68,
+   "offset": 0,
+   "plan": "salleE"
+  },
+  {
+   "src": "assets/broll/c01.mp4",
+   "seg": "m02",
+   "at": 17.86,
+   "dur": 1.68,
+   "offset": 0,
+   "plan": "accueil"
+  },
+  {
+   "src": "assets/broll/c02.mp4",
+   "seg": "m03",
+   "at": 26.1,
+   "dur": 1.38,
+   "offset": 0,
+   "plan": "sourire"
+  },
+  {
+   "src": "assets/broll/c03.mp4",
+   "seg": "m04",
+   "at": 29.95,
+   "dur": 2.08,
+   "offset": 0,
+   "plan": "materiel"
+  }
+ ],
  "schemas": [],
  "punch": {
   "scale": 1.3,

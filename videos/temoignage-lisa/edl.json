@@ -71,7 +71,32 @@
    "cadrage": "large"
   }
  ],
- "broll": [],
+ "broll": [
+  {
+   "src": "assets/broll/c00.mp4",
+   "seg": "m02",
+   "at": 9.31,
+   "dur": 1.61,
+   "offset": 0,
+   "plan": "boxe"
+  },
+  {
+   "src": "assets/broll/c01.mp4",
+   "seg": "m04",
+   "at": 21.96,
+   "dur": 2.05,
+   "offset": 0,
+   "plan": "duo"
+  },
+  {
+   "src": "assets/broll/c02.mp4",
+   "seg": "m05",
+   "at": 34.06,
+   "dur": 2.48,
+   "offset": 0,
+   "plan": "salleD"
+  }
+ ],
  "schemas": [],
  "punch": {
   "scale": 1.3,

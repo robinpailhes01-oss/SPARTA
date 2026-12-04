@@ -71,7 +71,32 @@
    "cadrage": "large"
   }
  ],
- "broll": [],
+ "broll": [
+  {
+   "src": "assets/broll/c00.mp4",
+   "seg": "m00",
+   "at": 3.5,
+   "dur": 2.34,
+   "offset": 0,
+   "plan": "machines"
+  },
+  {
+   "src": "assets/broll/c01.mp4",
+   "seg": "m02",
+   "at": 14.33,
+   "dur": 1.75,
+   "offset": 0,
+   "plan": "bilan"
+  },
+  {
+   "src": "assets/broll/c02.mp4",
+   "seg": "m04",
+   "at": 25.89,
+   "dur": 2.08,
+   "offset": 0,
+   "plan": "boxe2"
+  }
+ ],
  "schemas": [],
  "punch": {
   "scale": 1.3,
