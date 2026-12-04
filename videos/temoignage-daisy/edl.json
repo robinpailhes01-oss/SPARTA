@@ -137,5 +137,33 @@
  ],
  "lumiere_segs": [
   "m02"
- ]
+ ],
+ "preroll": [
+  [
+   "rushes/coaching/action1.mp4",
+   38.4,
+   0.5
+  ],
+  [
+   "rushes/coaching/action1.mp4",
+   32.4,
+   0.3
+  ],
+  [
+   "rushes/coaching/action1.mp4",
+   18.6,
+   0.5
+  ],
+  [
+   "rushes/coaching/action1.mp4",
+   19.7,
+   0.75
+  ],
+  [
+   "rushes/coaching/action1.mp4",
+   23.3,
+   0.42
+  ]
+ ],
+ "preroll_muet": true
 }

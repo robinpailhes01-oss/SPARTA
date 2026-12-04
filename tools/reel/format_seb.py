@@ -14,13 +14,15 @@ pre = edl.get("preroll") or []
 nb = ",hue=s=0,eq=contrast=1.06" if edl.get("noir_blanc") else ""
 # 1) ouverture
 inp, flt = [], []
-for i, (f, o) in enumerate(pre):
+muet = ",volume=0" if edl.get("preroll_muet") else ""      # plans tirés d'un film déjà monté : on coupe sa musique
+for i, p_ in enumerate(pre):
+    f, o = p_[0], p_[1]; cx = p_[2] if len(p_) > 2 else 0.5      # cx : centre horizontal du recadrage (plans horizontaux)
     inp += ["-ss", str(o), "-t", str(SH), "-i", f]
-    flt.append(f"[{i}:v]fps=30,scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1{nb},trim=0:{SH},setpts=PTS-STARTPTS[v{i}]")
-    flt.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{SH},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,afade=t=out:st={SH-0.03}:d=0.03[a{i}]")
+    flt.append(f"[{i}:v]fps=30,scale=1080:1920:force_original_aspect_ratio=increase:flags=lanczos,crop=1080:1920:'min(max(iw*{cx}-540,0),iw-1080)':0,setsar=1{nb},trim=0:{SH},setpts=PTS-STARTPTS[v{i}]")
+    flt.append(f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{SH},asetpts=PTS-STARTPTS{muet},afade=t=in:d=0.02,afade=t=out:st={SH-0.03}:d=0.03[a{i}]")
 n = len(pre)
 flt.append("".join(f"[v{i}][a{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=1[pv][pa0]")
-flt.append("[pa0]loudnorm=I=-18:TP=-2[pa]")
+flt.append("[pa0]anull[pa]" if muet else "[pa0]loudnorm=I=-18:TP=-2[pa]")
 if n: run("ffmpeg", "-v", "error", *inp, "-filter_complex", ";".join(flt), "-map", "[pv]", "-map", "[pa]", "-c:v", "libx264", "-crf", "16",
     "-preset", "fast", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-y", f"{tmp}/pre.mp4")
 pre_d = SH * n
