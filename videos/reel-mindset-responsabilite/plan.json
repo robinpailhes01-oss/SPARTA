@@ -1,0 +1,155 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "t": "rushes/interventions/mindset.mov",
+  "w": "rushes/interventions/mindset.mov"
+ },
+ "vf": {
+  "t": "crop=1080:1920:860:500,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "t": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "66% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "La limite du coaching — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "t",
+   "in": 332.45,
+   "out": 336.95,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    335.8
+   ],
+   "texte": "Si tu ne mets pas des actions en place, je ne peux plus rien faire pour toi. Ça, c'est la limite de ton coaching."
+  },
+  {
+   "prise": "w",
+   "in": 347.1,
+   "out": 349.5,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 349.9,
+   "out": 355.1,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 362.4,
+   "out": 370.4,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    365.0,
+    369.2
+   ],
+   "texte": "Mais si tu veux atteindre ton objectif, ton point de blocage, il est là. Si tu n'es pas prêt à faire ce qu'il faut pour péter le point de blocage pour qu'on avance, moi, je suis limité dans mon rôle de coach."
+  },
+  {
+   "prise": "w",
+   "in": 409.4,
+   "out": 413.0,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 413.8,
+   "out": 416.6,
+   "qui": "L",
+   "cadrage": "serre"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "vs",
+   "morceau": 2,
+   "at": 350.0,
+   "dur": 5.0,
+   "titre": "TU PRENDS LA RESPONSABILITÉ",
+   "gauche": {
+    "icone": "hausse",
+    "titre": "De changer",
+    "lignes": [
+     "tu agis"
+    ]
+   },
+   "droite": {
+    "icone": "cadenas",
+    "titre": "De rester",
+    "lignes": [
+     "tu l'acceptes"
+    ]
+   },
+   "accent": "g",
+   "temps": [
+    350.2,
+    353.1
+   ]
+  },
+  {
+   "type": "flow",
+   "morceau": 5,
+   "at": 413.85,
+   "dur": 3.2,
+   "etapes": [
+    [
+     "Conscientiser"
+    ],
+    [
+     "Être prêt"
+    ],
+    [
+     "Passer à l'action"
+    ]
+   ],
+   "temps": [
+    414.6,
+    415.4,
+    416.0
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  },
+  "keywords": [
+   "actions en place",
+   "la limite",
+   "passes pas à l'action",
+   "la responsabilité",
+   "point de blocage",
+   "limité",
+   "transformer",
+   "conscientiser",
+   "être prêt",
+   "passer à l'action"
+  ]
+ }
+}

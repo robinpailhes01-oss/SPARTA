@@ -1,0 +1,127 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "t": "rushes/interventions/mindset.mov",
+  "w": "rushes/interventions/mindset.mov"
+ },
+ "vf": {
+  "t": "crop=1080:1920:860:500,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "t": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "66% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Le penseur et celui qui fait — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "t",
+   "in": 420.6,
+   "out": 429.65,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    424.2,
+    427.0
+   ],
+   "texte": "Entre le penseur et celui qui fait. Dans tous les cas, le penseur, il reste au stade de la pensée parce qu'il a un point de blocage. Une peur, une croyance limitante ou un point de blocage."
+  },
+  {
+   "prise": "w",
+   "in": 429.85,
+   "out": 436.55,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    431.5
+   ]
+  },
+  {
+   "prise": "t",
+   "in": 446.4,
+   "out": 449.8,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 450.0,
+   "out": 457.3,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    452.6
+   ]
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "icones",
+   "morceau": 3,
+   "at": 450.05,
+   "dur": 7.2,
+   "titre": "LES QUESTIONS À SE POSER",
+   "items": [
+    {
+     "icone": "cadenas",
+     "texte": "Qu'est-ce qui me bloque ?"
+    },
+    {
+     "icone": "eclair",
+     "texte": "Pourquoi je n'agis pas ?"
+    },
+    {
+     "icone": "horloge",
+     "texte": "Pourquoi je procrastine ?"
+    },
+    {
+     "icone": "calendrier",
+     "texte": "Pourquoi je remets à demain ?"
+    }
+   ],
+   "colonnes": 2,
+   "temps": [
+    450.2,
+    451.7,
+    453.0,
+    453.9
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  },
+  "keywords": [
+   "le penseur",
+   "celui qui fait",
+   "la pensée",
+   "une peur",
+   "croyance limitante",
+   "j'en ai aussi",
+   "un truc à travailler",
+   "me bloque",
+   "procrastine",
+   "lendemain"
+  ]
+ }
+}

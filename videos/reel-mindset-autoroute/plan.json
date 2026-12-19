@@ -1,0 +1,148 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "t": "rushes/interventions/mindset.mov",
+  "w": "rushes/interventions/mindset.mov"
+ },
+ "vf": {
+  "t": "crop=1080:1920:860:500,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "t": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "66% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Marché saturé ? Non — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "t",
+   "in": 728.35,
+   "out": 732.25,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    730.4
+   ]
+  },
+  {
+   "prise": "w",
+   "in": 678.5,
+   "out": 682.4,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    680.9
+   ]
+  },
+  {
+   "prise": "t",
+   "in": 682.6,
+   "out": 683.7,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 684.4,
+   "out": 688.4,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    687.5
+   ],
+   "texte": "Donc même si la première année, ces personnes te passent un peu devant, fais confiance au temps."
+  },
+  {
+   "prise": "w",
+   "in": 688.6,
+   "out": 691.95,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 719.3,
+   "out": 726.8,
+   "qui": "L",
+   "cadrage": "serre",
+   "texte": "Il y en a qui s'accrochent six mois, mais ils vont s'accrocher six mois. Ceux qui vont s'accrocher un an, deux ans, trois ans, ils vont mettre tout le monde à l'amende _ au bout d'un an. Et après, tu as trois ans d'avance sur les nouveaux."
+  },
+  {
+   "prise": "t",
+   "in": 734.9,
+   "out": 738.8,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    737.6
+   ]
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "timeline",
+   "morceau": 5,
+   "at": 719.4,
+   "dur": 7.3,
+   "titre": "CEUX QUI S'ACCROCHENT",
+   "etapes": [
+    {
+     "icone": "horloge",
+     "titre": "6 mois",
+     "texte": "beaucoup s'arrêtent là"
+    },
+    {
+     "icone": "calendrier",
+     "titre": "1, 2, 3 ans",
+     "texte": "ceux qui tiennent"
+    },
+    {
+     "icone": "hausse",
+     "titre": "3 ans d'avance",
+     "texte": "sur les nouveaux"
+    }
+   ],
+   "temps": [
+    719.6,
+    721.6,
+    725.5
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  },
+  "keywords": [
+   "saturé",
+   "autoroute",
+   "ne lâche rien",
+   "marathon",
+   "sprint",
+   "confiance au temps",
+   "l'attitude",
+   "tu te relèves",
+   "3 ans d'avance",
+   "besoin de coachs"
+  ]
+ }
+}

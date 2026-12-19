@@ -1,0 +1,122 @@
+{
+ "title": "Le penseur et celui qui fait — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 420.6,
+   "out": 429.65,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 420.3,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    424.2,
+    427.0
+   ]
+  },
+  {
+   "id": "m01",
+   "in": 1429.85,
+   "out": 1436.55,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 1429.55,
+   "origin": "66% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    1431.5
+   ]
+  },
+  {
+   "id": "m02",
+   "in": 446.4,
+   "out": 449.8,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 446.1,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m03",
+   "in": 450.0,
+   "out": 457.3,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 449.7,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    452.6
+   ]
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "icones",
+   "at": 450.05,
+   "dur": 7.2,
+   "titre": "LES QUESTIONS À SE POSER",
+   "items": [
+    {
+     "icone": "cadenas",
+     "texte": "Qu'est-ce qui me bloque ?"
+    },
+    {
+     "icone": "eclair",
+     "texte": "Pourquoi je n'agis pas ?"
+    },
+    {
+     "icone": "horloge",
+     "texte": "Pourquoi je procrastine ?"
+    },
+    {
+     "icone": "calendrier",
+     "texte": "Pourquoi je remets à demain ?"
+    }
+   ],
+   "colonnes": 2,
+   "temps": [
+    450.2,
+    451.7,
+    453.0,
+    453.9
+   ],
+   "seg": "m03"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ },
+ "keywords": [
+  "le penseur",
+  "celui qui fait",
+  "la pensée",
+  "une peur",
+  "croyance limitante",
+  "j'en ai aussi",
+  "un truc à travailler",
+  "me bloque",
+  "procrastine",
+  "lendemain"
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "title": "Marché saturé ? Non — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 728.35,
+   "out": 732.25,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 728.05,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    730.4
+   ]
+  },
+  {
+   "id": "m01",
+   "in": 1678.5,
+   "out": 1682.4,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 1678.2,
+   "origin": "66% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    1680.9
+   ]
+  },
+  {
+   "id": "m02",
+   "in": 682.6,
+   "out": 683.7,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 682.3,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m03",
+   "in": 684.4,
+   "out": 688.4,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 684.1,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    687.5
+   ]
+  },
+  {
+   "id": "m04",
+   "in": 1688.6,
+   "out": 1691.95,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 1688.3,
+   "origin": "66% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m05",
+   "in": 719.3,
+   "out": 726.8,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 719.0,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m06",
+   "in": 734.9,
+   "out": 738.8,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 734.6,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    737.6
+   ]
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "timeline",
+   "at": 719.4,
+   "dur": 7.3,
+   "titre": "CEUX QUI S'ACCROCHENT",
+   "etapes": [
+    {
+     "icone": "horloge",
+     "titre": "6 mois",
+     "texte": "beaucoup s'arrêtent là"
+    },
+    {
+     "icone": "calendrier",
+     "titre": "1, 2, 3 ans",
+     "texte": "ceux qui tiennent"
+    },
+    {
+     "icone": "hausse",
+     "titre": "3 ans d'avance",
+     "texte": "sur les nouveaux"
+    }
+   ],
+   "temps": [
+    719.6,
+    721.6,
+    725.5
+   ],
+   "seg": "m05"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ },
+ "keywords": [
+  "saturé",
+  "autoroute",
+  "ne lâche rien",
+  "marathon",
+  "sprint",
+  "confiance au temps",
+  "l'attitude",
+  "tu te relèves",
+  "3 ans d'avance",
+  "besoin de coachs"
+ ]
+}
