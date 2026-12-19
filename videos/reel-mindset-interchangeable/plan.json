@@ -1,0 +1,160 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "t": "rushes/interventions/mindset.mov",
+  "w": "rushes/interventions/mindset.mov"
+ },
+ "vf": {
+  "t": "crop=1080:1920:720:500,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "t": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "62% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "T'es interchangeable — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "t",
+   "in": 922.9,
+   "out": 929.45,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    926.75
+   ]
+  },
+  {
+   "prise": "w",
+   "in": 937.5,
+   "out": 938.8,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "w",
+   "in": 944.3,
+   "out": 945.95,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 953.4,
+   "out": 956.95,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "w",
+   "in": 1091.9,
+   "out": 1098.85,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    1095.0
+   ]
+  },
+  {
+   "prise": "t",
+   "in": 1105.4,
+   "out": 1110.6,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1109.1
+   ]
+  },
+  {
+   "prise": "t",
+   "in": 1080.25,
+   "out": 1090.3,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1086.5
+   ],
+   "texte": "Le coach qui arrive à avoir une boîte à outils étoffée pour arriver à péter ses blocages, il va arriver à faire passer à l'action à ses clients. Et là, il va faire toute la différence."
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/coaching/action1.mp4",
+   "de": 24.0,
+   "vf": "crop=608:1080:848:0,",
+   "morceau": 5,
+   "at": 1106.45,
+   "dur": 1.5
+  },
+  {
+   "src": "rushes/coaching/smallgroup.mp4",
+   "de": 12.0,
+   "vf": "crop=608:1080:656:0,",
+   "morceau": 6,
+   "at": 1086.6,
+   "dur": 1.8
+  }
+ ],
+ "schemas": [
+  {
+   "type": "vs",
+   "morceau": 3,
+   "at": 953.5,
+   "dur": 3.4,
+   "titre": "CE QU'ON VIENT CHERCHER",
+   "gauche": {
+    "icone": "livre",
+    "titre": "L'info",
+    "lignes": [
+     "dispo partout"
+    ]
+   },
+   "droite": {
+    "icone": "perso",
+    "titre": "Le coach",
+    "lignes": [
+     "qui accompagne"
+    ]
+   },
+   "accent": "d",
+   "temps": [
+    953.6,
+    954.0
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  },
+  "keywords": [
+   "interchangeable",
+   "légumes",
+   "Internet",
+   "accompagné",
+   "la différence",
+   "inventé la poudre",
+   "boîte à outils",
+   "passer à l'action",
+   "toute la différence"
+  ]
+ }
+}

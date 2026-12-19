@@ -1,0 +1,212 @@
+{
+ "title": "C'est le coach — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 1349.7,
+   "out": 1352.95,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 1349.4,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    1352.3
+   ]
+  },
+  {
+   "id": "m01",
+   "in": 2333.5,
+   "out": 2335.3,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 2333.2,
+   "origin": "62% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m02",
+   "in": 1335.9,
+   "out": 1338.45,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 1335.6,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m03",
+   "in": 2340.0,
+   "out": 2343.1,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 2339.7,
+   "origin": "62% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    2341.9
+   ]
+  },
+  {
+   "id": "m04",
+   "in": 1345.8,
+   "out": 1349.15,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 1345.5,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    1347.3
+   ]
+  },
+  {
+   "id": "m05",
+   "in": 2354.25,
+   "out": 2357.85,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 2353.95,
+   "origin": "62% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m06",
+   "in": 1359.4,
+   "out": 1364.95,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 1359.1,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    1363.4
+   ]
+  },
+  {
+   "id": "m07",
+   "in": 1368.5,
+   "out": 1369.95,
+   "src": "assets/fc/m07.mp4",
+   "src_offset": 1368.2,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m08",
+   "in": 1371.45,
+   "out": 1373.75,
+   "src": "assets/fc/m08.mp4",
+   "src_offset": 1371.15,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m09",
+   "in": 1378.7,
+   "out": 1382.85,
+   "src": "assets/fc/m09.mp4",
+   "src_offset": 1378.4,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m10",
+   "in": 2383.3,
+   "out": 2385.9,
+   "src": "assets/fc/m10.mp4",
+   "src_offset": 2383.0,
+   "origin": "62% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  }
+ ],
+ "broll": [
+  {
+   "src": "assets/broll/b00.mp4",
+   "seg": "m01",
+   "at": 2334.0,
+   "dur": 1.2,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b01.mp4",
+   "seg": "m10",
+   "at": 2384.1,
+   "dur": 1.6,
+   "offset": 0
+  }
+ ],
+ "schemas": [
+  {
+   "type": "icones",
+   "at": 1378.8,
+   "dur": 4.0,
+   "titre": "CE QUI ACTIVE UN CLIENT",
+   "items": [
+    {
+     "icone": "coeur",
+     "texte": "L'émotion"
+    },
+    {
+     "icone": "livre",
+     "texte": "La boîte à outils"
+    },
+    {
+     "icone": "bulle",
+     "texte": "Le tact"
+    }
+   ],
+   "colonnes": 3,
+   "temps": [
+    1378.9,
+    1380.0,
+    1381.4
+   ],
+   "seg": "m09"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ },
+ "keywords": [
+  "C'est le coach",
+  "méthode Sparta",
+  "la même",
+  "même profil",
+  "respect de la méthode",
+  "engagement",
+  "perd les gens",
+  "l'émotion",
+  "boîte à outils",
+  "tact",
+  "communication"
+ ]
+}

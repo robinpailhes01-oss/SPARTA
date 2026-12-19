@@ -1,0 +1,194 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "t": "rushes/interventions/mindset.mov",
+  "w": "rushes/interventions/mindset.mov"
+ },
+ "vf": {
+  "t": "crop=1080:1920:720:500,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "t": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "62% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "C'est le coach — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "t",
+   "in": 1349.7,
+   "out": 1352.95,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1352.3
+   ]
+  },
+  {
+   "prise": "w",
+   "in": 1333.5,
+   "out": 1335.3,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "La méthode Sparta est la même pour tous les coachs."
+  },
+  {
+   "prise": "t",
+   "in": 1335.9,
+   "out": 1338.45,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "w",
+   "in": 1340.0,
+   "out": 1343.1,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    1341.9
+   ],
+   "texte": "Avec le même profil ? D'autres coachs n'y arrivent pas."
+  },
+  {
+   "prise": "t",
+   "in": 1345.8,
+   "out": 1349.15,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1347.3
+   ]
+  },
+  {
+   "prise": "w",
+   "in": 1354.25,
+   "out": 1357.85,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 1359.4,
+   "out": 1364.95,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1363.4
+   ]
+  },
+  {
+   "prise": "t",
+   "in": 1368.5,
+   "out": 1369.95,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Il perd les gens, ils ne sont plus activés."
+  },
+  {
+   "prise": "t",
+   "in": 1371.45,
+   "out": 1373.75,
+   "qui": "L",
+   "cadrage": "serre",
+   "texte": "Parce qu'il n'arrive pas à taper dans l'émotion."
+  },
+  {
+   "prise": "t",
+   "in": 1378.7,
+   "out": 1382.85,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "w",
+   "in": 1383.3,
+   "out": 1385.9,
+   "qui": "L",
+   "cadrage": "serre"
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/coaching/action1.mp4",
+   "de": 13.0,
+   "vf": "crop=608:1080:656:0,",
+   "morceau": 1,
+   "at": 1334.0,
+   "dur": 1.2
+  },
+  {
+   "src": "rushes/coaching/smallgroup.mp4",
+   "de": 18.0,
+   "vf": "crop=608:1080:560:0,",
+   "morceau": 10,
+   "at": 1384.1,
+   "dur": 1.6
+  }
+ ],
+ "schemas": [
+  {
+   "type": "icones",
+   "morceau": 9,
+   "at": 1378.8,
+   "dur": 4.0,
+   "titre": "CE QUI ACTIVE UN CLIENT",
+   "items": [
+    {
+     "icone": "coeur",
+     "texte": "L'émotion"
+    },
+    {
+     "icone": "livre",
+     "texte": "La boîte à outils"
+    },
+    {
+     "icone": "bulle",
+     "texte": "Le tact"
+    }
+   ],
+   "colonnes": 3,
+   "temps": [
+    1378.9,
+    1380.0,
+    1381.4
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  },
+  "keywords": [
+   "C'est le coach",
+   "méthode Sparta",
+   "la même",
+   "même profil",
+   "respect de la méthode",
+   "engagement",
+   "perd les gens",
+   "l'émotion",
+   "boîte à outils",
+   "tact",
+   "communication"
+  ]
+ }
+}
