@@ -34,3 +34,11 @@ for nom, fx in F.items():
     for i, t in fx.get("texte", {}).items(): p["morceaux"][i]["texte"] = t
     for i, a in fx.get("in", {}).items(): p["morceaux"][i]["in"] = a
     json.dump(p, open(f, "w"), ensure_ascii=False, indent=1)
+
+# Cadrages : en plan serré, la tête de Lucas sortait du cadre à droite (hook « technique » et « IA ») → plan large.
+CAD = {"reel-dec-technique": {0: "large", 1: "serre", 2: "large", 4: "serre", 5: "large"},
+       "reel-dec-ia": {0: "large", 1: "serre"}}
+for nom, c in CAD.items():
+    f = f"videos/{nom}/plan.json"; p = json.load(open(f))
+    for i, v in c.items(): p["morceaux"][i]["cadrage"] = v
+    json.dump(p, open(f, "w"), ensure_ascii=False, indent=1)

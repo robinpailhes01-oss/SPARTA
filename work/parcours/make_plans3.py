@@ -23,3 +23,9 @@ reel("reel-parcours-jamais-de-zero", "On ne repart jamais de zéro", [
                       {"icone": "cible", "titre": "Moyen terme · 1-3 ans", "texte": "se spécialiser"},
                       {"icone": "societe", "titre": "Long terme · 3 ans et +", "texte": "entreprendre"}],
            "temps": [2712.3, 2714.0, 2715.6]}])
+
+# Correction : whisper entendait « obtenir un carton » au lieu de « carte pro ».
+import json as _j
+_f = "videos/reel-parcours-jamais-de-zero/plan.json"; _p = _j.load(open(_f))
+_p["morceaux"][3]["texte"] = "Court terme, de 0 à 12 mois, sécurisé, consolidé : valider son CQP, obtenir sa carte pro."
+_j.dump(_p, open(_f, "w"), ensure_ascii=False, indent=1)

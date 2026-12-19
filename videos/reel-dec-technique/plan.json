@@ -50,7 +50,7 @@
    "in": 2777.32,
    "out": 2783.26,
    "qui": "L",
-   "cadrage": "serre",
+   "cadrage": "large",
    "flips": [
     2780.4
    ],
@@ -61,7 +61,7 @@
    "in": 2804.9,
    "out": 2808.48,
    "qui": "L",
-   "cadrage": "large",
+   "cadrage": "serre",
    "texte": "Et au début, les coachs, quand ils passent un CQP ou un BP, ils ont du mal à avoir des résultats sur leurs clients."
   },
   {
@@ -69,7 +69,7 @@
    "in": 2811.32,
    "out": 2815.98,
    "qui": "L",
-   "cadrage": "serre",
+   "cadrage": "large",
    "texte": "Ils sont trop sur la technique, la technique, la technique, la technique. Ils se forment trop sur la technique."
   },
   {
@@ -85,7 +85,7 @@
    "in": 2821.22,
    "out": 2825.0,
    "qui": "L",
-   "cadrage": "large",
+   "cadrage": "serre",
    "texte": "Il y a des coachs qui cartonnent, ils font même pas faire de soulevé de terre à leurs clients."
   },
   {
@@ -93,7 +93,7 @@
    "in": 2828.46,
    "out": 2830.18,
    "qui": "L",
-   "cadrage": "serre",
+   "cadrage": "large",
    "texte": "Le soulevé de terre, il est parfait, mais il ne gagne pas d'argent."
   }
  ],

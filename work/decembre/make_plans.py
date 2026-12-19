@@ -50,7 +50,7 @@ reel("reel-dec-diplome", "Le diplôme ne te donnera pas de clients", [
      "se spécialiser", "vous différencie", "vivre du métier", "attirer", "fidéliser"],
  schemas=[{"type": "checks", "morceau": 0, "at": 43.7, "dur": 3.0, "titre": "LE DIPLÔME TE DONNE",   # Lucas est de dos
            "lignes": [["Le droit d'exercer", True], ["Des clients", False]], "temps": [44.2, 45.4], "verdicts": [44.8, 46.3]},
-          {"type": "flow", "morceau": 5, "at": 161.5, "dur": 3.7, "titre": "POUR VIVRE DU MÉTIER",
+          {"type": "flow", "morceau": 5, "at": 161.5, "dur": 4.2, "titre": "POUR VIVRE DU MÉTIER",
            "etapes": [["Attirer"], ["Signer"], ["Transformer"], ["Fidéliser"]], "temps": [163.6, 164.0, 164.4, 164.8]}])
 
 # D6 — mêmes outils, mêmes programmes : c'est l'énergie du coach qui remplit le planning.

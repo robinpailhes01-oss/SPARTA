@@ -1,0 +1,161 @@
+{
+ "title": "J'ai perdu le sens — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 1856.02,
+   "out": 1857.94,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 1855.72,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m01",
+   "in": 1862.98,
+   "out": 1863.8,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 1862.68,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m02",
+   "in": 1871.68,
+   "out": 1876.34,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 1871.38,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m03",
+   "in": 1879.08,
+   "out": 1880.86,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 1878.78,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m04",
+   "in": 1888.84,
+   "out": 1891.36,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 1888.54,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m05",
+   "in": 1891.96,
+   "out": 1892.8,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 1891.66,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m06",
+   "in": 1894.18,
+   "out": 1897.44,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 1893.88,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m07",
+   "in": 1920.7,
+   "out": 1926.5,
+   "src": "assets/fc/m07.mp4",
+   "src_offset": 1920.4,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    1923.4
+   ]
+  },
+  {
+   "id": "m08",
+   "in": 1929.54,
+   "out": 1932.24,
+   "src": "assets/fc/m08.mp4",
+   "src_offset": 1929.24,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "flow",
+   "at": 1871.7,
+   "dur": 4.6,
+   "titre": "J'AVAIS TOUT MIS EN PLACE",
+   "etapes": [
+    [
+     "Tunnels de vente"
+    ],
+    [
+     "Webconférences"
+    ],
+    [
+     "E-books gratuits"
+    ]
+   ],
+   "temps": [
+    1872.7,
+    1873.6,
+    1874.8
+   ],
+   "seg": "m02"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "keywords": [
+  "coaching en ligne",
+  "perdu du sens",
+  "tunnels de vente",
+  "leads",
+  "aligné",
+  "plus de vie",
+  "ordinateur",
+  "contact humain",
+  "l'échange",
+  "mieux dans ma peau"
+ ],
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ }
+}

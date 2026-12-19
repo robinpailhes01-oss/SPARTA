@@ -1,0 +1,158 @@
+{
+ "title": "C'est toi qu'ils viennent voir — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 1351.36,
+   "out": 1353.92,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 1351.06,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m01",
+   "in": 1356.46,
+   "out": 1365.54,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 1356.16,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    1360.5
+   ]
+  },
+  {
+   "id": "m02",
+   "in": 1368.24,
+   "out": 1374.34,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 1367.94,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    1371.6
+   ]
+  },
+  {
+   "id": "m03",
+   "in": 1382.38,
+   "out": 1386.28,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 1382.08,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m04",
+   "in": 1387.46,
+   "out": 1393.94,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 1387.16,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m05",
+   "in": 1421.4,
+   "out": 1423.92,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 1421.1,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m06",
+   "in": 1430.57,
+   "out": 1432.89,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 1430.27,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "checks",
+   "at": 1382.4,
+   "dur": 3.9,
+   "titre": "TOUT EST PAREIL",
+   "lignes": [
+    [
+     "Même protocole",
+     true
+    ],
+    [
+     "Mêmes applis",
+     true
+    ],
+    [
+     "Même cadre",
+     true
+    ],
+    [
+     "Mêmes machines",
+     true
+    ]
+   ],
+   "temps": [
+    1382.6,
+    1383.3,
+    1384.7,
+    1385.3
+   ],
+   "verdicts": [
+    1382.9,
+    1383.6,
+    1385.0,
+    1385.6
+   ],
+   "seg": "m03"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "keywords": [
+  "la différence",
+  "votre énergie",
+  "pas pareil",
+  "mêmes outils",
+  "mêmes programmes",
+  "l'énergie du coach",
+  "pleins à craquer",
+  "énergétique",
+  "cette personne",
+  "te former",
+  "confiance",
+  "ton énergie"
+ ],
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ }
+}
