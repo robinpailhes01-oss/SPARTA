@@ -1,0 +1,165 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "d": "rushes/interventions/decembre.mov",
+  "c": "rushes/interventions/decembre.mov",
+  "g": "rushes/interventions/decembre.mov",
+  "w": "rushes/interventions/decembre.mov"
+ },
+ "vf": {
+  "d": "crop=1080:1920:1080:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=1080:1920:270:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "g": "crop=1080:1920:0:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "d": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "45% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "g": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.0,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Seul, ça ne marche pas — Sparta Coaching",
+ "morceaux": [
+  {
+   "prise": "d",
+   "in": 1490.77,
+   "out": 1493.55,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "d",
+   "in": 1495.4,
+   "out": 1496.19,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "d",
+   "in": 1498.97,
+   "out": 1501.47,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "d",
+   "in": 1502.99,
+   "out": 1513.55,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    1509.2
+   ]
+  },
+  {
+   "prise": "d",
+   "in": 1514.47,
+   "out": 1515.97,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "d",
+   "in": 1525.99,
+   "out": 1534.23,
+   "qui": "L",
+   "cadrage": "large"
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/coaching/smallgroup.mp4",
+   "de": 12.0,
+   "vf": "crop=608:1080:656:0,",
+   "morceau": 3,
+   "at": 1507.4,
+   "dur": 1.6
+  }
+ ],
+ "schemas": [
+  {
+   "type": "checks",
+   "morceau": 5,
+   "at": 1526.0,
+   "dur": 6.5,
+   "titre": "SEUL, ÇA NE MARCHE PAS",
+   "lignes": [
+    [
+     "La salle",
+     false
+    ],
+    [
+     "Les applis",
+     false
+    ],
+    [
+     "Les régimes",
+     false
+    ],
+    [
+     "Être guidé",
+     true
+    ]
+   ],
+   "temps": [
+    1526.2,
+    1526.9,
+    1527.5,
+    1530.3
+   ],
+   "verdicts": [
+    1528.7,
+    1528.8,
+    1528.9,
+    1532.0
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "perdre du poids",
+   "salle de sport",
+   "ne fonctionne pas",
+   "déjà appris",
+   "des coachs",
+   "disciplinés",
+   "ne marche pas",
+   "structuré",
+   "accompagné",
+   "qui te guide"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "RÉSERVEZ VOTRE **BILAN FORME OFFERT**"
+  }
+ }
+}

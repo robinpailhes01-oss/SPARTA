@@ -1,0 +1,121 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "d": "rushes/interventions/decembre.mov",
+  "c": "rushes/interventions/decembre.mov",
+  "g": "rushes/interventions/decembre.mov",
+  "w": "rushes/interventions/decembre.mov"
+ },
+ "vf": {
+  "d": "crop=1080:1920:1080:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=1080:1920:270:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "g": "crop=1080:1920:0:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "d": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "45% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "g": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.0,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "L'IA ne remplacera jamais un coach — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "d",
+   "in": 2166.36,
+   "out": 2169.36,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "d",
+   "in": 2169.48,
+   "out": 2171.32,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "d",
+   "in": 2178.6,
+   "out": 2186.8,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    2183.1
+   ]
+  },
+  {
+   "prise": "d",
+   "in": 2186.94,
+   "out": 2192.48,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Une structure physique, il y a moins de possibilités de créneaux, il y a moins de possibilités financières, mais par contre, c'est beaucoup plus sûr."
+  },
+  {
+   "prise": "d",
+   "in": 2398.43,
+   "out": 2400.35,
+   "qui": "L",
+   "cadrage": "serre"
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/coaching/action1.mp4",
+   "de": 28.0,
+   "vf": "crop=608:1080:656:0,",
+   "morceau": 2,
+   "at": 2181.1,
+   "dur": 1.8
+  }
+ ],
+ "schemas": [],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "métier d'avenir",
+   "l'IA",
+   "présence humaine",
+   "accompagnement",
+   "l'écoute",
+   "15 ans",
+   "décompresser",
+   "coaching privé",
+   "plus sûr",
+   "irremplaçable"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

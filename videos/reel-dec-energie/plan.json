@@ -1,0 +1,169 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "d": "rushes/interventions/decembre.mov",
+  "c": "rushes/interventions/decembre.mov",
+  "g": "rushes/interventions/decembre.mov",
+  "w": "rushes/interventions/decembre.mov"
+ },
+ "vf": {
+  "d": "crop=1080:1920:1080:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=1080:1920:270:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "g": "crop=1080:1920:0:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "d": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "45% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "g": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.0,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "C'est toi qu'ils viennent voir — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "d",
+   "in": 1351.36,
+   "out": 1353.92,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "d",
+   "in": 1356.46,
+   "out": 1365.54,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    1360.5
+   ]
+  },
+  {
+   "prise": "d",
+   "in": 1368.24,
+   "out": 1374.34,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1371.6
+   ]
+  },
+  {
+   "prise": "d",
+   "in": 1382.38,
+   "out": 1386.28,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "d",
+   "in": 1387.46,
+   "out": 1393.94,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "d",
+   "in": 1421.4,
+   "out": 1423.92,
+   "qui": "L",
+   "cadrage": "serre",
+   "texte": "Continuer de te former, continuer de prendre confiance en toi."
+  },
+  {
+   "prise": "d",
+   "in": 1430.57,
+   "out": 1432.89,
+   "qui": "L",
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "checks",
+   "morceau": 3,
+   "at": 1382.4,
+   "dur": 3.9,
+   "titre": "TOUT EST PAREIL",
+   "lignes": [
+    [
+     "Même protocole",
+     true
+    ],
+    [
+     "Mêmes applis",
+     true
+    ],
+    [
+     "Même cadre",
+     true
+    ],
+    [
+     "Mêmes machines",
+     true
+    ]
+   ],
+   "temps": [
+    1382.6,
+    1383.3,
+    1384.7,
+    1385.3
+   ],
+   "verdicts": [
+    1382.9,
+    1383.6,
+    1385.0,
+    1385.6
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "la différence",
+   "votre énergie",
+   "pas pareil",
+   "mêmes outils",
+   "mêmes programmes",
+   "l'énergie du coach",
+   "pleins à craquer",
+   "énergétique",
+   "cette personne",
+   "te former",
+   "confiance",
+   "ton énergie"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

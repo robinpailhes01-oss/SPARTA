@@ -1,0 +1,175 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "d": "rushes/interventions/decembre.mov",
+  "c": "rushes/interventions/decembre.mov",
+  "g": "rushes/interventions/decembre.mov",
+  "w": "rushes/interventions/decembre.mov"
+ },
+ "vf": {
+  "d": "crop=1080:1920:1080:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=1080:1920:270:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "g": "crop=1080:1920:0:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "d": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "45% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "g": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.0,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Le diplôme ne te donnera pas de clients — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "g",
+   "in": 43.68,
+   "out": 46.7,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "d",
+   "in": 50.02,
+   "out": 55.66,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    52.9
+   ]
+  },
+  {
+   "prise": "d",
+   "in": 92.18,
+   "out": 95.1,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "w",
+   "in": 117.42,
+   "out": 123.22,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Encore une fois, le droit d'exercer, c'est CQP. La certification Pilates."
+  },
+  {
+   "prise": "c",
+   "in": 123.68,
+   "out": 126.64,
+   "qui": "L",
+   "cadrage": "serre",
+   "texte": "Se spécialiser, c'est un exemple, c'est une expertise qui vous différencie."
+  },
+  {
+   "prise": "c",
+   "in": 161.48,
+   "out": 165.18,
+   "qui": "L",
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "checks",
+   "morceau": 0,
+   "at": 43.7,
+   "dur": 3.0,
+   "titre": "LE DIPLÔME TE DONNE",
+   "lignes": [
+    [
+     "Le droit d'exercer",
+     true
+    ],
+    [
+     "Des clients",
+     false
+    ]
+   ],
+   "temps": [
+    2044.2,
+    2045.4
+   ],
+   "verdicts": [
+    2044.8,
+    2046.3
+   ]
+  },
+  {
+   "type": "flow",
+   "morceau": 5,
+   "at": 161.5,
+   "dur": 3.7,
+   "titre": "POUR VIVRE DU MÉTIER",
+   "etapes": [
+    [
+     "Attirer"
+    ],
+    [
+     "Signer"
+    ],
+    [
+     "Transformer"
+    ],
+    [
+     "Fidéliser"
+    ]
+   ],
+   "temps": [
+    1163.6,
+    1164.0,
+    1164.4,
+    1164.8
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "droit d'exercer",
+   "des clients",
+   "vivront encore",
+   "trois ans",
+   "aucune relation",
+   "CQP",
+   "certification",
+   "se spécialiser",
+   "vous différencie",
+   "vivre du métier",
+   "attirer",
+   "fidéliser"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

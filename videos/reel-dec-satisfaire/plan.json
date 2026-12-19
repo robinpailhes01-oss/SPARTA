@@ -1,0 +1,149 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "d": "rushes/interventions/decembre.mov",
+  "c": "rushes/interventions/decembre.mov",
+  "g": "rushes/interventions/decembre.mov",
+  "w": "rushes/interventions/decembre.mov"
+ },
+ "vf": {
+  "d": "crop=1080:1920:1080:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=1080:1920:270:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "g": "crop=1080:1920:0:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "d": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "45% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "g": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.0,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "La base, c'est satisfaire — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "d",
+   "in": 2878.56,
+   "out": 2879.9,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "d",
+   "in": 2845.96,
+   "out": 2849.2,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "d",
+   "in": 2850.92,
+   "out": 2851.76,
+   "qui": "L",
+   "cadrage": "serre",
+   "texte": "Même si tu mets des actions,"
+  },
+  {
+   "prise": "d",
+   "in": 2854.5,
+   "out": 2860.78,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    2858.7
+   ],
+   "texte": "Un bon cadeau pour sa femme, ou tu mets des trucs en plus, venez avec un partenaire, c'est des petits trucs, mais s'il n'est pas satisfait, il ne rebondira pas sur des trucs comme ça."
+  },
+  {
+   "prise": "d",
+   "in": 2870.4,
+   "out": 2875.66,
+   "qui": "L",
+   "cadrage": "serre",
+   "texte": "Mais si tu n'as pas de résultat avec ton client, il n'en voudra pas de ta carte cadeau de recommandation, il ne voudra pas recommander ton coaching."
+  },
+  {
+   "prise": "d",
+   "in": 2880.26,
+   "out": 2889.4,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    2884.2
+   ]
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "vs",
+   "morceau": 1,
+   "at": 2846.0,
+   "dur": 3.2,
+   "titre": "LA RÈGLE",
+   "gauche": {
+    "icone": "croix",
+    "titre": "Pas satisfait",
+    "lignes": [
+     "il part"
+    ]
+   },
+   "droite": {
+    "icone": "coche",
+    "titre": "Satisfait",
+    "lignes": [
+     "il reste"
+    ]
+   },
+   "temps": [
+    2846.2,
+    2847.9
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "satisfaire",
+   "satisfais",
+   "fidéliseras",
+   "bon cadeau",
+   "pas satisfait",
+   "résultat",
+   "recommander",
+   "recommande-moi",
+   "ils vont venir"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

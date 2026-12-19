@@ -1,0 +1,162 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "d": "rushes/interventions/decembre.mov",
+  "c": "rushes/interventions/decembre.mov",
+  "g": "rushes/interventions/decembre.mov",
+  "w": "rushes/interventions/decembre.mov"
+ },
+ "vf": {
+  "d": "crop=1080:1920:1080:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=1080:1920:270:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "g": "crop=1080:1920:0:600,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "d": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "45% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "g": {
+   "L": {
+    "origin": "55% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.0,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Le meilleur coach du monde, sans clients — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "d",
+   "in": 2777.32,
+   "out": 2783.26,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    2780.4
+   ],
+   "texte": "Tu peux être le meilleur coach du monde avec les meilleurs protocoles, sans clients, pas de résultats, pas de recommandations, pas d'argent pour vivre de ta passion."
+  },
+  {
+   "prise": "d",
+   "in": 2804.9,
+   "out": 2808.48,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Et au début, les coachs, quand ils passent un CQP ou un BP, ils ont du mal à avoir des résultats sur leurs clients."
+  },
+  {
+   "prise": "d",
+   "in": 2811.32,
+   "out": 2815.98,
+   "qui": "L",
+   "cadrage": "serre",
+   "texte": "Ils sont trop sur la technique, la technique, la technique, la technique. Ils se forment trop sur la technique."
+  },
+  {
+   "prise": "d",
+   "in": 2816.52,
+   "out": 2820.9,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Pas assez sur les quatre leviers qu'on vient de voir. C'est le côté un peu développement d'activité."
+  },
+  {
+   "prise": "d",
+   "in": 2821.22,
+   "out": 2825.0,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Il y a des coachs qui cartonnent, ils font même pas faire de soulevé de terre à leurs clients."
+  },
+  {
+   "prise": "d",
+   "in": 2828.46,
+   "out": 2830.18,
+   "qui": "L",
+   "cadrage": "serre",
+   "texte": "Le soulevé de terre, il est parfait, mais il ne gagne pas d'argent."
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/coaching/action1.mp4",
+   "de": 24.0,
+   "vf": "crop=608:1080:656:0,",
+   "morceau": 2,
+   "at": 2812.2,
+   "dur": 1.5
+  }
+ ],
+ "schemas": [
+  {
+   "type": "flow",
+   "morceau": 3,
+   "at": 2816.6,
+   "dur": 4.3,
+   "titre": "LES 4 LEVIERS",
+   "etapes": [
+    [
+     "Attirer"
+    ],
+    [
+     "Convertir"
+    ],
+    [
+     "Satisfaire"
+    ],
+    [
+     "Fidéliser"
+    ]
+   ],
+   "temps": [
+    2817.2,
+    2817.9,
+    2818.6,
+    2819.3
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "meilleur coach du monde",
+   "sans clients",
+   "pas de résultats",
+   "ta passion",
+   "CQP",
+   "la technique",
+   "quatre leviers",
+   "développement d'activité",
+   "cartonnent",
+   "soulevé de terre",
+   "parfait"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}
