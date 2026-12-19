@@ -6,10 +6,10 @@
  "segments": [
   {
    "id": "m00",
-   "in": 1338.38,
-   "out": 1341.05,
+   "in": 402.74,
+   "out": 407.62,
    "src": "assets/fc/m00.mp4",
-   "src_offset": 1338.08,
+   "src_offset": 402.44,
    "origin": "50% 22%",
    "tight_scale": 1.15,
    "wide_scale": 1.0,
@@ -17,20 +17,9 @@
   },
   {
    "id": "m01",
-   "in": 298.94,
-   "out": 303.05,
-   "src": "assets/fc/m01.mp4",
-   "src_offset": 298.64,
-   "origin": "50% 22%",
-   "tight_scale": 1.15,
-   "wide_scale": 1.0,
-   "cadrage": "large"
-  },
-  {
-   "id": "m02",
    "in": 1004.28,
    "out": 1007.98,
-   "src": "assets/fc/m02.mp4",
+   "src": "assets/fc/m01.mp4",
    "src_offset": 1003.98,
    "origin": "50% 22%",
    "tight_scale": 1.15,
@@ -38,10 +27,10 @@
    "cadrage": "serre"
   },
   {
-   "id": "m03",
+   "id": "m02",
    "in": 34.86,
    "out": 37.35,
-   "src": "assets/fc/m03.mp4",
+   "src": "assets/fc/m02.mp4",
    "src_offset": 34.56,
    "origin": "50% 22%",
    "tight_scale": 1.15,
@@ -49,10 +38,10 @@
    "cadrage": "large"
   },
   {
-   "id": "m04",
+   "id": "m03",
    "in": 72.8,
    "out": 81.3,
-   "src": "assets/fc/m04.mp4",
+   "src": "assets/fc/m03.mp4",
    "src_offset": 72.5,
    "origin": "50% 22%",
    "tight_scale": 1.15,
@@ -60,10 +49,10 @@
    "cadrage": "serre"
   },
   {
-   "id": "m05",
+   "id": "m04",
    "in": 84.3,
    "out": 88.1,
-   "src": "assets/fc/m05.mp4",
+   "src": "assets/fc/m04.mp4",
    "src_offset": 84.0,
    "origin": "50% 22%",
    "tight_scale": 1.15,
@@ -71,10 +60,10 @@
    "cadrage": "large"
   },
   {
-   "id": "m06",
+   "id": "m05",
    "in": 174.3,
    "out": 180.42,
-   "src": "assets/fc/m06.mp4",
+   "src": "assets/fc/m05.mp4",
    "src_offset": 174.0,
    "origin": "50% 22%",
    "tight_scale": 1.15,
@@ -82,11 +71,22 @@
    "cadrage": "serre"
   },
   {
-   "id": "m07",
+   "id": "m06",
    "in": 213.08,
    "out": 220.55,
-   "src": "assets/fc/m07.mp4",
+   "src": "assets/fc/m06.mp4",
    "src_offset": 212.78,
+   "origin": "50% 22%",
+   "tight_scale": 1.15,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m07",
+   "in": 298.94,
+   "out": 303.05,
+   "src": "assets/fc/m07.mp4",
+   "src_offset": 298.64,
    "origin": "50% 22%",
    "tight_scale": 1.15,
    "wide_scale": 1.0,
@@ -116,20 +116,9 @@
   },
   {
    "id": "m10",
-   "in": 402.74,
-   "out": 407.62,
-   "src": "assets/fc/m10.mp4",
-   "src_offset": 402.44,
-   "origin": "50% 22%",
-   "tight_scale": 1.15,
-   "wide_scale": 1.0,
-   "cadrage": "serre"
-  },
-  {
-   "id": "m11",
    "in": 409.66,
    "out": 411.85,
-   "src": "assets/fc/m11.mp4",
+   "src": "assets/fc/m10.mp4",
    "src_offset": 409.36,
    "origin": "50% 22%",
    "tight_scale": 1.15,
@@ -140,7 +129,7 @@
  "broll": [
   {
    "src": "assets/broll/c00.mp4",
-   "seg": "m03",
+   "seg": "m02",
    "at": 35.5,
    "dur": 1.41,
    "offset": 0,
@@ -148,7 +137,7 @@
   },
   {
    "src": "assets/broll/c01.mp4",
-   "seg": "m04",
+   "seg": "m03",
    "at": 74.9,
    "dur": 1.98,
    "offset": 0,
@@ -156,7 +145,7 @@
   },
   {
    "src": "assets/broll/c02.mp4",
-   "seg": "m04",
+   "seg": "m03",
    "at": 79.7,
    "dur": 1.25,
    "offset": 0,
@@ -164,7 +153,7 @@
   },
   {
    "src": "assets/broll/c03.mp4",
-   "seg": "m05",
+   "seg": "m04",
    "at": 85.2,
    "dur": 1.58,
    "offset": 0,
@@ -172,7 +161,7 @@
   },
   {
    "src": "assets/broll/c04.mp4",
-   "seg": "m06",
+   "seg": "m05",
    "at": 177.6,
    "dur": 2.28,
    "offset": 0,
@@ -180,7 +169,7 @@
   },
   {
    "src": "assets/broll/c05.mp4",
-   "seg": "m07",
+   "seg": "m06",
    "at": 215.9,
    "dur": 1.31,
    "offset": 0,
@@ -188,7 +177,7 @@
   },
   {
    "src": "assets/broll/c06.mp4",
-   "seg": "m10",
+   "seg": "m00",
    "at": 405.6,
    "dur": 1.41,
    "offset": 0,
@@ -198,7 +187,7 @@
  "schemas": [
   {
    "type": "chiffre",
-   "seg": "m01",
+   "seg": "m07",
    "at": 300.4,
    "dur": 2.6,
    "icone": "horloge",
@@ -246,7 +235,6 @@
   "dur": 2.0
  },
  "keywords": [
-  "4000-5000 euros",
   "30 heures",
   "jours de repos",
   "10 ans",
