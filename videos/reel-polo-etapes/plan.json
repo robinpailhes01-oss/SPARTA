@@ -1,0 +1,146 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "m": "rushes/interventions/polo.mov",
+  "r": "rushes/interventions/polo.mov",
+  "c": "rushes/interventions/polo.mov"
+ },
+ "vf": {
+  "m": "crop=810:1440:975:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "r": "crop=810:1440:1235:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=810:1440:675:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "m": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  },
+  "r": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Ne brûle pas les étapes — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "r",
+   "in": 580.2,
+   "out": 581.5,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "r",
+   "in": 583.62,
+   "out": 586.55,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "r",
+   "in": 554.2,
+   "out": 560.62,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "r",
+   "in": 561.4,
+   "out": 566.92,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Indépendant, l'année 1, salarié plus premier client, année 2, mixte, année 3, indépendant majoritaire."
+  },
+  {
+   "prise": "r",
+   "in": 600.15,
+   "out": 601.3,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "r",
+   "in": 605.15,
+   "out": 609.62,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "r",
+   "in": 610.3,
+   "out": 611.95,
+   "qui": "L",
+   "cadrage": "serre"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "timeline",
+   "morceau": 3,
+   "at": 561.4,
+   "dur": 5.5,
+   "titre": "OBJECTIF INDÉPENDANT",
+   "etapes": [
+    {
+     "icone": "contrat",
+     "titre": "Année 1",
+     "texte": "salarié + 1ers clients"
+    },
+    {
+     "icone": "equipe",
+     "titre": "Année 2",
+     "texte": "mixte"
+    },
+    {
+     "icone": "societe",
+     "titre": "Année 3",
+     "texte": "indépendant majoritaire"
+    }
+   ],
+   "temps": [
+    1562.3,
+    1564.1,
+    1565.3
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "brûler les étapes",
+   "opportunités",
+   "votre studio",
+   "première étape",
+   "structure",
+   "l'expérience",
+   "réseau",
+   "se former",
+   "acclimatation",
+   "énorme",
+   "trois premières années",
+   "vraiment"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

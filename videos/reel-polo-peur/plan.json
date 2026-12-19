@@ -1,0 +1,140 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "m": "rushes/interventions/polo.mov",
+  "r": "rushes/interventions/polo.mov",
+  "c": "rushes/interventions/polo.mov"
+ },
+ "vf": {
+  "m": "crop=810:1440:975:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "r": "crop=810:1440:1235:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=810:1440:675:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "m": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  },
+  "r": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Si t'as peur, c'est bon — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "m",
+   "in": 2293.3,
+   "out": 2296.9,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2277.38,
+   "out": 2281.0,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "m",
+   "in": 2282.52,
+   "out": 2286.24,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "m",
+   "in": 2287.15,
+   "out": 2289.15,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2298.9,
+   "out": 2303.7,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "m",
+   "in": 2303.82,
+   "out": 2305.92,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2307.28,
+   "out": 2309.0,
+   "qui": "L",
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "vs",
+   "morceau": 2,
+   "at": 2282.55,
+   "dur": 3.7,
+   "titre": "LA PEUR",
+   "gauche": {
+    "icone": "cadenas",
+    "titre": "Attendre",
+    "lignes": [
+     "elle reste"
+    ]
+   },
+   "droite": {
+    "icone": "eclair",
+    "titre": "Agir",
+    "lignes": [
+     "elle s'en va"
+    ]
+   },
+   "temps": [
+    2282.7,
+    2283.9
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "t'as peur",
+   "challenge",
+   "tes peurs",
+   "tes freins",
+   "l'action",
+   "bon sens",
+   "pratiques",
+   "paralysant",
+   "c'est bon",
+   "répétition",
+   "au début"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

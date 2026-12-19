@@ -1,0 +1,146 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "m": "rushes/interventions/polo.mov",
+  "r": "rushes/interventions/polo.mov",
+  "c": "rushes/interventions/polo.mov"
+ },
+ "vf": {
+  "m": "crop=810:1440:975:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "r": "crop=810:1440:1235:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=810:1440:675:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "m": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  },
+  "r": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Ton prix vs ta valeur — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "m",
+   "in": 2359.92,
+   "out": 2363.9,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2364.5,
+   "out": 2372.95,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "C'est très problématique quand tu entends que le prix est trop élevé par rapport à ce que tu délivres. Là, il y a un problème. Il faut réagir vite."
+  },
+  {
+   "prise": "m",
+   "in": 2374.12,
+   "out": 2377.3,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2378.65,
+   "out": 2382.9,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "m",
+   "in": 2383.2,
+   "out": 2390.82,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "m",
+   "in": 2391.2,
+   "out": 2394.3,
+   "qui": "L",
+   "cadrage": "serre"
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/coaching/action1.mp4",
+   "de": 28.0,
+   "vf": "crop=608:1080:656:0,",
+   "morceau": 2,
+   "at": 2375.1,
+   "dur": 1.8
+  }
+ ],
+ "schemas": [
+  {
+   "type": "vs",
+   "morceau": 4,
+   "at": 2383.25,
+   "dur": 7.5,
+   "titre": "« C'EST TROP CHER »",
+   "gauche": {
+    "icone": "hausse",
+    "titre": "Tu te formes",
+    "lignes": [
+     "même prix"
+    ]
+   },
+   "droite": {
+    "icone": "baisse",
+    "titre": "Rien ne change",
+    "lignes": [
+     "tu baisses"
+    ]
+   },
+   "temps": [
+    2383.4,
+    2386.4
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "ton prix",
+   "en dessous",
+   "la valeur",
+   "trop élevé",
+   "un problème",
+   "réagir vite",
+   "te former",
+   "compétence",
+   "plus de valeur",
+   "baisses pas",
+   "même prix",
+   "t'élever",
+   "différencie",
+   "bon schéma"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

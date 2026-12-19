@@ -1,0 +1,156 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "m": "rushes/interventions/polo.mov",
+  "r": "rushes/interventions/polo.mov",
+  "c": "rushes/interventions/polo.mov"
+ },
+ "vf": {
+  "m": "crop=810:1440:975:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "r": "crop=810:1440:1235:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=810:1440:675:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "m": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  },
+  "r": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "La facilité, c'est de baisser les prix — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "m",
+   "in": 2435.38,
+   "out": 2439.38,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2418.84,
+   "out": 2423.5,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Si j'ai un concept, les gars qui travaillent dans le concept, les monter en compétence, faire en sorte qu'ils soient meilleurs."
+  },
+  {
+   "prise": "m",
+   "in": 2428.55,
+   "out": 2432.92,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Non, on va faire en sorte qu'ils montent en compétence et s'ils n'arrivent pas à monter, on va recruter quelqu'un d'autre."
+  },
+  {
+   "prise": "m",
+   "in": 2439.7,
+   "out": 2446.84,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "m",
+   "in": 2453.18,
+   "out": 2455.56,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2455.92,
+   "out": 2458.26,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "m",
+   "in": 2461.8,
+   "out": 2462.6,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2463.34,
+   "out": 2469.6,
+   "qui": "L",
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "checks",
+   "morceau": 3,
+   "at": 2439.75,
+   "dur": 7.0,
+   "titre": "LE CERVEAU CHOISIT",
+   "lignes": [
+    [
+     "Le facile",
+     true
+    ],
+    [
+     "Le confortable",
+     true
+    ],
+    [
+     "Se dépasser",
+     false
+    ]
+   ],
+   "temps": [
+    2441.1,
+    2442.4,
+    2445.1
+   ],
+   "verdicts": [
+    2441.9,
+    2443.0,
+    2446.0
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "la facilité",
+   "baisser les prix",
+   "compétence",
+   "meilleurs",
+   "le confort",
+   "le cerveau",
+   "confortable",
+   "cambouis",
+   "c'est dur",
+   "c'est bon",
+   "se dépasser",
+   "confortable pour toi"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

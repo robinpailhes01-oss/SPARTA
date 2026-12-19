@@ -1,0 +1,148 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "m": "rushes/interventions/polo.mov",
+  "r": "rushes/interventions/polo.mov",
+  "c": "rushes/interventions/polo.mov"
+ },
+ "vf": {
+  "m": "crop=810:1440:975:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "r": "crop=810:1440:1235:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "c": "crop=810:1440:675:640,scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "m": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  },
+  "r": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  },
+  "c": {
+   "L": {
+    "origin": "50% 30%",
+    "tight_scale": 1.25,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "T'es responsable de tout — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "m",
+   "in": 2762.62,
+   "out": 2764.82,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2673.05,
+   "out": 2674.8,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "m",
+   "in": 2676.25,
+   "out": 2681.66,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Moi je lis beaucoup, j'écoute beaucoup de podcasts, _ _ _ _ _ _ _ _ mais je me nourris de bonnes choses."
+  },
+  {
+   "prise": "m",
+   "in": 2682.28,
+   "out": 2689.05,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2738.18,
+   "out": 2739.36,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "m",
+   "in": 2740.55,
+   "out": 2746.04,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "m",
+   "in": 2771.14,
+   "out": 2775.0,
+   "qui": "L",
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "checks",
+   "morceau": 2,
+   "at": 2676.3,
+   "dur": 5.3,
+   "titre": "JE ME NOURRIS DE",
+   "lignes": [
+    [
+     "Lectures",
+     true
+    ],
+    [
+     "Podcasts",
+     true
+    ],
+    [
+     "Bonnes choses",
+     true
+    ]
+   ],
+   "temps": [
+    2676.5,
+    2677.3,
+    2681.0
+   ],
+   "verdicts": [
+    2676.9,
+    2677.8,
+    2681.3
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "responsable",
+   "te nourrir",
+   "lis beaucoup",
+   "podcasts",
+   "bonnes choses",
+   "négatifs",
+   "limiter",
+   "choisir",
+   "des choix",
+   "fréquentation",
+   "ça va mieux",
+   "indirectement"
+  ],
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

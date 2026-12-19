@@ -139,8 +139,6 @@ reel("reel-polo-responsable", "T'es responsable de tout", [
   M("m", 2682.28, 2689.05, "serre"),                 # m03 les gens négatifs : je limite le temps
   M("m", 2738.18, 2739.36, "serre"),                 # m04 tu peux choisir, c'est des choix
   M("m", 2740.55, 2746.04, "large"),                 # m05 on est responsable de la vie qu'on a
-  M("m", 2765.10, 2766.02, "serre"),                 # m06 à partir du moment où tu comprends ça
-  M("m", 2769.04, 2769.50, "serre"),                 # m07 ça va mieux
   M("m", 2771.14, 2775.00, "large"),                 # m08 tout ce qui se passe, t'es responsable
  ], ["responsable", "te nourrir", "lis beaucoup", "podcasts", "bonnes choses", "négatifs", "limiter", "choisir",
      "des choix", "fréquentation", "ça va mieux", "indirectement"],

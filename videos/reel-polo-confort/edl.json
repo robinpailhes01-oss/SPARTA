@@ -1,0 +1,157 @@
+{
+ "title": "La facilité, c'est de baisser les prix — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 2435.38,
+   "out": 2439.38,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 2435.08,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m01",
+   "in": 2418.84,
+   "out": 2423.5,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 2418.54,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m02",
+   "in": 2428.55,
+   "out": 2432.92,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 2428.25,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m03",
+   "in": 2439.7,
+   "out": 2446.84,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 2439.4,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m04",
+   "in": 2453.18,
+   "out": 2455.56,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 2452.88,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m05",
+   "in": 2455.92,
+   "out": 2458.26,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 2455.62,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m06",
+   "in": 2461.8,
+   "out": 2462.6,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 2461.5,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m07",
+   "in": 2463.34,
+   "out": 2469.6,
+   "src": "assets/fc/m07.mp4",
+   "src_offset": 2463.04,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "checks",
+   "at": 2439.75,
+   "dur": 7.0,
+   "titre": "LE CERVEAU CHOISIT",
+   "lignes": [
+    [
+     "Le facile",
+     true
+    ],
+    [
+     "Le confortable",
+     true
+    ],
+    [
+     "Se dépasser",
+     false
+    ]
+   ],
+   "temps": [
+    2441.1,
+    2442.4,
+    2445.1
+   ],
+   "verdicts": [
+    2441.9,
+    2443.0,
+    2446.0
+   ],
+   "seg": "m03"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "keywords": [
+  "la facilité",
+  "baisser les prix",
+  "compétence",
+  "meilleurs",
+  "le confort",
+  "le cerveau",
+  "confortable",
+  "cambouis",
+  "c'est dur",
+  "c'est bon",
+  "se dépasser",
+  "confortable pour toi"
+ ],
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ }
+}

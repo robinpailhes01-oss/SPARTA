@@ -1,0 +1,139 @@
+{
+ "title": "Si t'as peur, c'est bon — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 2293.3,
+   "out": 2296.9,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 2293.0,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m01",
+   "in": 2277.38,
+   "out": 2281.0,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 2277.08,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m02",
+   "in": 2282.52,
+   "out": 2286.24,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 2282.22,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m03",
+   "in": 2287.15,
+   "out": 2289.15,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 2286.85,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m04",
+   "in": 2298.9,
+   "out": 2303.7,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 2298.6,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m05",
+   "in": 2303.82,
+   "out": 2305.92,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 2303.52,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m06",
+   "in": 2307.28,
+   "out": 2309.0,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 2306.98,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "vs",
+   "at": 2282.55,
+   "dur": 3.7,
+   "titre": "LA PEUR",
+   "gauche": {
+    "icone": "cadenas",
+    "titre": "Attendre",
+    "lignes": [
+     "elle reste"
+    ]
+   },
+   "droite": {
+    "icone": "eclair",
+    "titre": "Agir",
+    "lignes": [
+     "elle s'en va"
+    ]
+   },
+   "temps": [
+    2282.7,
+    2283.9
+   ],
+   "seg": "m02"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "keywords": [
+  "t'as peur",
+  "challenge",
+  "tes peurs",
+  "tes freins",
+  "l'action",
+  "bon sens",
+  "pratiques",
+  "paralysant",
+  "c'est bon",
+  "répétition",
+  "au début"
+ ],
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ }
+}

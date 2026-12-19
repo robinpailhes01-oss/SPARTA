@@ -1,0 +1,146 @@
+{
+ "title": "T'es responsable de tout — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 2762.62,
+   "out": 2764.82,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 2762.32,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m01",
+   "in": 2673.05,
+   "out": 2674.8,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 2672.75,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m02",
+   "in": 2676.25,
+   "out": 2681.66,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 2675.95,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m03",
+   "in": 2682.28,
+   "out": 2689.05,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 2681.98,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m04",
+   "in": 2738.18,
+   "out": 2739.36,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 2737.88,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m05",
+   "in": 2740.55,
+   "out": 2746.04,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 2740.25,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m06",
+   "in": 2771.14,
+   "out": 2775.0,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 2770.84,
+   "origin": "50% 30%",
+   "tight_scale": 1.25,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "checks",
+   "at": 2676.3,
+   "dur": 5.3,
+   "titre": "JE ME NOURRIS DE",
+   "lignes": [
+    [
+     "Lectures",
+     true
+    ],
+    [
+     "Podcasts",
+     true
+    ],
+    [
+     "Bonnes choses",
+     true
+    ]
+   ],
+   "temps": [
+    2676.5,
+    2677.3,
+    2681.0
+   ],
+   "verdicts": [
+    2676.9,
+    2677.8,
+    2681.3
+   ],
+   "seg": "m02"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "keywords": [
+  "responsable",
+  "te nourrir",
+  "lis beaucoup",
+  "podcasts",
+  "bonnes choses",
+  "négatifs",
+  "limiter",
+  "choisir",
+  "des choix",
+  "fréquentation",
+  "ça va mieux",
+  "indirectement"
+ ],
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ }
+}
