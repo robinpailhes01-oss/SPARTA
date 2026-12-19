@@ -1,0 +1,164 @@
+{
+ "title": "La veille, ce n'est pas scroller — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 3644.5,
+   "out": 3646.6,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 3644.2,
+   "origin": "30% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m01",
+   "in": 3647.7,
+   "out": 3660.35,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 3647.4,
+   "origin": "30% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m02",
+   "in": 1660.8,
+   "out": 1666.75,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 1660.5,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    1663.2
+   ]
+  },
+  {
+   "id": "m03",
+   "in": 1668.1,
+   "out": 1672.6,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 1667.8,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    1671.3
+   ]
+  },
+  {
+   "id": "m04",
+   "in": 1675.9,
+   "out": 1686.9,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 1675.6,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    1680.0
+   ]
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "checks",
+   "at": 3644.55,
+   "dur": 2.0,
+   "titre": "LA VEILLE PRO",
+   "lignes": [
+    [
+     "Scroller sur Insta ou TikTok",
+     false
+    ]
+   ],
+   "temps": [
+    3644.7
+   ],
+   "verdicts": [
+    3645.6
+   ],
+   "seg": "m00"
+  },
+  {
+   "type": "timeline",
+   "at": 3647.8,
+   "dur": 12.5,
+   "titre": "LA MÉTHODE",
+   "etapes": [
+    {
+     "icone": "cible",
+     "titre": "Une question précise",
+     "texte": "obligations, sport santé, tarifs locaux"
+    },
+    {
+     "icone": "livre",
+     "titre": "3 à 5 sources fiables",
+     "texte": "officielle, info, marché"
+    }
+   ],
+   "temps": [
+    3648.4,
+    3654.7
+   ],
+   "seg": "m01"
+  },
+  {
+   "type": "flow",
+   "at": 1676.0,
+   "dur": 10.3,
+   "etapes": [
+    [
+     "Noter"
+    ],
+    [
+     "Décider"
+    ],
+    [
+     "Adapter son offre"
+    ]
+   ],
+   "temps": [
+    1676.1,
+    1680.1,
+    1683.6
+   ],
+   "seg": "m04"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ },
+ "keywords": [
+  "la veille",
+  "scroller",
+  "question précise",
+  "sources fiables",
+  "l'IA",
+  "études de marché",
+  "30 minutes",
+  "créneau fixe",
+  "carnet de bord",
+  "adaptez votre offre"
+ ]
+}

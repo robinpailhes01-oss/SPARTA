@@ -1,0 +1,163 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "a": "rushes/interventions/parcours.mov",
+  "b": "rushes/interventions/parcours.mov",
+  "wa": "rushes/interventions/parcours.mov",
+  "wb": "rushes/interventions/parcours.mov"
+ },
+ "vf": {
+  "a": "crop=1080:1920:950:570,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "b": "crop=1080:1920:120:570,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "wa": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "wb": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "a": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "b": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "wa": {
+   "L": {
+    "origin": "69% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  },
+  "wb": {
+   "L": {
+    "origin": "30% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "D'abord la compétence — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "a",
+   "in": 104.7,
+   "out": 106.5,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "wa",
+   "in": 60.9,
+   "out": 65.6,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    63.3
+   ]
+  },
+  {
+   "prise": "a",
+   "in": 66.7,
+   "out": 71.8,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    70.5
+   ]
+  },
+  {
+   "prise": "a",
+   "in": 72.1,
+   "out": 76.45,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Nouvelles attentes clients, méthodes, outils, évolution réglementaire, votre projet doit évoluer avec vos compétences."
+  },
+  {
+   "prise": "wa",
+   "in": 107.3,
+   "out": 114.8,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    111.4
+   ],
+   "texte": "Une mauvaise logique, ce serait une logique un peu opportuniste. Je fais une formation Pilates ou kettlebell parce que j'ai vu sur Instagram que c'était la mode en ce moment."
+  },
+  {
+   "prise": "a",
+   "in": 116.2,
+   "out": 125.9,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "a",
+   "in": 127.1,
+   "out": 129.95,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    128.6
+   ]
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "flow",
+   "morceau": 5,
+   "at": 116.3,
+   "dur": 9.5,
+   "titre": "BONNE LOGIQUE",
+   "etapes": [
+    [
+     "Un projet à 3 ans"
+    ],
+    [
+     "La compétence",
+     "qui manque"
+    ],
+    [
+     "La certification",
+     "adaptée"
+    ]
+   ],
+   "temps": [
+    117.6,
+    122.4,
+    124.8
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  },
+  "keywords": [
+   "la compétence",
+   "la formation",
+   "une seule étape",
+   "se spécialiser",
+   "vos compétences",
+   "opportuniste",
+   "la mode",
+   "stratégique",
+   "certification adaptée",
+   "la stratégie",
+   "l'opportunité"
+  ]
+ }
+}

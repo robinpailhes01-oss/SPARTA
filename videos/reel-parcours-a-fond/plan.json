@@ -1,0 +1,138 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "a": "rushes/interventions/parcours.mov",
+  "b": "rushes/interventions/parcours.mov",
+  "wa": "rushes/interventions/parcours.mov",
+  "wb": "rushes/interventions/parcours.mov"
+ },
+ "vf": {
+  "a": "crop=1080:1920:950:570,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "b": "crop=1080:1920:120:570,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "wa": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "wb": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "a": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "b": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "wa": {
+   "L": {
+    "origin": "69% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  },
+  "wb": {
+   "L": {
+    "origin": "30% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Tu le fais à fond — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "b",
+   "in": 1117.3,
+   "out": 1121.65,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1119.6
+   ]
+  },
+  {
+   "prise": "wb",
+   "in": 1099.6,
+   "out": 1107.5,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    1104.3
+   ],
+   "texte": "Cardio boxing, ça je pouvais l'assurer. Circuit training, je pouvais l'assurer même s'ils étaient 15 ou 20. Franchement, moi ça m'éclatait."
+  },
+  {
+   "prise": "b",
+   "in": 1114.5,
+   "out": 1115.35,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "wb",
+   "in": 1138.1,
+   "out": 1149.35,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1142.0
+   ],
+   "texte": "Vous, c'est quelque chose qui vous ferait peur, ça, si vous vous bossez dans une salle et que le patron, il vous demande, allez, s'il te plaît, dépanne. La prof, elle est malade, elle n'est pas là, ou même là. Est-ce que tous les mardis _ soir, tu peux assurer un cours où ils sont 20 ?"
+  },
+  {
+   "prise": "b",
+   "in": 1153.4,
+   "out": 1161.75,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1157.8
+   ],
+   "texte": "Ouais, à tester, mais à s'engager aussi, s'il a besoin de toi toutes les semaines récurrentes. C'est partie du boulot. Pour moi, c'est partie du boulot. Après, c'est une vision."
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/coaching/smallgroup.mp4",
+   "de": 24.0,
+   "vf": "crop=608:1080:560:0,",
+   "morceau": 1,
+   "at": 1100.0,
+   "dur": 1.6
+  },
+  {
+   "src": "rushes/coaching/smallgroup.mp4",
+   "de": 9.0,
+   "vf": "crop=608:1080:656:0,",
+   "morceau": 1,
+   "at": 1103.1,
+   "dur": 1.5
+  }
+ ],
+ "schemas": [],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  },
+  "keywords": [
+   "à fond",
+   "cardio boxing",
+   "circuit training",
+   "m'éclatait",
+   "jamais rechigné",
+   "dépannes",
+   "s'engager",
+   "partie du boulot"
+  ]
+ }
+}

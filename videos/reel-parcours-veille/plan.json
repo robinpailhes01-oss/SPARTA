@@ -1,0 +1,183 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "a": "rushes/interventions/parcours.mov",
+  "b": "rushes/interventions/parcours.mov",
+  "wa": "rushes/interventions/parcours.mov",
+  "wb": "rushes/interventions/parcours.mov"
+ },
+ "vf": {
+  "a": "crop=1080:1920:950:570,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "b": "crop=1080:1920:120:570,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "wa": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "wb": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "a": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "b": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "wa": {
+   "L": {
+    "origin": "69% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  },
+  "wb": {
+   "L": {
+    "origin": "30% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "La veille, ce n'est pas scroller — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "wb",
+   "in": 644.5,
+   "out": 646.6,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Faire _ la veille n'est pas scroller sur Insta ou TikTok."
+  },
+  {
+   "prise": "wb",
+   "in": 647.7,
+   "out": 660.35,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "b",
+   "in": 660.8,
+   "out": 666.75,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    663.2
+   ]
+  },
+  {
+   "prise": "b",
+   "in": 668.1,
+   "out": 672.6,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    671.3
+   ]
+  },
+  {
+   "prise": "b",
+   "in": 675.9,
+   "out": 686.9,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    680.0
+   ]
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "checks",
+   "morceau": 0,
+   "at": 644.55,
+   "dur": 2.0,
+   "titre": "LA VEILLE PRO",
+   "lignes": [
+    [
+     "Scroller sur Insta ou TikTok",
+     false
+    ]
+   ],
+   "temps": [
+    3644.7
+   ],
+   "verdicts": [
+    3645.6
+   ]
+  },
+  {
+   "type": "timeline",
+   "morceau": 1,
+   "at": 647.8,
+   "dur": 12.5,
+   "titre": "LA MÉTHODE",
+   "etapes": [
+    {
+     "icone": "cible",
+     "titre": "Une question précise",
+     "texte": "obligations, sport santé, tarifs locaux"
+    },
+    {
+     "icone": "livre",
+     "titre": "3 à 5 sources fiables",
+     "texte": "officielle, info, marché"
+    }
+   ],
+   "temps": [
+    3648.4,
+    3654.7
+   ]
+  },
+  {
+   "type": "flow",
+   "morceau": 4,
+   "at": 676.0,
+   "dur": 10.3,
+   "etapes": [
+    [
+     "Noter"
+    ],
+    [
+     "Décider"
+    ],
+    [
+     "Adapter son offre"
+    ]
+   ],
+   "temps": [
+    1676.1,
+    1680.1,
+    1683.6
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  },
+  "keywords": [
+   "la veille",
+   "scroller",
+   "question précise",
+   "sources fiables",
+   "l'IA",
+   "études de marché",
+   "30 minutes",
+   "créneau fixe",
+   "carnet de bord",
+   "adaptez votre offre"
+  ]
+ }
+}

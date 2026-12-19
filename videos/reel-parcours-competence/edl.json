@@ -1,0 +1,151 @@
+{
+ "title": "D'abord la compétence — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 104.7,
+   "out": 106.5,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 104.4,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m01",
+   "in": 2060.9,
+   "out": 2065.6,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 2060.6,
+   "origin": "69% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    2063.3
+   ]
+  },
+  {
+   "id": "m02",
+   "in": 66.7,
+   "out": 71.8,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 66.4,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    70.5
+   ]
+  },
+  {
+   "id": "m03",
+   "in": 72.1,
+   "out": 76.45,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 71.8,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m04",
+   "in": 2107.3,
+   "out": 2114.8,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 2107.0,
+   "origin": "69% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    2111.4
+   ]
+  },
+  {
+   "id": "m05",
+   "in": 116.2,
+   "out": 125.9,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 115.9,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m06",
+   "in": 127.1,
+   "out": 129.95,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 126.8,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    128.6
+   ]
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "flow",
+   "at": 116.3,
+   "dur": 9.5,
+   "titre": "BONNE LOGIQUE",
+   "etapes": [
+    [
+     "Un projet à 3 ans"
+    ],
+    [
+     "La compétence",
+     "qui manque"
+    ],
+    [
+     "La certification",
+     "adaptée"
+    ]
+   ],
+   "temps": [
+    117.6,
+    122.4,
+    124.8
+   ],
+   "seg": "m05"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ },
+ "keywords": [
+  "la compétence",
+  "la formation",
+  "une seule étape",
+  "se spécialiser",
+  "vos compétences",
+  "opportuniste",
+  "la mode",
+  "stratégique",
+  "certification adaptée",
+  "la stratégie",
+  "l'opportunité"
+ ]
+}

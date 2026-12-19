@@ -1,0 +1,123 @@
+{
+ "title": "Tu ne sais pas ce que tu ne sais pas — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 427.2,
+   "out": 431.0,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 426.9,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    429.0
+   ]
+  },
+  {
+   "id": "m01",
+   "in": 2258.7,
+   "out": 2262.0,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 2258.4,
+   "origin": "69% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m02",
+   "in": 263.3,
+   "out": 268.55,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 263.0,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    265.8
+   ]
+  },
+  {
+   "id": "m03",
+   "in": 421.1,
+   "out": 426.55,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 420.8,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m04",
+   "in": 2296.6,
+   "out": 2303.95,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 2296.3,
+   "origin": "69% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    2299.5
+   ]
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "bars",
+   "at": 421.2,
+   "dur": 5.3,
+   "titre": "TA NOTE EN TECHNIQUE",
+   "lignes": [
+    [
+     "Ce que tu penses",
+     "4 / 5",
+     0.8
+    ],
+    [
+     "Vu par plus fort que toi",
+     "1 / 5",
+     0.2
+    ]
+   ],
+   "temps": [
+    421.8,
+    425.8
+   ],
+   "seg": "m03"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ },
+ "keywords": [
+  "ce que vous ne savez pas",
+  "on est loin",
+  "4 sur 5",
+  "attention",
+  "années de terrain",
+  "standards",
+  "1 sur 5",
+  "on en apprend toujours",
+  "10 ans",
+  "des formations"
+ ]
+}

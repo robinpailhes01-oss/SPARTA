@@ -1,0 +1,143 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "a": "rushes/interventions/parcours.mov",
+  "b": "rushes/interventions/parcours.mov",
+  "wa": "rushes/interventions/parcours.mov",
+  "wb": "rushes/interventions/parcours.mov"
+ },
+ "vf": {
+  "a": "crop=1080:1920:950:570,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "b": "crop=1080:1920:120:570,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "wa": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "wb": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "a": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "b": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "wa": {
+   "L": {
+    "origin": "69% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  },
+  "wb": {
+   "L": {
+    "origin": "30% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Tu ne sais pas ce que tu ne sais pas — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "a",
+   "in": 427.2,
+   "out": 431.0,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    429.0
+   ]
+  },
+  {
+   "prise": "wa",
+   "in": 258.7,
+   "out": 262.0,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "a",
+   "in": 263.3,
+   "out": 268.55,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    265.8
+   ]
+  },
+  {
+   "prise": "a",
+   "in": 421.1,
+   "out": 426.55,
+   "qui": "L",
+   "cadrage": "large",
+   "texte": "Des personnes qui ont des standards beaucoup plus hauts et qui sont à un niveau beaucoup plus haut et qui vous évaluent à vous, peut-être qu'ils vous mettent un sur cinq."
+  },
+  {
+   "prise": "wa",
+   "in": 296.6,
+   "out": 303.95,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    299.5
+   ],
+   "texte": "On en apprend toujours. J'ai encore fait des formations. Ça fait 10 ans que je suis coach et que j'ai accompagné je ne sais pas combien de personnes. J'ai encore fait des formations."
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "bars",
+   "morceau": 3,
+   "at": 421.2,
+   "dur": 5.3,
+   "titre": "TA NOTE EN TECHNIQUE",
+   "lignes": [
+    [
+     "Ce que tu penses",
+     "4 / 5",
+     0.8
+    ],
+    [
+     "Vu par plus fort que toi",
+     "1 / 5",
+     0.2
+    ]
+   ],
+   "temps": [
+    421.8,
+    425.8
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  },
+  "keywords": [
+   "ce que vous ne savez pas",
+   "on est loin",
+   "4 sur 5",
+   "attention",
+   "années de terrain",
+   "standards",
+   "1 sur 5",
+   "on en apprend toujours",
+   "10 ans",
+   "des formations"
+  ]
+ }
+}
