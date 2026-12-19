@@ -11,10 +11,10 @@ P = {   # (source, début, fin, centre horizontal 0..1)
  "fidele":   [("ac", 63.5, 64.0, .55), ("ac", 49.0, 49.9, .45)],  # « fidéliser vos clients »
  "equipe":   [("ac", 46.3, 47.85, .5)],                          # « l'élite »
 }
-PLAN = [("m03", 35.5, "facade"), ("m04", 74.9, "salle"), ("m04", 79.7, "materiel"), ("m05", 85.2, "techno"),
-        ("m06", 177.6, "process"), ("m07", 215.9, "fidele"), ("m10", 405.6, "equipe")]
+PLAN = [("m02", 35.5, "facade"), ("m03", 74.9, "salle"), ("m03", 79.7, "materiel"), ("m04", 85.2, "techno"),
+        ("m05", 177.6, "process"), ("m06", 215.9, "fidele"), ("m00", 405.6, "equipe")]
 SCHEMAS = [
- {"type": "chiffre", "seg": "m01", "at": 300.4, "dur": 2.6, "icone": "horloge", "valeur": 30, "unite": " h",
+ {"type": "chiffre", "seg": "m07", "at": 300.4, "dur": 2.6, "icone": "horloge", "valeur": 30, "unite": " h",
   "label": "par semaine", "sous": ["3 à 4 jours de repos"], "temps": [302.2]},
  {"type": "checks", "seg": "m09", "at": 398.2, "dur": 4.1, "titre": "CE QUI FAIT LA DIFFÉRENCE",
   "lignes": [["Un centre privé", True], ["Une méthode clé en main", True]], "temps": [398.4, 399.3]},

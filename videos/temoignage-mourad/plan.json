@@ -28,20 +28,12 @@
  },
  "morceaux": [
   {
-   "prise": "e",
-   "in": 338.38,
-   "out": 341.05,
+   "prise": "c",
+   "in": 402.74,
+   "out": 407.62,
    "qui": "M",
    "cadrage": "serre",
-   "texte": "Je tourne environ à 4000-5000 _ euros par mois."
-  },
-  {
-   "prise": "c",
-   "in": 298.94,
-   "out": 303.05,
-   "qui": "M",
-   "cadrage": "large",
-   "texte": "Vous allez pouvoir tourner à 30 heures semaine, et vous avez 3-4 jours de repos."
+   "texte": "Pour moi, Sparta, ça fait partie de l'élite aujourd'hui en termes de coaching."
   },
   {
    "prise": "e",
@@ -93,6 +85,14 @@
   },
   {
    "prise": "c",
+   "in": 298.94,
+   "out": 303.05,
+   "qui": "M",
+   "cadrage": "large",
+   "texte": "Vous allez pouvoir tourner à 30 heures semaine, et vous avez 3-4 jours de repos."
+  },
+  {
+   "prise": "c",
    "in": 249.0,
    "out": 251.58,
    "qui": "M",
@@ -106,14 +106,6 @@
    "qui": "M",
    "cadrage": "large",
    "texte": "C'est le cadre, c'est la méthodologie et franchement, qui se fait très peu en France."
-  },
-  {
-   "prise": "c",
-   "in": 402.74,
-   "out": 407.62,
-   "qui": "M",
-   "cadrage": "serre",
-   "texte": "Pour moi, Sparta, ça fait partie de l'élite aujourd'hui en termes de coaching."
   },
   {
    "prise": "c",
@@ -133,7 +125,6 @@
    "dur": 2.0
   },
   "keywords": [
-   "4000-5000 euros",
    "30 heures",
    "jours de repos",
    "10 ans",

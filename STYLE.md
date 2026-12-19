@@ -1,5 +1,7 @@
 # STYLE.md — Charte vidéo « Témoignage adhérent » · Sparta
 
+> **Avant tout montage : lire `docs/regles-sparta.md`** (règles de marque de Lucas, 19/12/2026). Elles priment sur ce document en cas de contradiction.
+
 > Version 0.1, à valider avec le client. Construite surtout à partir de la cible (`references/a-faire/af1`, Ultimate Performance) et complétée par ce qui fonctionne déjà chez Sparta (`references/deja-fait/`).
 > Le détail des mesures et leurs limites est dans `references/ANALYSES.md`. Les valeurs marquées **(est.)** viennent d'enregistrements d'écran Instagram et sont précises à ±10 %.
 > Une règle marquée **[Q n]** dépend de la question n en fin de document. La valeur indiquée est le choix par défaut tant que le client n'a pas répondu.
