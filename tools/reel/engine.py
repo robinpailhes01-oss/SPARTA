@@ -843,7 +843,10 @@ def build(project):
     doc = TEMPLATE.format(W=W, H=H, FPS=fps, total=total, parts="\n      ".join(parts), GOLD=GOLD,
                           tweens="\n      ".join(tweens), origin=punch["origin"], title=html.escape(edl["title"]),
                           cap_css=CAP_STYLES.get(edl.get("cap_style", "boite"), "")
-                          + (" video { filter: grayscale(1) contrast(1.06); }" if edl.get("noir_blanc") else ""),
+                          + (" video { filter: grayscale(1) contrast(1.06); }" if edl.get("noir_blanc") else "")
+                          # schémas en carton plein (fond opaque) : jamais de texte posé sur la tête (cadrage serré, retour du 19/12)
+                          + (" .sch-dim { background: radial-gradient(ellipse 90% 60% at 50% 42%, #1a1814, #0a0a0a 70%) !important; }"
+                             " .sch-col { top: 0 !important; bottom: 0; justify-content: center; }" if edl.get("sch_plein") else ""),
                           def_css=DEF_STYLES.get(edl.get("cap_style", "boite"), ""))
     open(os.path.join(project, "index.html"), "w").write(doc)
     report = {"duration": total, "speech": speech_end, "segments": len(segments), "captions": len(cap_html),

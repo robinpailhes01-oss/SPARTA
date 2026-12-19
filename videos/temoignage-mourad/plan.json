@@ -1,0 +1,150 @@
+{
+ "title": "Témoignage coach Mourad — Sparta",
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "c": "rushes/mourad/mourad.mp4",
+  "e": "rushes/mourad/mourad.mp4"
+ },
+ "vf": {
+  "c": "crop=270:480:305:0,scale=1080:1920:flags=lanczos,unsharp=5:5:0.7:3:3:0.3,eq=contrast=1.03:saturation=1.05,fps=30",
+  "e": "crop=270:480:345:0,scale=1080:1920:flags=lanczos,unsharp=5:5:0.7:3:3:0.3,eq=contrast=1.03:saturation=1.05,fps=30"
+ },
+ "cadres": {
+  "c": {
+   "M": {
+    "origin": "50% 22%",
+    "tight_scale": 1.15,
+    "wide_scale": 1.0
+   }
+  },
+  "e": {
+   "M": {
+    "origin": "50% 22%",
+    "tight_scale": 1.15,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "morceaux": [
+  {
+   "prise": "e",
+   "in": 338.38,
+   "out": 341.05,
+   "qui": "M",
+   "cadrage": "serre",
+   "texte": "Je tourne environ à 4000-5000 _ euros par mois."
+  },
+  {
+   "prise": "c",
+   "in": 298.94,
+   "out": 303.05,
+   "qui": "M",
+   "cadrage": "large",
+   "texte": "Vous allez pouvoir tourner à 30 heures semaine, et vous avez 3-4 jours de repos."
+  },
+  {
+   "prise": "e",
+   "in": 4.28,
+   "out": 7.98,
+   "qui": "M",
+   "cadrage": "serre",
+   "texte": "Je m'appelle Mourad, j'ai 37 ans, je suis coach sportif depuis presque 10 ans."
+  },
+  {
+   "prise": "c",
+   "in": 34.86,
+   "out": 37.35,
+   "qui": "M",
+   "cadrage": "large",
+   "texte": "Je travaille avec Sparta Coaching Privé."
+  },
+  {
+   "prise": "c",
+   "in": 72.8,
+   "out": 81.3,
+   "qui": "M",
+   "cadrage": "serre",
+   "texte": "On a la chance vraiment d'avoir cet espace privatisé où on peut vraiment accompagner nos clients dans les meilleures conditions sans se poser la question, est-ce que le matériel est disponible."
+  },
+  {
+   "prise": "c",
+   "in": 84.3,
+   "out": 88.1,
+   "qui": "M",
+   "cadrage": "large",
+   "texte": "On travaille avec du Technogym, vraiment c'est ce qui se fait de mieux en termes de matériel."
+  },
+  {
+   "prise": "c",
+   "in": 174.3,
+   "out": 180.42,
+   "qui": "M",
+   "cadrage": "serre",
+   "texte": "Le coach en fait chez Sparta, l'avantage c'est que tout est prémâché, il a juste à suivre les process et ça fonctionne."
+  },
+  {
+   "prise": "c",
+   "in": 213.08,
+   "out": 220.55,
+   "qui": "M",
+   "cadrage": "large",
+   "texte": "Là chez Sparta, vous avez aussi cette partie où on vous explique comment fidéliser vos clients, comment les garder, et ça, ça fait une stabilité au niveau des revenus."
+  },
+  {
+   "prise": "c",
+   "in": 249.0,
+   "out": 251.58,
+   "qui": "M",
+   "cadrage": "serre",
+   "texte": "J'apprends encore aujourd'hui, pourtant ça fait dix ans que je suis coach."
+  },
+  {
+   "prise": "c",
+   "in": 397.9,
+   "out": 402.4,
+   "qui": "M",
+   "cadrage": "large",
+   "texte": "C'est le cadre, c'est la méthodologie et franchement, qui se fait très peu en France."
+  },
+  {
+   "prise": "c",
+   "in": 402.74,
+   "out": 407.62,
+   "qui": "M",
+   "cadrage": "serre",
+   "texte": "Pour moi, Sparta, ça fait partie de l'élite aujourd'hui en termes de coaching."
+  },
+  {
+   "prise": "c",
+   "in": 409.66,
+   "out": 411.85,
+   "qui": "M",
+   "cadrage": "large",
+   "texte": "Si vous hésitez ou quoi, il faut foncer."
+  }
+ ],
+ "broll": [],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.0
+  },
+  "keywords": [
+   "4000-5000 euros",
+   "30 heures",
+   "jours de repos",
+   "10 ans",
+   "privatisé",
+   "Technogym",
+   "process",
+   "fidéliser",
+   "stabilité",
+   "dix ans",
+   "l'élite",
+   "foncer"
+  ]
+ }
+}

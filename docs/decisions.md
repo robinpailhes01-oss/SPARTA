@@ -1,0 +1,9 @@
+# Décisions — montages Sparta
+
+Une ligne par décision de Robin (ou de Lucas, relayée par Robin), avec sa raison.
+
+- 2026-12-19 · Témoignages adhérents (Coaching) : validés, on passe aux autres montages. Raison : Robin et Lucas sont satisfaits de la série.
+- 2026-12-19 · **Aucune musique** sur les interviews et les vidéos à venir. Raison : demande de Robin, la musique générée sonnait trop « IA ».
+- 2026-12-19 · Chaque transition, effet et plan de coupe doit avoir un sens (illustrer ce qui est dit). Raison : demande de Robin, des montages pertinents et dynamiques.
+- 2026-12-19 · Ordre de travail : d'abord le témoignage du coach Mourad, puis les interventions de Lucas. Raison : choix de Robin.
+- 2026-12-19 · Interventions de Lucas : à découper en reels courts de 30 à 60 s, une idée forte par reel. Raison : choix de Robin.
