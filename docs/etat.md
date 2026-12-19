@@ -8,8 +8,12 @@
   - 2 cartons plein écran (option moteur `sch_plein`) : « 30 h par semaine / 3 à 4 jours de repos » et « Un centre privé / Une méthode clé en main ».
   - Rendu : `bash work/render_seb.sh temoignage-mourad` (sans option musique), puis les 5 premières images noires sont remplacées par la 1re image.
 
+## Appels à l'action (19/12)
+- Ajoutés sur Jennifer, Eline, Manon, Lisa, Daisy (fichiers finis du Drive, outil `tools/reel/add_cta.py`, carte de fin prolongée d'1 s) et sur Mourad (option `end_card.cta` du moteur).
+- Pas encore faits : Anaïs, Nicolas, Julien (absents du dossier Montage fini).
+
 ## En cours
-- Intervention « Col roulé noir MINDSET » (27 min, 4K HDR) téléchargée dans `rushes/interventions/mindset.mov`, transcription en cours → reels courts de 30 à 60 s.
+- Intervention « Col roulé noir MINDSET » (27 min, 4K HDR) téléchargée dans `rushes/interventions/mindset.mov`, transcription faite (`rushes/interventions/mindset.json`, 439 phrases) → reels courts de 30 à 60 s.
 
 ## À faire
 - Interventions « Parcours pro », « polo beige », « décembre » ; nouveaux dossiers Drive : « PLANS 02/12 (Inter + 4 témoignages) » et « Témoignage Franck Romano ».

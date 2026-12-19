@@ -9,3 +9,4 @@ Une ligne par décision de Robin (ou de Lucas, relayée par Robin), avec sa rais
 - 2026-12-19 · Interventions de Lucas : à découper en reels courts de 30 à 60 s, une idée forte par reel. Raison : choix de Robin.
 - 2026-12-19 · Règles de marque de Lucas (« Master Database Automatisation IA ») intégrées dans `docs/regles-sparta.md`, prioritaires sur STYLE.md. Raison : demande de Robin.
 - 2026-12-19 · Témoignage Mourad : accroche « 4 000-5 000 € par mois » retirée, remplacée par « Sparta fait partie de l'élite ». Raison : règle de Lucas, pas de promesse de revenus.
+- 2026-12-19 · Appel à l'action sous le logo de fin : Coaching « RÉSERVEZ VOTRE BILAN FORME OFFERT », Académie « DEMANDE LE PROGRAMME ». Raison : règle de Lucas (un appel à l'action par publication), validé par Robin.
