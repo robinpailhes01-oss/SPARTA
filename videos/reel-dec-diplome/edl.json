@@ -1,0 +1,159 @@
+{
+ "title": "Le diplôme ne te donnera pas de clients — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 2043.68,
+   "out": 2046.7,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 2043.38,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m01",
+   "in": 50.02,
+   "out": 55.66,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 49.72,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large",
+   "flips": [
+    52.9
+   ]
+  },
+  {
+   "id": "m02",
+   "in": 92.18,
+   "out": 95.1,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 91.88,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m03",
+   "in": 3117.42,
+   "out": 3123.22,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 3117.12,
+   "origin": "50% 30%",
+   "tight_scale": 1.0,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m04",
+   "in": 1123.68,
+   "out": 1126.64,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 1123.38,
+   "origin": "45% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m05",
+   "in": 1161.48,
+   "out": 1165.18,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 1161.18,
+   "origin": "45% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  }
+ ],
+ "broll": [],
+ "schemas": [
+  {
+   "type": "checks",
+   "at": 2043.7,
+   "dur": 3.0,
+   "titre": "LE DIPLÔME TE DONNE",
+   "lignes": [
+    [
+     "Le droit d'exercer",
+     true
+    ],
+    [
+     "Des clients",
+     false
+    ]
+   ],
+   "temps": [
+    2044.2,
+    2045.4
+   ],
+   "verdicts": [
+    2044.8,
+    2046.3
+   ],
+   "seg": "m00"
+  },
+  {
+   "type": "flow",
+   "at": 1161.5,
+   "dur": 4.2,
+   "titre": "POUR VIVRE DU MÉTIER",
+   "etapes": [
+    [
+     "Attirer"
+    ],
+    [
+     "Signer"
+    ],
+    [
+     "Transformer"
+    ],
+    [
+     "Fidéliser"
+    ]
+   ],
+   "temps": [
+    1163.6,
+    1164.0,
+    1164.4,
+    1164.8
+   ],
+   "seg": "m05"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "keywords": [
+  "droit d'exercer",
+  "des clients",
+  "vivront encore",
+  "trois ans",
+  "aucune relation",
+  "CQP",
+  "certification",
+  "se spécialiser",
+  "vous différencie",
+  "vivre du métier",
+  "attirer",
+  "fidéliser"
+ ],
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ }
+}

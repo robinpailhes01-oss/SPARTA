@@ -1,0 +1,101 @@
+{
+ "title": "L'IA ne remplacera jamais un coach — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 2166.36,
+   "out": 2169.36,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 2166.06,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m01",
+   "in": 2169.48,
+   "out": 2171.32,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 2169.18,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m02",
+   "in": 2178.6,
+   "out": 2186.8,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 2178.3,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre",
+   "flips": [
+    2183.1
+   ]
+  },
+  {
+   "id": "m03",
+   "in": 2186.94,
+   "out": 2192.48,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 2186.64,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m04",
+   "in": 2398.43,
+   "out": 2400.35,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 2398.13,
+   "origin": "55% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  }
+ ],
+ "broll": [
+  {
+   "src": "assets/broll/b00.mp4",
+   "seg": "m02",
+   "at": 2181.1,
+   "dur": 1.8,
+   "offset": 0
+  }
+ ],
+ "schemas": [],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "keywords": [
+  "métier d'avenir",
+  "l'IA",
+  "présence humaine",
+  "accompagnement",
+  "l'écoute",
+  "15 ans",
+  "décompresser",
+  "coaching privé",
+  "plus sûr",
+  "irremplaçable"
+ ],
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ }
+}

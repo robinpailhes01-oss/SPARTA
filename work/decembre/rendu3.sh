@@ -1,0 +1,8 @@
+#!/bin/bash
+cd /home/user/SPARTA
+p=reel-dec-technique
+python3 tools/reel/assemble_interview.py videos/$p/plan.json videos/$p --sans-video | grep -E "mots"
+python3 tools/reel/engine.py videos/$p | tail -1
+python3 tools/reel/timeline_check.py videos/$p | tail -2
+bash work/render_seb.sh $p && work/finalise.sh $p rushes/finis/decembre
+echo RENDU3-FINI
