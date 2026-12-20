@@ -37,6 +37,6 @@
 - Mettre les reels finis dans le Drive (dossier Montage fini) si Robin le veut.
 
 ## Questions ouvertes
-- Logo Académie pour la carte de fin ?
+- Logo Académie : reçu de Robin le 20/12, en place sur les 6 vidéos Académie (`assets/brand/logo_academie_or_blanc.png`).
 - Mourad en meilleure qualité ?
 - Accord écrit pour la photo avant/après de Nicolas ?

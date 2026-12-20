@@ -60,6 +60,11 @@ def main():
     for d in ("fonts", "brand"):
         for f in os.listdir(os.path.join(ref, "assets", d)):
             shutil.copy(os.path.join(ref, "assets", d, f), os.path.join(A, d, f))
+    # logos de la marque gardés dans le dépôt (ex. logo Académie) : toujours disponibles pour la carte de fin
+    marque = os.path.join(ROOT, "assets", "brand")
+    if os.path.isdir(marque):
+        for f in os.listdir(marque):
+            shutil.copy(os.path.join(marque, f), os.path.join(A, "brand", f))
 
     prises = {k: os.path.join(ROOT, v) for k, v in plan["prises"].items()}
     offsets = {k: 1000.0 * i for i, k in enumerate(prises)}          # timeline commune : une prise tous les 1000 s
