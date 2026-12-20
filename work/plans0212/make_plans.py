@@ -33,7 +33,7 @@ def reel(nom, titre, prises, vf, cadres, OFF, morceaux, keywords, hook, broll=()
          "cadres": cadres, "morceaux": morceaux, "broll": list(broll), "schemas": sch,
          "edl": {"cap_style": "epure", "cap_max_chars": 26, "sch_plein": True, "keywords": keywords,
                  "hook": {"text": hook, "dur": 5.0, "position": "bas"},
-                 "end_card": {"logo": "assets/brand/logo_academie_or_blanc.png", "dur": 2.4, "cta": cta}}}
+                 "end_card": {"logo": "assets/brand/logo_academie_or_blanc.png", "dur": 2.4}}}
     os.makedirs(f"videos/{nom}", exist_ok=True)
     json.dump(p, open(f"videos/{nom}/plan.json", "w"), ensure_ascii=False, indent=1)
     print(nom, round(sum(m["out"] - m["in"] for m in morceaux), 1), "s de parole")
