@@ -1,0 +1,199 @@
+{
+ "title": "Témoignage Julien — Sparta Académie",
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "t": "rushes/plans0212/temoignages/t45.mp4"
+ },
+ "vf": {
+  "t": "scale=1080:1920:flags=lanczos,fps=30"
+ },
+ "cadres": {
+  "t": {
+   "T": {
+    "origin": "47% 34%",
+    "tight_scale": 1.35,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "morceaux": [
+  {
+   "prise": "t",
+   "in": 135.5,
+   "out": 136.78,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 136.88,
+   "out": 141.8,
+   "qui": "T",
+   "cadrage": "large",
+   "texte": "Une chose que je savais pas faire, après, c'était de pouvoir programmer par rapport aux objectifs des uns et des autres."
+  },
+  {
+   "prise": "t",
+   "in": 5.65,
+   "out": 9.95,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 10.8,
+   "out": 17.75,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 22.9,
+   "out": 30.45,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 34.2,
+   "out": 37.95,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 105.85,
+   "out": 111.35,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 142.15,
+   "out": 148.65,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 153.3,
+   "out": 156.35,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 181.55,
+   "out": 186.65,
+   "qui": "T",
+   "cadrage": "large",
+   "texte": "Moi quand je suis rentré ici, j'avais pour projet de lancer du coaching 100 % en ligne."
+  },
+  {
+   "prise": "t",
+   "in": 193.4,
+   "out": 197.7,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 199.3,
+   "out": 202.7,
+   "qui": "T",
+   "cadrage": "large"
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/plans0212/broll/b0083.mp4",
+   "de": 3.0,
+   "morceau": 6,
+   "at": 106.6,
+   "dur": 2.0
+  },
+  {
+   "src": "rushes/plans0212/broll/b0026.mp4",
+   "de": 1.0,
+   "morceau": 8,
+   "at": 153.8,
+   "dur": 1.7
+  },
+  {
+   "src": "rushes/plans0212/broll/b0086.mp4",
+   "de": 23.0,
+   "morceau": 10,
+   "at": 194.4,
+   "dur": 1.8
+  }
+ ],
+ "schemas": [
+  {
+   "type": "flow",
+   "morceau": 7,
+   "at": 142.2,
+   "dur": 6.4,
+   "titre": "PROGRAMMER",
+   "etapes": [
+    [
+     "Le profil"
+    ],
+    [
+     "Les besoins"
+    ],
+    [
+     "Les antécédents"
+    ],
+    [
+     "Adapter"
+    ]
+   ],
+   "temps": [
+    143.2,
+    144.2,
+    145.4,
+    148.2
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "m'entraîner",
+   "programmer",
+   "objectifs",
+   "Julien",
+   "40 ans",
+   "l'immobilier",
+   "reconversion",
+   "transformation physique",
+   "accompagner",
+   "coach",
+   "aider",
+   "professionnels",
+   "vrais coaches",
+   "analyser",
+   "besoins",
+   "antécédents",
+   "adapter",
+   "chacun",
+   "en ligne",
+   "fonctionnel",
+   "présentiel",
+   "centre"
+  ],
+  "hook": {
+   "text": "Julien, 40 ans | ex-entrepreneur | dans l'**immobilier**",
+   "dur": 5.0,
+   "position": "bas"
+  },
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

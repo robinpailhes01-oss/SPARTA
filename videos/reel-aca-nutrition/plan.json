@@ -1,0 +1,193 @@
+{
+ "title": "Coach et nutrition — Sparta Académie",
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "t": "rushes/plans0212/temoignages/t44.mp4"
+ },
+ "vf": {
+  "t": "scale=1080:1920:flags=lanczos,fps=30"
+ },
+ "cadres": {
+  "t": {
+   "T": {
+    "origin": "48% 34%",
+    "tight_scale": 1.35,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "morceaux": [
+  {
+   "prise": "t",
+   "in": 310.75,
+   "out": 315.45,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 297.85,
+   "out": 302.1,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 302.2,
+   "out": 310.25,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 315.75,
+   "out": 318.8,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 324.6,
+   "out": 327.95,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 328.3,
+   "out": 337.0,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 337.6,
+   "out": 339.55,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 342.05,
+   "out": 346.85,
+   "qui": "T",
+   "cadrage": "large",
+   "texte": "Du coup, chez Sparta, on l'apprend de connaître les macros, les protéines, les lipides, les glucides."
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/plans0212/broll/b0057.mp4",
+   "de": 1.0,
+   "morceau": 2,
+   "at": 307.9,
+   "dur": 1.9
+  },
+  {
+   "src": "rushes/plans0212/broll/b0059.mp4",
+   "de": 2.5,
+   "morceau": 6,
+   "at": 337.9,
+   "dur": 1.4
+  },
+  {
+   "src": "rushes/plans0212/broll/b0033.mp4",
+   "de": 20.0,
+   "morceau": 7,
+   "at": 343.9,
+   "dur": 2.0
+  }
+ ],
+ "schemas": [
+  {
+   "type": "vs",
+   "morceau": 3,
+   "at": 315.8,
+   "dur": 3.0,
+   "titre": "CONSEILLER ≠ PRESCRIRE",
+   "gauche": {
+    "icone": "bulle",
+    "titre": "Le coach",
+    "lignes": [
+     "des conseils"
+    ]
+   },
+   "droite": {
+    "icone": "diplome",
+    "titre": "Le diététicien",
+    "lignes": [
+     "les grammages"
+    ]
+   },
+   "temps": [
+    316.0,
+    317.6
+   ]
+  },
+  {
+   "type": "checks",
+   "morceau": 5,
+   "at": 328.35,
+   "dur": 8.6,
+   "titre": "LES 3 LEVIERS",
+   "lignes": [
+    [
+     "Musculation",
+     true
+    ],
+    [
+     "Nutrition",
+     true
+    ],
+    [
+     "Dépense du quotidien",
+     true
+    ]
+   ],
+   "temps": [
+    328.9,
+    331.4,
+    334.6
+   ],
+   "verdicts": [
+    329.4,
+    331.9,
+    335.4
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "grammages",
+   "pas autorisé",
+   "indications",
+   "nutritionnel",
+   "sucré",
+   "protéine",
+   "un fruit",
+   "complémentaire",
+   "diététique",
+   "leviers",
+   "musculation",
+   "nutrition",
+   "dépenses journalières",
+   "hyper important",
+   "Sparta",
+   "macros"
+  ],
+  "hook": {
+   "text": "Coach sportif | la **nutrition** : | jusqu'où ?",
+   "dur": 5.0,
+   "position": "bas"
+  },
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

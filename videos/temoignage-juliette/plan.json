@@ -1,0 +1,193 @@
+{
+ "title": "Témoignage Juliette — Sparta Académie",
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "t": "rushes/plans0212/temoignages/t43.mp4"
+ },
+ "vf": {
+  "t": "scale=1080:1920:flags=lanczos,fps=30"
+ },
+ "cadres": {
+  "t": {
+   "T": {
+    "origin": "42% 30%",
+    "tight_scale": 1.35,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "morceaux": [
+  {
+   "prise": "t",
+   "in": 146.3,
+   "out": 149.4,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 13.5,
+   "out": 14.95,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 15.0,
+   "out": 21.6,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 76.6,
+   "out": 82.9,
+   "qui": "T",
+   "cadrage": "large",
+   "texte": "J'ai choisi Sparta Academy parce qu'on est formé par des professionnels, donc des coachs qui ont de l'expérience."
+  },
+  {
+   "prise": "t",
+   "in": 85.4,
+   "out": 91.0,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 149.7,
+   "out": 155.15,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 155.6,
+   "out": 157.95,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 227.95,
+   "out": 230.0,
+   "qui": "T",
+   "cadrage": "large",
+   "texte": "On est très bien encadrés par les formateurs."
+  },
+  {
+   "prise": "t",
+   "in": 240.0,
+   "out": 242.15,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 242.75,
+   "out": 247.6,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 141.0,
+   "out": 145.7,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 206.85,
+   "out": 207.75,
+   "qui": "T",
+   "cadrage": "serre",
+   "texte": "Ça m'a vraiment lancée."
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/plans0212/broll/b0069.mp4",
+   "de": 42.0,
+   "morceau": 4,
+   "at": 87.6,
+   "dur": 2.2
+  },
+  {
+   "src": "rushes/plans0212/broll/b0047.mp4",
+   "de": 0.1,
+   "morceau": 7,
+   "at": 228.2,
+   "dur": 1.6
+  },
+  {
+   "src": "rushes/plans0212/broll/b0036.mp4",
+   "de": 9.0,
+   "morceau": 9,
+   "at": 244.0,
+   "dur": 1.8
+  }
+ ],
+ "schemas": [
+  {
+   "type": "vs",
+   "morceau": 5,
+   "at": 149.75,
+   "dur": 5.3,
+   "titre": "LA FORMATION",
+   "gauche": {
+    "icone": "livre",
+    "titre": "La théorie",
+    "lignes": [
+     "en cours"
+    ]
+   },
+   "droite": {
+    "icone": "haltere",
+    "titre": "Le terrain",
+    "lignes": [
+     "en pratique"
+    ]
+   },
+   "temps": [
+    150.6,
+    153.4
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "monde du travail",
+   "Juliette",
+   "coach sportif",
+   "transformations physiques",
+   "professionnels",
+   "l'expérience",
+   "terrain",
+   "pratiques",
+   "théorique",
+   "aspects du métier",
+   "encadrés",
+   "formateurs",
+   "informations",
+   "armer",
+   "maman",
+   "sept ans",
+   "lancée"
+  ],
+  "hook": {
+   "text": "Juliette, élève CQP | « Ça m'a vraiment | **lancée** »",
+   "dur": 5.0,
+   "position": "bas"
+  },
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}

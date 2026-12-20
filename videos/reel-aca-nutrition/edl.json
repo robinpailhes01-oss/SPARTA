@@ -1,0 +1,213 @@
+{
+ "title": "Coach et nutrition — Sparta Académie",
+ "fps": 30,
+ "source": "assets/fc/m00.mp4",
+ "words": "assets/facecam.words.json",
+ "segments": [
+  {
+   "id": "m00",
+   "in": 310.75,
+   "out": 315.45,
+   "src": "assets/fc/m00.mp4",
+   "src_offset": 310.45,
+   "origin": "48% 34%",
+   "tight_scale": 1.35,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m01",
+   "in": 297.85,
+   "out": 302.1,
+   "src": "assets/fc/m01.mp4",
+   "src_offset": 297.55,
+   "origin": "48% 34%",
+   "tight_scale": 1.35,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m02",
+   "in": 302.2,
+   "out": 310.25,
+   "src": "assets/fc/m02.mp4",
+   "src_offset": 301.9,
+   "origin": "48% 34%",
+   "tight_scale": 1.35,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m03",
+   "in": 315.75,
+   "out": 318.8,
+   "src": "assets/fc/m03.mp4",
+   "src_offset": 315.45,
+   "origin": "48% 34%",
+   "tight_scale": 1.35,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m04",
+   "in": 324.6,
+   "out": 327.95,
+   "src": "assets/fc/m04.mp4",
+   "src_offset": 324.3,
+   "origin": "48% 34%",
+   "tight_scale": 1.35,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m05",
+   "in": 328.3,
+   "out": 337.0,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 328.0,
+   "origin": "48% 34%",
+   "tight_scale": 1.35,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m06",
+   "in": 337.6,
+   "out": 339.55,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 337.3,
+   "origin": "48% 34%",
+   "tight_scale": 1.35,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m07",
+   "in": 342.05,
+   "out": 346.85,
+   "src": "assets/fc/m07.mp4",
+   "src_offset": 341.75,
+   "origin": "48% 34%",
+   "tight_scale": 1.35,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  }
+ ],
+ "broll": [
+  {
+   "src": "assets/broll/b00.mp4",
+   "seg": "m02",
+   "at": 307.9,
+   "dur": 1.9,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b01.mp4",
+   "seg": "m06",
+   "at": 337.9,
+   "dur": 1.4,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b02.mp4",
+   "seg": "m07",
+   "at": 343.9,
+   "dur": 2.0,
+   "offset": 0
+  }
+ ],
+ "schemas": [
+  {
+   "type": "vs",
+   "at": 315.8,
+   "dur": 3.0,
+   "titre": "CONSEILLER ≠ PRESCRIRE",
+   "gauche": {
+    "icone": "bulle",
+    "titre": "Le coach",
+    "lignes": [
+     "des conseils"
+    ]
+   },
+   "droite": {
+    "icone": "diplome",
+    "titre": "Le diététicien",
+    "lignes": [
+     "les grammages"
+    ]
+   },
+   "temps": [
+    316.0,
+    317.6
+   ],
+   "seg": "m03"
+  },
+  {
+   "type": "checks",
+   "at": 328.35,
+   "dur": 8.6,
+   "titre": "LES 3 LEVIERS",
+   "lignes": [
+    [
+     "Musculation",
+     true
+    ],
+    [
+     "Nutrition",
+     true
+    ],
+    [
+     "Dépense du quotidien",
+     true
+    ]
+   ],
+   "temps": [
+    328.9,
+    331.4,
+    334.6
+   ],
+   "verdicts": [
+    329.4,
+    331.9,
+    335.4
+   ],
+   "seg": "m05"
+  }
+ ],
+ "punch": {
+  "scale": 1.3,
+  "origin": "50% 28%",
+  "first_tight": true
+ },
+ "cap_style": "epure",
+ "cap_max_chars": 26,
+ "sch_plein": true,
+ "keywords": [
+  "grammages",
+  "pas autorisé",
+  "indications",
+  "nutritionnel",
+  "sucré",
+  "protéine",
+  "un fruit",
+  "complémentaire",
+  "diététique",
+  "leviers",
+  "musculation",
+  "nutrition",
+  "dépenses journalières",
+  "hyper important",
+  "Sparta",
+  "macros"
+ ],
+ "hook": {
+  "text": "Coach sportif | la **nutrition** : | jusqu'où ?",
+  "dur": 5.0,
+  "position": "bas"
+ },
+ "end_card": {
+  "logo": "assets/brand/logo_or_blanc.png",
+  "dur": 2.4,
+  "cta": "DEMANDE LE **PROGRAMME**"
+ }
+}

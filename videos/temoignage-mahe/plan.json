@@ -1,0 +1,193 @@
+{
+ "title": "Témoignage Mahé — Sparta Académie",
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "t": "rushes/plans0212/temoignages/t44.mp4"
+ },
+ "vf": {
+  "t": "scale=1080:1920:flags=lanczos,fps=30"
+ },
+ "cadres": {
+  "t": {
+   "T": {
+    "origin": "48% 34%",
+    "tight_scale": 1.35,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "morceaux": [
+  {
+   "prise": "t",
+   "in": 131.0,
+   "out": 134.4,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 14.7,
+   "out": 16.25,
+   "qui": "T",
+   "cadrage": "large",
+   "texte": "Je m'appelle Mahé, j'ai 25 ans."
+  },
+  {
+   "prise": "t",
+   "in": 46.25,
+   "out": 51.65,
+   "qui": "T",
+   "cadrage": "serre",
+   "texte": "Vu que j'étais data analyste avant, je m'ennuyais pas mal au bureau, j'avais besoin d'un métier qui fait sens."
+  },
+  {
+   "prise": "t",
+   "in": 134.45,
+   "out": 141.9,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 142.05,
+   "out": 147.65,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 150.8,
+   "out": 153.75,
+   "qui": "T",
+   "cadrage": "large"
+  },
+  {
+   "prise": "t",
+   "in": 98.6,
+   "out": 102.8,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 252.3,
+   "out": 253.6,
+   "qui": "T",
+   "cadrage": "large",
+   "texte": "Sparta m'a apporté _"
+  },
+  {
+   "prise": "t",
+   "in": 267.3,
+   "out": 269.1,
+   "qui": "T",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "t",
+   "in": 53.55,
+   "out": 63.2,
+   "qui": "T",
+   "cadrage": "large"
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/plans0212/broll/b0030.mp4",
+   "de": 2.0,
+   "morceau": 3,
+   "at": 136.3,
+   "dur": 1.8
+  },
+  {
+   "src": "rushes/plans0212/broll/b0033.mp4",
+   "de": 3.0,
+   "morceau": 5,
+   "at": 151.2,
+   "dur": 1.8
+  },
+  {
+   "src": "rushes/plans0212/broll/b0092.mp4",
+   "de": 9.0,
+   "morceau": 6,
+   "at": 100.0,
+   "dur": 1.9
+  },
+  {
+   "src": "rushes/plans0212/broll/b0090.mp4",
+   "de": 2.0,
+   "morceau": 9,
+   "at": 55.0,
+   "dur": 2.0
+  }
+ ],
+ "schemas": [
+  {
+   "type": "checks",
+   "morceau": 4,
+   "at": 143.6,
+   "dur": 4.0,
+   "titre": "DU CONCRET",
+   "lignes": [
+    [
+     "Les protocoles",
+     true
+    ],
+    [
+     "Les charges",
+     true
+    ],
+    [
+     "Les répétitions",
+     true
+    ]
+   ],
+   "temps": [
+    144.5,
+    146.2,
+    146.9
+   ],
+   "verdicts": [
+    145.2,
+    146.6,
+    147.3
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "keywords": [
+   "tout appris",
+   "Mahé",
+   "25 ans",
+   "data analyste",
+   "ennuyais",
+   "fait sens",
+   "micmacs",
+   "TikTok",
+   "concret",
+   "protocoles",
+   "charges",
+   "répétitions",
+   "pratiquant",
+   "progression",
+   "formateurs",
+   "accompagnés",
+   "confiance en moi",
+   "meilleure des missions"
+  ],
+  "hook": {
+   "text": "Mahé, 25 ans | ex-data **analyste**",
+   "dur": 5.0,
+   "position": "bas"
+  },
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  }
+ }
+}
