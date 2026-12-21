@@ -1,10 +1,10 @@
-# État — montages Sparta (20/12/2026)
+# État — montages Sparta (21/12/2026)
 
 ## Fait
 - Témoignages adhérents Coaching (Jennifer, Julien, Eline, Manon, Lisa, Daisy, Anaïs, Nicolas) : validés.
 - Témoignage du coach **Mourad** (Académie) : `videos/temoignage-mourad/`, 53 s, sans musique (source 848×480, image un peu molle).
-- **30 reels tirés des interventions de Lucas**, tous sans musique, sous-titres Montserrat, carte logo or à la fin
-  avec « DEMANDE LE PROGRAMME » (Académie) ; un seul en appel Coaching (« Seul, ça ne marche pas »).
+- **30 reels tirés des interventions de Lucas**, tous sans musique, sous-titres Montserrat, carte de fin avec le logo seul
+  (Académie ; un seul Coaching : « Seul, ça ne marche pas »).
   Chaque reel est vérifié avant envoi (tête jamais coupée, sous-titres relus, pas d'image parasite, son ~ −17 dB).
 
   | Intervention | Reels | Dossier des fichiers finis | Plans |
@@ -26,9 +26,11 @@
   pas de noms de concurrents ni d'élèves, pas de promesse de diplôme, d'emploi ou de financement.
 - `parcours.mov`, `polo.mov`, `decembre.mov` effacés du disque local (copie du Drive) pour faire de la place.
 
-## Appels à l'action
-- Ajoutés sur Jennifer, Eline, Manon, Lisa, Daisy, Mourad et tous les reels d'interventions.
-- Pas encore faits : Anaïs, Nicolas, Julien (absents du dossier Montage fini).
+## Carte de fin (signature)
+- Logo seul, sans texte dessous (décision du 20/12). L'appel à l'action va dans la légende de la publication.
+- Académie → logo SPARTA ACADÉMIE ; Coaching → logo « Centre de coaching privé ».
+- Les anciennes versions avec le texte sous le logo (Daisy, Eline, Jennifer, Lisa, Manon) sont rangées dans `rushes/anciennes-versions/`.
+- En cours le 21/12 : nouveau rendu des 30 reels d'interventions + Mourad (`work/sans_cta/rendu.sh`, journal `rendu.log`).
 
 ## À faire
 - Retour de Robin / Lucas sur les 30 reels. Lucas doit valider « J'ai perdu le sens » (histoire personnelle).

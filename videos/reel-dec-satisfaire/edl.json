@@ -125,8 +125,7 @@
   "ils vont venir"
  ],
  "end_card": {
-  "logo": "assets/brand/logo_or_blanc.png",
-  "dur": 2.4,
-  "cta": "DEMANDE LE **PROGRAMME**"
+  "logo": "assets/brand/logo_academie_or_blanc.png",
+  "dur": 2.4
  }
 }
