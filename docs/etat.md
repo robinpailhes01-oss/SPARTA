@@ -18,6 +18,10 @@
   témoignages d'élèves CQP **Naïla, Juliette, Mahé, Julien, Franck** + reel « Coach et nutrition » (extrait de Mahé).
   Fichiers : `rushes/finis/academie-temoignages/`, plans : `work/plans0212/make_plans.py` + `fixes.py`.
   B-rolls = le cours du même jour (on voit ces élèves en classe, et le formateur). Question de l'intervieweur coupée.
+  **Version 3 (21/12, retours de Robin)** rendue, vérifiée et envoyée : fondus entre les plans, schéma en haut de l'image
+  (plus d'écran noir), mots réparés (« très professionnels », « magistraux », « 25 ans », « Sparta m'a apporté »),
+  rires de Juliette retirés, plus de B-rolls. Attend l'avis de Robin puis la validation de Lucas.
+  Pas d'images de Franck à l'entraînement pour l'instant (demandé à Robin).
   Retiré : « financement très intéressant » (Mahé), « bien gagner votre vie » (Franck), « débuter dès janvier » (Juliette).
 - Méthode : `make_plans.py` écrit les `plan.json`, puis `fixes.py` (corrections de sous-titres, même nombre de mots),
   puis assemble → engine → timeline_check → `work/render_seb.sh` → `work/finalise.sh`. Toujours un rendu à la fois.
