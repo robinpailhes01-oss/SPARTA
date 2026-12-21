@@ -28,7 +28,7 @@
   {
    "prise": "t",
    "in": 14.7,
-   "out": 16.25,
+   "out": 16.5,
    "qui": "T",
    "cadrage": "large",
    "texte": "Je m'appelle Mahé, j'ai 25 ans."
@@ -53,7 +53,7 @@
    "in": 142.05,
    "out": 147.65,
    "qui": "T",
-   "cadrage": "serre"
+   "cadrage": "large"
   },
   {
    "prise": "t",
@@ -71,18 +71,19 @@
   },
   {
    "prise": "t",
-   "in": 252.3,
-   "out": 253.6,
+   "in": 252.55,
+   "out": 253.22,
    "qui": "T",
    "cadrage": "large",
-   "texte": "Sparta m'a apporté _"
+   "texte": "Sparta m'a apporté"
   },
   {
    "prise": "t",
    "in": 267.3,
-   "out": 269.1,
+   "out": 268.92,
    "qui": "T",
-   "cadrage": "serre"
+   "cadrage": "serre",
+   "texte": "de la confiance en moi _"
   },
   {
    "prise": "t",
@@ -120,45 +121,49 @@
    "morceau": 9,
    "at": 55.0,
    "dur": 2.0
+  },
+  {
+   "src": "rushes/plans0212/broll/b0086.mp4",
+   "de": 28.0,
+   "morceau": 9,
+   "at": 58.4,
+   "dur": 1.8
   }
  ],
  "schemas": [
   {
-   "type": "checks",
+   "type": "icones",
    "morceau": 4,
    "at": 143.6,
    "dur": 4.0,
    "titre": "DU CONCRET",
-   "lignes": [
-    [
-     "Les protocoles",
-     true
-    ],
-    [
-     "Les charges",
-     true
-    ],
-    [
-     "Les répétitions",
-     true
-    ]
+   "colonnes": 3,
+   "items": [
+    {
+     "icone": "contrat",
+     "texte": "Les protocoles"
+    },
+    {
+     "icone": "haltere",
+     "texte": "Les charges"
+    },
+    {
+     "icone": "cible",
+     "texte": "Les répétitions"
+    }
    ],
    "temps": [
-    144.5,
-    146.2,
-    146.9
-   ],
-   "verdicts": [
     145.2,
-    146.6,
-    147.3
+    146.4,
+    147.0
    ]
   }
  ],
  "edl": {
   "cap_style": "epure",
   "cap_max_chars": 26,
-  "sch_plein": true,
+  "sch_haut": true,
+  "fondu_th": 0.3,
   "keywords": [
    "tout appris",
    "Mahé",
@@ -185,9 +190,8 @@
    "position": "bas"
   },
   "end_card": {
-   "logo": "assets/brand/logo_or_blanc.png",
-   "dur": 2.4,
-   "cta": "DEMANDE LE **PROGRAMME**"
+   "logo": "assets/brand/logo_academie_or_blanc.png",
+   "dur": 2.4
   }
  }
 }

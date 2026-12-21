@@ -39,10 +39,10 @@
   },
   {
    "id": "m03",
-   "in": 76.6,
-   "out": 82.9,
+   "in": 141.0,
+   "out": 145.7,
    "src": "assets/fc/m03.mp4",
-   "src_offset": 76.3,
+   "src_offset": 140.7,
    "origin": "42% 30%",
    "tight_scale": 1.35,
    "wide_scale": 1.0,
@@ -50,10 +50,10 @@
   },
   {
    "id": "m04",
-   "in": 85.4,
-   "out": 91.0,
+   "in": 76.6,
+   "out": 82.9,
    "src": "assets/fc/m04.mp4",
-   "src_offset": 85.1,
+   "src_offset": 76.3,
    "origin": "42% 30%",
    "tight_scale": 1.35,
    "wide_scale": 1.0,
@@ -61,10 +61,10 @@
   },
   {
    "id": "m05",
-   "in": 149.7,
-   "out": 155.15,
+   "in": 85.4,
+   "out": 91.0,
    "src": "assets/fc/m05.mp4",
-   "src_offset": 149.4,
+   "src_offset": 85.1,
    "origin": "42% 30%",
    "tight_scale": 1.35,
    "wide_scale": 1.0,
@@ -72,9 +72,20 @@
   },
   {
    "id": "m06",
+   "in": 149.7,
+   "out": 155.15,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 149.4,
+   "origin": "42% 30%",
+   "tight_scale": 1.35,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m07",
    "in": 155.6,
    "out": 157.95,
-   "src": "assets/fc/m06.mp4",
+   "src": "assets/fc/m07.mp4",
    "src_offset": 155.3,
    "origin": "42% 30%",
    "tight_scale": 1.35,
@@ -82,10 +93,10 @@
    "cadrage": "serre"
   },
   {
-   "id": "m07",
+   "id": "m08",
    "in": 227.95,
    "out": 230.0,
-   "src": "assets/fc/m07.mp4",
+   "src": "assets/fc/m08.mp4",
    "src_offset": 227.65,
    "origin": "42% 30%",
    "tight_scale": 1.35,
@@ -93,10 +104,10 @@
    "cadrage": "large"
   },
   {
-   "id": "m08",
+   "id": "m09",
    "in": 240.0,
    "out": 242.15,
-   "src": "assets/fc/m08.mp4",
+   "src": "assets/fc/m09.mp4",
    "src_offset": 239.7,
    "origin": "42% 30%",
    "tight_scale": 1.35,
@@ -104,57 +115,56 @@
    "cadrage": "serre"
   },
   {
-   "id": "m09",
+   "id": "m10",
    "in": 242.75,
    "out": 247.6,
-   "src": "assets/fc/m09.mp4",
+   "src": "assets/fc/m10.mp4",
    "src_offset": 242.45,
    "origin": "42% 30%",
    "tight_scale": 1.35,
    "wide_scale": 1.0,
    "cadrage": "large"
-  },
-  {
-   "id": "m10",
-   "in": 141.0,
-   "out": 145.7,
-   "src": "assets/fc/m10.mp4",
-   "src_offset": 140.7,
-   "origin": "42% 30%",
-   "tight_scale": 1.35,
-   "wide_scale": 1.0,
-   "cadrage": "serre"
-  },
-  {
-   "id": "m11",
-   "in": 206.85,
-   "out": 207.75,
-   "src": "assets/fc/m11.mp4",
-   "src_offset": 206.55,
-   "origin": "42% 30%",
-   "tight_scale": 1.35,
-   "wide_scale": 1.0,
-   "cadrage": "serre"
   }
  ],
  "broll": [
   {
    "src": "assets/broll/b00.mp4",
+   "seg": "m02",
+   "at": 17.7,
+   "dur": 1.9,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b01.mp4",
    "seg": "m04",
+   "at": 79.6,
+   "dur": 1.9,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b02.mp4",
+   "seg": "m05",
    "at": 87.6,
    "dur": 2.2,
    "offset": 0
   },
   {
-   "src": "assets/broll/b01.mp4",
+   "src": "assets/broll/b03.mp4",
    "seg": "m07",
+   "at": 156.55,
+   "dur": 1.15,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b04.mp4",
+   "seg": "m08",
    "at": 228.2,
    "dur": 1.6,
    "offset": 0
   },
   {
-   "src": "assets/broll/b02.mp4",
-   "seg": "m09",
+   "src": "assets/broll/b05.mp4",
+   "seg": "m10",
    "at": 244.0,
    "dur": 1.8,
    "offset": 0
@@ -184,7 +194,7 @@
     150.6,
     153.4
    ],
-   "seg": "m05"
+   "seg": "m06"
   }
  ],
  "punch": {
@@ -194,7 +204,8 @@
  },
  "cap_style": "epure",
  "cap_max_chars": 26,
- "sch_plein": true,
+ "sch_haut": true,
+ "fondu_th": 0.3,
  "keywords": [
   "monde du travail",
   "Juliette",
@@ -211,11 +222,10 @@
   "informations",
   "armer",
   "maman",
-  "sept ans",
-  "lancée"
+  "sept ans"
  ],
  "hook": {
-  "text": "Juliette, élève CQP | « Ça m'a vraiment | **lancée** »",
+  "text": "Juliette, élève CQP | maman à plein temps | pendant **7 ans**",
   "dur": 5.0,
   "position": "bas"
  },

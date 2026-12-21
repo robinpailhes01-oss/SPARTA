@@ -140,22 +140,50 @@
  "broll": [
   {
    "src": "assets/broll/b00.mp4",
+   "seg": "m03",
+   "at": 14.0,
+   "dur": 1.8,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b01.mp4",
+   "seg": "m04",
+   "at": 26.0,
+   "dur": 2.0,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b02.mp4",
+   "seg": "m05",
+   "at": 35.2,
+   "dur": 1.8,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b03.mp4",
    "seg": "m06",
    "at": 106.6,
    "dur": 2.0,
    "offset": 0
   },
   {
-   "src": "assets/broll/b01.mp4",
+   "src": "assets/broll/b04.mp4",
    "seg": "m08",
-   "at": 153.8,
-   "dur": 1.7,
+   "at": 154.4,
+   "dur": 1.5,
    "offset": 0
   },
   {
-   "src": "assets/broll/b02.mp4",
+   "src": "assets/broll/b05.mp4",
    "seg": "m10",
    "at": 194.4,
+   "dur": 1.8,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b06.mp4",
+   "seg": "m11",
+   "at": 200.0,
    "dur": 1.8,
    "offset": 0
   }
@@ -196,7 +224,8 @@
  },
  "cap_style": "epure",
  "cap_max_chars": 26,
- "sch_plein": true,
+ "sch_haut": true,
+ "fondu_th": 0.3,
  "keywords": [
   "m'entraîner",
   "programmer",

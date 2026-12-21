@@ -411,12 +411,22 @@ def build(project):
             s1 = round(s0 * PUSH_TH, 4)
             tweens.append(f'tl.fromTo("#thf-{sid}", {{scale: {s0}}}, {{scale: {s1}, '
                           f'duration: {round(r1 - r0, 3)}, ease: "none", immediateRender: false}}, {r0});')
-            if soft and (prev_end is not None or si > 0):       # le plan (ou le nouveau cadre) se pose
+            fondu_th = edl.get("fondu_th")
+            if fondu_th and si > 0 and prev_end is None:        # fondu enchaîné depuis le plan précédent (retour Robin du 21/12)
+                tweens.append(f'tl.fromTo("#thf-{sid}", {{opacity: 0}}, {{opacity: 1, duration: {fondu_th}, ease: "power1.inOut", immediateRender: false}}, {r0});')
+            elif soft and (prev_end is not None or si > 0):     # le plan (ou le nouveau cadre) se pose
                 tweens.append(f'tl.fromTo("#thp-{sid}", {{scale: {SETTLE_S}}}, {{scale: 1, duration: {SETTLE}, '
                               f'ease: "power2.out", immediateRender: false}}, {r0});')
             th_windows.append((r0, r1, sid))
             prev_end = s1
             tight = not tight
+        if edl.get("fondu_th") and si < len(segments) - 1:   # queue muette du plan sortant, sous le fondu du plan suivant
+            fq = edl["fondu_th"]
+            parts.append(
+                f'<div class="frame" id="tqf-{sid}" style="z-index:{z};transform-origin:{org}">'
+                f'<video id="tq-{sid}" src="{src}" data-start="{round(t0 + d, 3)}" data-duration="{fq}" '
+                f'data-media-start="{round(mstart + d, 3)}" data-track-index="12" muted playsinline{grade_attr}></video></div>')
+            tweens.append(f'tl.set("#tqf-{sid}", {{scale: {prev_end}}}, 0);')
         if soft and si == len(segments) - 1:
             last, ov = True, 0.3                            # dernier plan : se prolonge sous le fondu du carton de fin
             parts.append(
@@ -659,7 +669,9 @@ def build(project):
                 anim.append(f'tl.fromTo("#{sid}-r{k}", {{opacity: 0, y: 14}}, {{opacity: 1, y: 0, duration: 0.4, ease: "power2.out"}}, {ts});')
                 anim.append(f'tl.fromTo("#{sid}-r{k} .sch-fill", {{scaleX: 0}}, {{scaleX: 1, duration: 1.0, ease: "power2.inOut"}}, {round(ts + 0.25, 3)});')
         parts.append(f'<div id="{sid}" class="clip sch" data-start="{t0}" data-duration="{d}" data-track-index="{11 + si}" style="z-index:{z+2}">'
-                     f'<div class="sch-dim"></div><div class="sch-col">{"".join(body)}</div></div>')
+                     f'<div class="sch-dim"></div><div class="sch-col"'
+                     + (f' style="transform: scale({sc["echelle"]}); top: 36px"' if sc.get("echelle") else "")   # schéma réduit (tête haute dans le cadre)
+                     + f'>{"".join(body)}</div></div>')
         tweens.append(f'tl.fromTo("#{sid} .sch-dim", {{opacity: 0}}, {{opacity: 1, duration: 0.35, ease: "power1.out"}}, {t0});')
         tweens += anim
         tweens.append(f'tl.to("#{sid}", {{opacity: 0, duration: 0.4, ease: "power1.in"}}, {round(t0 + d - 0.4, 3)});')
@@ -846,7 +858,11 @@ def build(project):
                           + (" video { filter: grayscale(1) contrast(1.06); }" if edl.get("noir_blanc") else "")
                           # schémas en carton plein (fond opaque) : jamais de texte posé sur la tête (cadrage serré, retour du 19/12)
                           + (" .sch-dim { background: radial-gradient(ellipse 90% 60% at 50% 42%, #1a1814, #0a0a0a 70%) !important; }"
-                             " .sch-col { top: 0 !important; bottom: 0; justify-content: center; }" if edl.get("sch_plein") else ""),
+                             " .sch-col { top: 0 !important; bottom: 0; justify-content: center; }" if edl.get("sch_plein") else "")
+                          # schémas en haut de l'image, la personne reste visible en plan large (retour Robin du 21/12 : plus d'écran noir)
+                          + (" .sch-dim { background: linear-gradient(to bottom, rgba(0,0,0,0.82) 0px, rgba(0,0,0,0.62) 380px, rgba(0,0,0,0) 620px) !important; }"
+                             " .sch-col { top: 56px !important; transform: scale(0.82); transform-origin: 50% 0%; }"
+                             " .sch-arrow { height: 30px !important; } .sch-title { margin-bottom: 22px !important; }" if edl.get("sch_haut") else ""),
                           def_css=DEF_STYLES.get(edl.get("cap_style", "boite"), ""))
     open(os.path.join(project, "index.html"), "w").write(doc)
     report = {"duration": total, "speech": speech_end, "segments": len(segments), "captions": len(cap_html),

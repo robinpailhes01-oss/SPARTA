@@ -2,15 +2,15 @@
 comptées comme un mot) et deux coupes à reprendre (Julien : « Une chose » coupé, « chacun » coupé ;
 Franck : on s'arrête avant « donc c'était super chouette »)."""
 import json
-FIX = {("temoignage-naila", 3): "_ Le Pilates, je pratiquais déjà.",
+FIX = {("temoignage-naila", 3): "Le Pilates, je pratiquais déjà.",
        ("temoignage-naila", 4): "je ne connaissais pas tout ce qui était biomécanique, _ le rapport avec le corps, etc. Et donc du coup, le fait d'en apprendre plus aussi sur la musculation.",
        ("temoignage-naila", 6): "Ils nous suivent vachement sur ce qu'on veut faire.",
        ("temoignage-naila", 8): "très dans la discussion, pas nécessairement comme des cours magistraux.",
-       ("temoignage-juliette", 3): "J'ai choisi Sparta Academy parce qu'on est formé par des professionnels, donc des coachs qui ont de l'expérience.",
-       ("temoignage-juliette", 7): "On est très bien encadrés par les formateurs.",
-       ("temoignage-juliette", 11): "Ça m'a vraiment lancée.",
+       ("temoignage-juliette", 4): "J'ai choisi Sparta Academy parce qu'on est formé par des professionnels, donc des coachs qui ont de l'expérience.",
+       ("temoignage-juliette", 8): "On est très bien encadrés par les formateurs.",
        ("temoignage-mahe", 1): "Je m'appelle Mahé, j'ai 25 ans.",
-       ("temoignage-mahe", 7): "Sparta m'a apporté _",
+       ("temoignage-mahe", 7): "Sparta m'a apporté",
+       ("temoignage-mahe", 8): "de la confiance en moi _",
        ("reel-aca-nutrition", 7): "Du coup, chez Sparta, on l'apprend de connaître les macros, les protéines, les lipides, les glucides.",
        ("temoignage-franck", 2): "J'ai choisi de faire une reconversion _ professionnelle. J'ai été tatoueur.",
        ("temoignage-franck", 6): "Profs vraiment terribles qui savent de quoi ils parlent.",

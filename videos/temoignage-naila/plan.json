@@ -41,18 +41,18 @@
   },
   {
    "prise": "t",
-   "in": 62.85,
+   "in": 63.25,
    "out": 64.6,
    "qui": "T",
    "cadrage": "large",
-   "texte": "_ Le Pilates, je pratiquais déjà."
+   "texte": "Le Pilates, je pratiquais déjà."
   },
   {
    "prise": "t",
    "in": 65.85,
    "out": 74.15,
    "qui": "T",
-   "cadrage": "serre",
+   "cadrage": "large",
    "texte": "je ne connaissais pas tout ce qui était biomécanique, _ le rapport avec le corps, etc. Et donc du coup, le fait d'en apprendre plus aussi sur la musculation."
   },
   {
@@ -73,14 +73,14 @@
   {
    "prise": "t",
    "in": 131.95,
-   "out": 136.95,
+   "out": 137.18,
    "qui": "T",
    "cadrage": "large"
   },
   {
    "prise": "t",
    "in": 138.6,
-   "out": 142.95,
+   "out": 143.07,
    "qui": "T",
    "cadrage": "serre",
    "texte": "très dans la discussion, pas nécessairement comme des cours magistraux."
@@ -141,8 +141,8 @@
   {
    "type": "checks",
    "morceau": 4,
-   "at": 65.9,
-   "dur": 8.2,
+   "at": 67.3,
+   "dur": 6.8,
    "titre": "J'AI DÉCOUVERT",
    "lignes": [
     [
@@ -173,7 +173,8 @@
  "edl": {
   "cap_style": "epure",
   "cap_max_chars": 26,
-  "sch_plein": true,
+  "sch_haut": true,
+  "fondu_th": 0.3,
   "keywords": [
    "agréablement surprise",
    "me régale",
@@ -200,9 +201,8 @@
    "position": "bas"
   },
   "end_card": {
-   "logo": "assets/brand/logo_or_blanc.png",
-   "dur": 2.4,
-   "cta": "DEMANDE LE **PROGRAMME**"
+   "logo": "assets/brand/logo_academie_or_blanc.png",
+   "dur": 2.4
   }
  }
 }

@@ -39,10 +39,10 @@
   },
   {
    "id": "m03",
-   "in": 62.85,
+   "in": 63.25,
    "out": 64.6,
    "src": "assets/fc/m03.mp4",
-   "src_offset": 62.55,
+   "src_offset": 62.95,
    "origin": "45% 32%",
    "tight_scale": 1.35,
    "wide_scale": 1.0,
@@ -57,7 +57,7 @@
    "origin": "45% 32%",
    "tight_scale": 1.35,
    "wide_scale": 1.0,
-   "cadrage": "serre"
+   "cadrage": "large"
   },
   {
    "id": "m05",
@@ -84,7 +84,7 @@
   {
    "id": "m07",
    "in": 131.95,
-   "out": 136.95,
+   "out": 137.18,
    "src": "assets/fc/m07.mp4",
    "src_offset": 131.65,
    "origin": "45% 32%",
@@ -95,7 +95,7 @@
   {
    "id": "m08",
    "in": 138.6,
-   "out": 142.95,
+   "out": 143.07,
    "src": "assets/fc/m08.mp4",
    "src_offset": 138.3,
    "origin": "45% 32%",
@@ -170,8 +170,8 @@
  "schemas": [
   {
    "type": "checks",
-   "at": 65.9,
-   "dur": 8.2,
+   "at": 67.3,
+   "dur": 6.8,
    "titre": "J'AI DÉCOUVERT",
    "lignes": [
     [
@@ -207,7 +207,8 @@
  },
  "cap_style": "epure",
  "cap_max_chars": 26,
- "sch_plein": true,
+ "sch_haut": true,
+ "fondu_th": 0.3,
  "keywords": [
   "agréablement surprise",
   "me régale",

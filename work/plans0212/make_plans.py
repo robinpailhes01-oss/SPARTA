@@ -31,7 +31,7 @@ def reel(nom, titre, prises, vf, cadres, OFF, morceaux, keywords, hook, broll=()
         sch.append(s)
     p = {"title": f"{titre} — Sparta Académie", "fps": 30, "modele": "large-v3", "prises": prises, "vf": vf,
          "cadres": cadres, "morceaux": morceaux, "broll": list(broll), "schemas": sch,
-         "edl": {"cap_style": "epure", "cap_max_chars": 26, "sch_plein": True, "keywords": keywords,
+         "edl": {"cap_style": "epure", "cap_max_chars": 26, "sch_haut": True, "fondu_th": 0.3, "keywords": keywords,
                  "hook": {"text": hook, "dur": 5.0, "position": "bas"},
                  "end_card": {"logo": "assets/brand/logo_academie_or_blanc.png", "dur": 2.4}}}
     os.makedirs(f"videos/{nom}", exist_ok=True)
@@ -47,12 +47,12 @@ dji("t42", "45% 32%", "temoignage-naila", "Témoignage Naïla", [
   M("t", 212.85, 217.70, "serre"),          # m00 hook : agréablement surprise, aujourd'hui je me régale
   M("t", 7.00, 8.50, "large"),              # m01 je m'appelle Naïla
   M("t", 13.45, 17.00, "serre"),            # m02 je fais ce CQP pour devenir prof de Pilates (b-roll elle en cours)
-  M("t", 62.85, 64.60, "large"),            # m03 le Pilates, je pratiquais déjà
-  M("t", 65.85, 74.15, "serre"),            # m04 biomécanique, le corps, la musculation (carte)
+  M("t", 63.25, 64.60, "large"),            # m03 le Pilates, je pratiquais déjà
+  M("t", 65.85, 74.15, "large"),            # m04 biomécanique, le corps, la musculation (carte)
   M("t", 74.70, 78.95, "large"),            # m05 ça m'a énormément appris
   M("t", 107.60, 110.30, "serre"),          # m06 ils nous suivent sur ce qu'on veut faire (b-roll)
-  M("t", 131.95, 136.95, "large"),          # m07 le rapport avec les intervenants, très professionnels
-  M("t", 138.60, 142.95, "serre"),          # m08 dans la discussion, pas des cours magistraux (b-roll prof)
+  M("t", 131.95, 137.18, "large"),          # m07 le rapport avec les intervenants, très professionnels
+  M("t", 138.60, 143.07, "serre"),          # m08 dans la discussion, pas des cours magistraux (b-roll prof)
   M("t", 147.55, 150.75, "large"),          # m09 ça facilite l'échange et la compréhension (b-roll elle)
   M("t", 207.40, 212.50, "serre"),          # m10 j'étais sceptique sur la musculation
   M("t", 229.80, 232.65, "large"),          # m11 j'ai complètement changé d'avis
@@ -64,7 +64,7 @@ dji("t42", "45% 32%", "temoignage-naila", "Témoignage Naïla", [
         {"src": B("0039"), "de": 6.2, "morceau": 6, "at": 108.0, "dur": 1.8},
         {"src": B("0077"), "de": 1.0, "morceau": 8, "at": 139.4, "dur": 2.0},
         {"src": B("0048"), "de": 0.1, "morceau": 9, "at": 148.2, "dur": 1.6}],
- schemas=[{"type": "checks", "morceau": 4, "at": 65.9, "dur": 8.2, "titre": "J'AI DÉCOUVERT",
+ schemas=[{"type": "checks", "morceau": 4, "at": 67.3, "dur": 6.8, "titre": "J'AI DÉCOUVERT",
            "lignes": [["La biomécanique", True], ["Le corps", True], ["La musculation", True]],
            "temps": [67.6, 69.2, 73.4], "verdicts": [68.2, 69.7, 73.9]}])
 
@@ -73,23 +73,26 @@ dji("t43", "42% 30%", "temoignage-juliette", "Témoignage Juliette", [
   M("t", 146.30, 149.40, "serre"),          # m00 hook : ça m'a remis un pied dans le monde du travail
   M("t", 13.50, 14.95, "large"),            # m01 je m'appelle Juliette
   M("t", 15.00, 21.60, "serre"),            # m02 coach pour accompagner des transformations physiques
-  M("t", 76.60, 82.90, "large"),            # m03 formée par des professionnels, des coachs qui ont de l'expérience
-  M("t", 85.40, 91.00, "serre"),            # m04 beaucoup sur le terrain, beaucoup de pratique (b-roll pratique)
+  M("t", 141.00, 145.70, "large"),          # m03 j'étais maman à plein temps pendant sept ans
+  M("t", 76.60, 82.90, "serre"),            # m03 formée par des professionnels, des coachs qui ont de l'expérience
+  M("t", 85.40, 91.00, "large"),            # m04 beaucoup sur le terrain, beaucoup de pratique (b-roll pratique)
   M("t", 149.70, 155.15, "large"),          # m05 pas seulement théorique : travailler sur le terrain (carte)
   M("t", 155.60, 157.95, "serre"),          # m06 tous les aspects du métier
   M("t", 227.95, 230.00, "large"),          # m07 très bien encadrés par les formateurs (b-roll elle)
   M("t", 240.00, 242.15, "serre"),          # m08 c'est pas juste nous donner des informations
   M("t", 242.75, 247.60, "large"),          # m09 c'est nous armer pour ce qui nous attend
-  M("t", 141.00, 145.70, "serre"),          # m10 j'étais maman à plein temps pendant sept ans
-  M("t", 206.85, 207.75, "serre"),          # m11 ça m'a vraiment lancée
+  # « ça m'a vraiment lancée » (fin) retiré : elle rit en le disant (retour Robin du 21/12)
  ], ["monde du travail", "Juliette", "coach sportif", "transformations physiques", "professionnels",
      "l'expérience", "terrain", "pratiques", "théorique", "aspects du métier", "encadrés", "formateurs",
-     "informations", "armer", "maman", "sept ans", "lancée"],
- "Juliette, élève CQP | « Ça m'a vraiment | **lancée** »",
- broll=[{"src": B("0069"), "de": 42.0, "morceau": 4, "at": 87.6, "dur": 2.2},
-        {"src": B("0047"), "de": 0.1, "morceau": 7, "at": 228.2, "dur": 1.6},
-        {"src": B("0036"), "de": 9.0, "morceau": 9, "at": 244.0, "dur": 1.8}],
- schemas=[{"type": "vs", "morceau": 5, "at": 149.75, "dur": 5.3, "titre": "LA FORMATION",
+     "informations", "armer", "maman", "sept ans"],
+ "Juliette, élève CQP | maman à plein temps | pendant **7 ans**",
+ broll=[{"src": B("0069"), "de": 70.0, "morceau": 2, "at": 17.7, "dur": 1.9},
+        {"src": B("0084"), "de": 5.0, "morceau": 4, "at": 79.6, "dur": 1.9},
+        {"src": B("0069"), "de": 42.0, "morceau": 5, "at": 87.6, "dur": 2.2},
+        {"src": B("0086"), "de": 2.0, "morceau": 7, "at": 156.55, "dur": 1.15},
+        {"src": B("0047"), "de": 0.1, "morceau": 8, "at": 228.2, "dur": 1.6},
+        {"src": B("0036"), "de": 9.0, "morceau": 10, "at": 244.0, "dur": 1.8}],
+ schemas=[{"type": "vs", "morceau": 6, "at": 149.75, "dur": 5.3, "titre": "LA FORMATION",
            "gauche": {"icone": "livre", "titre": "La théorie", "lignes": ["en cours"]},
            "droite": {"icone": "haltere", "titre": "Le terrain", "lignes": ["en pratique"]},
            "temps": [150.6, 153.4]}])
@@ -97,14 +100,14 @@ dji("t43", "42% 30%", "temoignage-juliette", "Témoignage Juliette", [
 # MAHÉ — ex-data analyste, elle cherchait un métier qui a du sens.
 dji("t44", "48% 34%", "temoignage-mahe", "Témoignage Mahé", [
   M("t", 131.00, 134.40, "serre"),          # m00 hook : j'ai tout appris sur le métier de coach
-  M("t", 14.70, 16.25, "large"),            # m01 je m'appelle Mahé, 25 ans
+  M("t", 14.70, 16.50, "large"),            # m01 je m'appelle Mahé, 25 ans
   M("t", 46.25, 51.65, "serre", texte="Vu que j'étais data analyste avant, je m'ennuyais pas mal au bureau, j'avais besoin d'un métier qui fait sens."),
   M("t", 134.45, 141.90, "large"),          # m03 mes petits micmacs, les vidéos TikTok
-  M("t", 142.05, 147.65, "serre"),          # m04 c'est du concret : protocoles, charges, répétitions (carte)
+  M("t", 142.05, 147.65, "large"),          # m04 c'est du concret : protocoles, charges, répétitions (carte)
   M("t", 150.80, 153.75, "large"),          # m05 suivre un pratiquant, mesurer sa progression (b-roll)
   M("t", 98.60, 102.80, "serre"),           # m06 des bons formateurs, bien accompagnés (b-roll prof)
-  M("t", 252.30, 253.60, "large"),          # m07 Sparta m'a apporté
-  M("t", 268.20, 269.10, "serre"),          # m08 de la confiance en moi
+  M("t", 252.55, 253.22, "large"),          # m07 Sparta m'a apporté
+  M("t", 268.20, 268.92, "serre"),          # m08 de la confiance en moi
   M("t", 53.55, 63.20, "large"),            # m09 accompagner des personnes : la meilleure des missions
  ], ["tout appris", "Mahé", "25 ans", "data analyste", "ennuyais", "fait sens", "micmacs", "TikTok", "concret",
      "protocoles", "charges", "répétitions", "pratiquant", "progression", "formateurs", "accompagnés",
@@ -113,10 +116,12 @@ dji("t44", "48% 34%", "temoignage-mahe", "Témoignage Mahé", [
  broll=[{"src": B("0030"), "de": 2.0, "morceau": 3, "at": 136.3, "dur": 1.8},
         {"src": B("0033"), "de": 3.0, "morceau": 5, "at": 151.2, "dur": 1.8},
         {"src": B("0092"), "de": 9.0, "morceau": 6, "at": 100.0, "dur": 1.9},
-        {"src": B("0090"), "de": 2.0, "morceau": 9, "at": 55.0, "dur": 2.0}],
- schemas=[{"type": "checks", "morceau": 4, "at": 143.6, "dur": 4.0, "titre": "DU CONCRET",
-           "lignes": [["Les protocoles", True], ["Les charges", True], ["Les répétitions", True]],
-           "temps": [144.5, 146.2, 146.9], "verdicts": [145.2, 146.6, 147.3]}])
+        {"src": B("0090"), "de": 2.0, "morceau": 9, "at": 55.0, "dur": 2.0},
+        {"src": B("0086"), "de": 28.0, "morceau": 9, "at": 58.4, "dur": 1.8}],
+ schemas=[{"type": "icones", "morceau": 4, "at": 143.6, "dur": 4.0, "titre": "DU CONCRET", "colonnes": 3,
+           "items": [{"icone": "contrat", "texte": "Les protocoles"}, {"icone": "haltere", "texte": "Les charges"},
+                     {"icone": "cible", "texte": "Les répétitions"}],
+           "temps": [145.2, 146.4, 147.0]}])
 
 # MAHÉ (bis) — coach et nutrition : conseiller oui, peser les grammages non.
 dji("t44", "48% 34%", "reel-aca-nutrition", "Coach et nutrition", [
@@ -161,9 +166,13 @@ dji("t45", "47% 34%", "temoignage-julien-cqp", "Témoignage Julien", [
      "transformation physique", "accompagner", "coach", "aider", "professionnels", "vrais coaches", "analyser",
      "besoins", "antécédents", "adapter", "chacun", "en ligne", "fonctionnel", "présentiel", "centre"],
  "Julien, 40 ans | ex-entrepreneur | dans l'**immobilier**",
- broll=[{"src": B("0083"), "de": 3.0, "morceau": 6, "at": 106.6, "dur": 2.0},
-        {"src": B("0026"), "de": 1.0, "morceau": 8, "at": 153.8, "dur": 1.7},
-        {"src": B("0086"), "de": 23.0, "morceau": 10, "at": 194.4, "dur": 1.8}],
+ broll=[{"src": B("0063"), "de": 0.5, "morceau": 3, "at": 14.0, "dur": 1.8},
+        {"src": B("0069"), "de": 20.0, "morceau": 4, "at": 26.0, "dur": 2.0},
+        {"src": B("0069"), "de": 95.0, "morceau": 5, "at": 35.2, "dur": 1.8},
+        {"src": B("0083"), "de": 3.0, "morceau": 6, "at": 106.6, "dur": 2.0},
+        {"src": B("0026"), "de": 1.0, "morceau": 8, "at": 154.4, "dur": 1.5},
+        {"src": B("0086"), "de": 23.0, "morceau": 10, "at": 194.4, "dur": 1.8},
+        {"src": B("0083"), "de": 8.0, "morceau": 11, "at": 200.0, "dur": 1.8}],
  schemas=[{"type": "flow", "morceau": 7, "at": 142.2, "dur": 6.4, "titre": "PROGRAMMER",
            "etapes": [["Le profil"], ["Les besoins"], ["Les antécédents"], ["Adapter"]],
            "temps": [143.2, 144.2, 145.4, 148.2]}])
@@ -173,7 +182,7 @@ F1, F2 = R + "franck/IMG_5664.MOV", R + "franck/IMG_5665.MOV"
 reel("temoignage-franck", "Témoignage Franck", {"a": F1, "b": F2},
      {"a": "scale=1080:1920:flags=lanczos," + TM, "b": "crop=1215:2160:1312:0,scale=1080:1920:flags=lanczos," + TM},
      {"a": {"T": {"origin": "47% 32%", "tight_scale": 1.7, "wide_scale": 1.25}},
-      "b": {"T": {"origin": "50% 30%", "tight_scale": 1.45, "wide_scale": 1.1}}},
+      "b": {"T": {"origin": "50% 30%", "tight_scale": 1.45, "wide_scale": 1.0}}},
      {"a": 0, "b": 1000}, [
   M("a", 84.00, 88.60, "serre"),            # m00 hook : pas un simple numéro de dossier
   M("b", 11.35, 13.25, "large"),            # m01 je m'appelle Franck, 36 ans
@@ -191,9 +200,11 @@ reel("temoignage-franck", "Témoignage Franck", {"a": F1, "b": F2},
      "perte de poids", "transmettre", "durable", "infrastructure", "profs", "de quoi ils parlent", "business",
      "intervenants", "comprendre", "le temps", "chacun", "vers le haut", "fonce"],
  "Franck, 36 ans | ex-**tatoueur**",
- broll=[{"src": B("0089"), "de": 20.0, "morceau": 5, "at": 28.3, "dur": 1.1},
+ broll=[{"src": B("0069"), "de": 60.0, "morceau": 4, "at": 14.4, "dur": 2.0},
+        {"src": B("0089"), "de": 20.0, "morceau": 5, "at": 28.3, "dur": 1.1},
         {"src": B("0092"), "de": 9.5, "morceau": 6, "at": 31.6, "dur": 1.6},
+        {"src": B("0084"), "de": 15.0, "morceau": 8, "at": 106.3, "dur": 1.8},
         {"src": B("0077"), "de": 5.0, "morceau": 9, "at": 111.6, "dur": 2.0}],
- schemas=[{"type": "checks", "morceau": 7, "at": 35.15, "dur": 4.8, "titre": "AU PROGRAMME",
+ schemas=[{"type": "checks", "morceau": 7, "at": 35.15, "dur": 4.8, "titre": "AU PROGRAMME", "echelle": 0.66,
            "lignes": [["Le sport", True], ["La diète", True], ["Anato & physio", True], ["Le business", True]],
            "temps": [35.5, 36.7, 37.9, 39.4], "verdicts": [35.9, 37.1, 38.4, 39.7]}])

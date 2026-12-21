@@ -181,7 +181,8 @@
  },
  "cap_style": "epure",
  "cap_max_chars": 26,
- "sch_plein": true,
+ "sch_haut": true,
+ "fondu_th": 0.3,
  "keywords": [
   "grammages",
   "pas autorisé",

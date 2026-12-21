@@ -18,7 +18,7 @@
   {
    "id": "m01",
    "in": 14.7,
-   "out": 16.25,
+   "out": 16.5,
    "src": "assets/fc/m01.mp4",
    "src_offset": 14.4,
    "origin": "48% 34%",
@@ -57,7 +57,7 @@
    "origin": "48% 34%",
    "tight_scale": 1.35,
    "wide_scale": 1.0,
-   "cadrage": "serre"
+   "cadrage": "large"
   },
   {
    "id": "m05",
@@ -83,10 +83,10 @@
   },
   {
    "id": "m07",
-   "in": 252.3,
-   "out": 253.6,
+   "in": 252.55,
+   "out": 253.22,
    "src": "assets/fc/m07.mp4",
-   "src_offset": 252.0,
+   "src_offset": 252.25,
    "origin": "48% 34%",
    "tight_scale": 1.35,
    "wide_scale": 1.0,
@@ -95,7 +95,7 @@
   {
    "id": "m08",
    "in": 267.3,
-   "out": 269.1,
+   "out": 268.92,
    "src": "assets/fc/m08.mp4",
    "src_offset": 267.0,
    "origin": "48% 34%",
@@ -143,37 +143,40 @@
    "at": 55.0,
    "dur": 2.0,
    "offset": 0
+  },
+  {
+   "src": "assets/broll/b04.mp4",
+   "seg": "m09",
+   "at": 58.4,
+   "dur": 1.8,
+   "offset": 0
   }
  ],
  "schemas": [
   {
-   "type": "checks",
+   "type": "icones",
    "at": 143.6,
    "dur": 4.0,
    "titre": "DU CONCRET",
-   "lignes": [
-    [
-     "Les protocoles",
-     true
-    ],
-    [
-     "Les charges",
-     true
-    ],
-    [
-     "Les répétitions",
-     true
-    ]
+   "colonnes": 3,
+   "items": [
+    {
+     "icone": "contrat",
+     "texte": "Les protocoles"
+    },
+    {
+     "icone": "haltere",
+     "texte": "Les charges"
+    },
+    {
+     "icone": "cible",
+     "texte": "Les répétitions"
+    }
    ],
    "temps": [
-    144.5,
-    146.2,
-    146.9
-   ],
-   "verdicts": [
     145.2,
-    146.6,
-    147.3
+    146.4,
+    147.0
    ],
    "seg": "m04"
   }
@@ -185,7 +188,8 @@
  },
  "cap_style": "epure",
  "cap_max_chars": 26,
- "sch_plein": true,
+ "sch_haut": true,
+ "fondu_th": 0.3,
  "keywords": [
   "tout appris",
   "Mahé",

@@ -23,7 +23,7 @@
    "src_offset": 1011.05,
    "origin": "50% 30%",
    "tight_scale": 1.45,
-   "wide_scale": 1.1,
+   "wide_scale": 1.0,
    "cadrage": "large"
   },
   {
@@ -34,7 +34,7 @@
    "src_offset": 1013.08,
    "origin": "50% 30%",
    "tight_scale": 1.45,
-   "wide_scale": 1.1,
+   "wide_scale": 1.0,
    "cadrage": "serre"
   },
   {
@@ -67,7 +67,7 @@
    "src_offset": 1027.75,
    "origin": "50% 30%",
    "tight_scale": 1.45,
-   "wide_scale": 1.1,
+   "wide_scale": 1.0,
    "cadrage": "large"
   },
   {
@@ -78,7 +78,7 @@
    "src_offset": 1030.7,
    "origin": "50% 30%",
    "tight_scale": 1.45,
-   "wide_scale": 1.1,
+   "wide_scale": 1.0,
    "cadrage": "serre"
   },
   {
@@ -89,7 +89,7 @@
    "src_offset": 1034.8,
    "origin": "50% 30%",
    "tight_scale": 1.45,
-   "wide_scale": 1.1,
+   "wide_scale": 1.0,
    "cadrage": "large"
   },
   {
@@ -140,20 +140,34 @@
  "broll": [
   {
    "src": "assets/broll/b00.mp4",
+   "seg": "m04",
+   "at": 14.4,
+   "dur": 2.0,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b01.mp4",
    "seg": "m05",
    "at": 1028.3,
    "dur": 1.1,
    "offset": 0
   },
   {
-   "src": "assets/broll/b01.mp4",
+   "src": "assets/broll/b02.mp4",
    "seg": "m06",
    "at": 1031.6,
    "dur": 1.6,
    "offset": 0
   },
   {
-   "src": "assets/broll/b02.mp4",
+   "src": "assets/broll/b03.mp4",
+   "seg": "m08",
+   "at": 106.3,
+   "dur": 1.8,
+   "offset": 0
+  },
+  {
+   "src": "assets/broll/b04.mp4",
    "seg": "m09",
    "at": 111.6,
    "dur": 2.0,
@@ -196,6 +210,7 @@
     1038.4,
     1039.7
    ],
+   "echelle": 0.66,
    "seg": "m07"
   }
  ],
@@ -206,7 +221,8 @@
  },
  "cap_style": "epure",
  "cap_max_chars": 26,
- "sch_plein": true,
+ "sch_haut": true,
+ "fondu_th": 0.3,
  "keywords": [
   "numéro de dossier",
   "être humain",
