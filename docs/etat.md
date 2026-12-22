@@ -31,6 +31,7 @@
 - `parcours.mov`, `polo.mov`, `decembre.mov` effacés du disque local (copie du Drive) pour faire de la place.
 
 ## Carte de fin (signature)
+- 22/12 : les 31 vidéos (30 reels + Mourad) refaites avec le logo seul, vérifiées et envoyées à Robin. Il les dépose lui-même dans le Drive « Montage fini » de Lucas.
 - Logo seul, sans texte dessous (décision du 20/12). L'appel à l'action va dans la légende de la publication.
 - Académie → logo SPARTA ACADÉMIE ; Coaching → logo « Centre de coaching privé ».
 - Les anciennes versions avec le texte sous le logo (Daisy, Eline, Jennifer, Lisa, Manon) sont rangées dans `rushes/anciennes-versions/`.
@@ -46,3 +47,6 @@
 - Logo Académie : reçu de Robin le 20/12, en place sur les 6 vidéos Académie (`assets/brand/logo_academie_or_blanc.png`).
 - Mourad en meilleure qualité ?
 - Accord écrit pour la photo avant/après de Nicolas ?
+
+## Drive de Robin plein (22/12)
+- Vidéos lourdes déjà exploitées, à supprimer par Robin (je ne peux pas) : IMG_5333 2.MOV (Parcours pro, 11,5 Go, copie chez Lucas), IMG_5280 3.MOV (cours 43 min, reels 28-35, 18,7 Go), IMG_5279 4.MOV (14,8 Go, sans doute le cours de 44 min, à vérifier). Puis vider la corbeille.
