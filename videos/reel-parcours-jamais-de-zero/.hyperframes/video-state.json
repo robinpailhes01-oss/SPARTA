@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "cde8227c-b199-45ad-96eb-e80677ccda4b",
-  "currentRevision": "41667e44-47a8-40ea-8cee-e5d376547456",
+  "currentRevision": "b2580f80-aba8-4d1c-b2f0-0c67c277f7c2",
   "pendingChanges": false,
   "files": {
     "assets/brand/logo_or_blanc.png": {
@@ -41,16 +41,16 @@
       "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/34/34017b7b533b57f51d36cb6742952b3f420787002a45bdcd1384a146ef9a8c48"
     },
     "edl.json": {
-      "hash": "1dd66ddb21d5a6401fbdedfae41b5abf5f21b18f5079e4cdb05b043987c9752f",
-      "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/1d/1dd66ddb21d5a6401fbdedfae41b5abf5f21b18f5079e4cdb05b043987c9752f"
+      "hash": "4fc464fc4d2626a489c5386de34f19d9704f94052e897fab60135dea9d77e390",
+      "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/4f/4fc464fc4d2626a489c5386de34f19d9704f94052e897fab60135dea9d77e390"
     },
     "hyperframes.json": {
       "hash": "ad5dadeef78a520800a9e5cdd27a92ff5ac37f11b6a07f611b6b52b9f8c79a17",
       "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/ad/ad5dadeef78a520800a9e5cdd27a92ff5ac37f11b6a07f611b6b52b9f8c79a17"
     },
     "index.html": {
-      "hash": "0f6287f8b36e78c639f439d832a3e9b299eb9e701ee68910b9e7e3e33a7e26e9",
-      "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/0f/0f6287f8b36e78c639f439d832a3e9b299eb9e701ee68910b9e7e3e33a7e26e9"
+      "hash": "03c911c311219150ce0ed0fdb9ee2aec717cb4f9f5f24cb99a5e1a3465fd9c11",
+      "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/03/03c911c311219150ce0ed0fdb9ee2aec717cb4f9f5f24cb99a5e1a3465fd9c11"
     },
     "meta.json": {
       "hash": "0f85de0ae966d74dc865b8254dfb389a9a318cf15e65178b13780e1c815b43f0",
@@ -65,8 +65,8 @@
       "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/8e/8e8c45b3b6ce5e235dc1517a47d9f426a3ad3162cf28175563be9a9f358fd255"
     },
     "renders.log": {
-      "hash": "9b5ad7c7ce6bb071cef6d22c50e25a16b7507155efed8dcfe676640f3cae94d1",
-      "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/9b/9b5ad7c7ce6bb071cef6d22c50e25a16b7507155efed8dcfe676640f3cae94d1"
+      "hash": "adc8362344543074f36b214e6c70292778568bce5de9112fa1829aa0868b374a",
+      "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/ad/adc8362344543074f36b214e6c70292778568bce5de9112fa1829aa0868b374a"
     },
     "assets/fc/m00.mp4": {
       "hash": "61393cb981c8510f33a7cdf900698e194dd8ae018e371083a88d51bf6b284535",
@@ -91,6 +91,10 @@
     "assets/fc/m05.mp4": {
       "hash": "04d1db7af62dab6a0d5da8cb19f4770eea8374390337dfb7ebd8e876faeab2a7",
       "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/04/04d1db7af62dab6a0d5da8cb19f4770eea8374390337dfb7ebd8e876faeab2a7"
+    },
+    "assets/brand/logo_academie_or_blanc.png": {
+      "hash": "ac4467af78f94741bf51007291793003e25fed4d56fb03696c305c84c8d615d9",
+      "content": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/ac/ac4467af78f94741bf51007291793003e25fed4d56fb03696c305c84c8d615d9"
     }
   },
   "revisions": {
@@ -116,6 +120,33 @@
           "after": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/8e/8e8c45b3b6ce5e235dc1517a47d9f426a3ad3162cf28175563be9a9f358fd255"
         }
       }
+    },
+    "b2580f80-aba8-4d1c-b2f0-0c67c277f7c2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797934026669,
+      "endedAt": 1797934026677,
+      "files": {
+        "assets/brand/logo_academie_or_blanc.png": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/ac/ac4467af78f94741bf51007291793003e25fed4d56fb03696c305c84c8d615d9"
+        },
+        "edl.json": {
+          "before": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/1d/1dd66ddb21d5a6401fbdedfae41b5abf5f21b18f5079e4cdb05b043987c9752f",
+          "after": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/4f/4fc464fc4d2626a489c5386de34f19d9704f94052e897fab60135dea9d77e390"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/0f/0f6287f8b36e78c639f439d832a3e9b299eb9e701ee68910b9e7e3e33a7e26e9",
+          "after": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/03/03c911c311219150ce0ed0fdb9ee2aec717cb4f9f5f24cb99a5e1a3465fd9c11"
+        },
+        "renders.log": {
+          "before": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/9b/9b5ad7c7ce6bb071cef6d22c50e25a16b7507155efed8dcfe676640f3cae94d1",
+          "after": "/root/.cache/hyperframes/history/cde8227c-b199-45ad-96eb-e80677ccda4b/blobs/ad/adc8362344543074f36b214e6c70292778568bce5de9112fa1829aa0868b374a"
+        }
+      }
     }
   },
   "checks": {
@@ -130,8 +161,8 @@
   },
   "renders": {
     "latest": {
-      "id": "3ff947b1-5d5c-4d69-8708-4b5ce11ca787",
-      "completedAt": 1797684595312,
+      "id": "04520e1a-4113-462e-801e-9ae7e075ae7b",
+      "completedAt": 1797934134740,
       "output": "/home/user/SPARTA/videos/reel-parcours-jamais-de-zero/renders/reel-parcours-jamais-de-zero-image.mp4",
       "status": "completed",
       "revision": null
