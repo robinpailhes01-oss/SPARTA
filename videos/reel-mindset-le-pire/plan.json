@@ -83,7 +83,7 @@
   {
    "prise": "t",
    "in": 100.3,
-   "out": 102.95,
+   "out": 103.45,
    "qui": "L",
    "cadrage": "large",
    "texte": "_ Du coup, tu banalises un peu la situation, elle devient normale."
@@ -130,9 +130,8 @@
   "cap_max_chars": 26,
   "sch_plein": true,
   "end_card": {
-   "logo": "assets/brand/logo_or_blanc.png",
-   "dur": 2.4,
-   "cta": "DEMANDE LE **PROGRAMME**"
+   "logo": "assets/brand/logo_academie_or_blanc.png",
+   "dur": 2.4
   },
   "keywords": [
    "le pire",

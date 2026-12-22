@@ -83,13 +83,13 @@
   {
    "prise": "wa",
    "in": 296.6,
-   "out": 303.95,
+   "out": 305.85,
    "qui": "L",
    "cadrage": "serre",
    "flips": [
     299.5
    ],
-   "texte": "On en apprend toujours. J'ai encore fait des formations. Ça fait 10 ans que je suis coach et que j'ai accompagné je ne sais pas combien de personnes. J'ai encore fait des formations."
+   "texte": "On en apprend toujours. J'ai encore fait des formations. Ça fait 10 ans que je suis coach et que j'ai accompagné je ne sais pas combien de personnes. J'ai encore fait des formations techniques, il n'y a pas longtemps."
   }
  ],
  "broll": [],
@@ -98,7 +98,7 @@
    "type": "bars",
    "morceau": 3,
    "at": 421.2,
-   "dur": 5.3,
+   "dur": 7.0,
    "titre": "TA NOTE EN TECHNIQUE",
    "lignes": [
     [
@@ -113,8 +113,8 @@
     ]
    ],
    "temps": [
-    421.8,
-    425.8
+    421.6,
+    423.6
    ]
   }
  ],
@@ -123,9 +123,8 @@
   "cap_max_chars": 26,
   "sch_plein": true,
   "end_card": {
-   "logo": "assets/brand/logo_or_blanc.png",
-   "dur": 2.4,
-   "cta": "DEMANDE LE **PROGRAMME**"
+   "logo": "assets/brand/logo_academie_or_blanc.png",
+   "dur": 2.4
   },
   "keywords": [
    "ce que vous ne savez pas",

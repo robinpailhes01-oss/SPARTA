@@ -50,3 +50,10 @@
 
 ## Drive de Robin plein (22/12)
 - Vidéos lourdes déjà exploitées, à supprimer par Robin (je ne peux pas) : IMG_5333 2.MOV (Parcours pro, 11,5 Go, copie chez Lucas), IMG_5280 3.MOV (cours 43 min, reels 28-35, 18,7 Go), IMG_5279 4.MOV (14,8 Go, sans doute le cours de 44 min, à vérifier). Puis vider la corbeille.
+
+## Retours de Robin du 22/12 (Mindset et Parcours pro)
+- Mindset 5 « le pire » (« normale ») et Mindset 8 « responsabilité » (« coaching ») : mots entiers. Refaits, vérifiés et envoyés.
+- Parcours 1 « à fond » (« vision »), 2 « compétence » (mots entiers, blancs retirés, schéma en haut et réduit pour ne pas passer sur la tête), 3 « cours vivants » (dernier mot), 5 « niveau » (schéma 7 s, fin jusqu'à « il n'y a pas longtemps »). Refaits, vérifiés et envoyés.
+- Mindset 4 et 6, Parcours 4 et 6, Polo 1 : validés par Robin.
+- Test Higgsfield sur Mindset « excuses » : dans rushes/finis/tests/, en attente de l'avis de Robin. 40 crédits restants.
+- Source Parcours pro re-téléchargée dans rushes/interventions/parcours.mov (copie de Lucas).

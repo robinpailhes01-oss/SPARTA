@@ -15,7 +15,7 @@ BASE = {
 AC, SG = "rushes/coaching/action1.mp4", "rushes/coaching/smallgroup.mp4"
 def crop(cx): return f"crop=608:1080:{int(min(max(cx * 1920 - 304, 0), 1312))}:0,"
 EDL = {"cap_style": "epure", "cap_max_chars": 26, "sch_plein": True,
-       "end_card": {"logo": "assets/brand/logo_or_blanc.png", "dur": 2.4, "cta": "DEMANDE LE **PROGRAMME**"}}
+       "end_card": {"logo": "assets/brand/logo_academie_or_blanc.png", "dur": 2.4}}
 def M(p, a, b, cad, flips=None): 
     d = {"prise": p, "in": a, "out": b, "qui": "L", "cadrage": cad}
     if flips: d["flips"] = flips

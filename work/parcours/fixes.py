@@ -2,12 +2,10 @@
 import json
 F = {
  "reel-parcours-competence": {"texte": {
-   3: "Nouvelles attentes clients, méthodes, outils, évolution réglementaire, votre projet doit évoluer avec vos compétences.",
-   4: "Une mauvaise logique, ce serait une logique un peu opportuniste. Je fais une formation Pilates ou kettlebell parce que j'ai vu sur Instagram que c'était la mode en ce moment."},
-   "out": {2: 71.8}},                                    # « il faut se spécialiser » était coupé
+   6: "Nouvelles attentes clients, méthodes, outils, évolution réglementaire, votre projet doit évoluer avec vos compétences."}},
  "reel-parcours-niveau": {"texte": {
    3: "Des personnes qui ont des standards beaucoup plus hauts et qui sont à un niveau beaucoup plus haut et qui vous évaluent à vous, peut-être qu'ils vous mettent un sur cinq.",
-   4: "On en apprend toujours. J'ai encore fait des formations. Ça fait 10 ans que je suis coach et que j'ai accompagné je ne sais pas combien de personnes. J'ai encore fait des formations."}},
+   4: "On en apprend toujours. J'ai encore fait des formations. Ça fait 10 ans que je suis coach et que j'ai accompagné je ne sais pas combien de personnes. J'ai encore fait des formations techniques, il n'y a pas longtemps."}},
  "reel-parcours-veille": {"texte": {0: "Faire _ la veille n'est pas scroller sur Insta ou TikTok."},
    "out": {3: 672.6, 4: 686.9}},                         # coupe nette après « pas plus » ; « en conséquence » entier
  "reel-parcours-cours-vivants": {"texte": {

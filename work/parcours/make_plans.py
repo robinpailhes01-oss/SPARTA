@@ -16,13 +16,13 @@ OFF = {"a": 0, "b": 1000, "wa": 2000, "wb": 3000}
 SG = "rushes/coaching/smallgroup.mp4"
 def crop(cx): return f"crop=608:1080:{int(min(max(cx * 1920 - 304, 0), 1312))}:0,"
 EDL = {"cap_style": "epure", "cap_max_chars": 26, "sch_plein": True,
-       "end_card": {"logo": "assets/brand/logo_or_blanc.png", "dur": 2.4, "cta": "DEMANDE LE **PROGRAMME**"}}
+       "end_card": {"logo": "assets/brand/logo_academie_or_blanc.png", "dur": 2.4}}
 def M(p, a, b, cad, flips=None, texte=None):
     d = {"prise": p, "in": a, "out": b, "qui": "L", "cadrage": cad}
     if flips: d["flips"] = flips
     if texte: d["texte"] = texte
     return d
-def reel(nom, titre, morceaux, keywords, broll=(), schemas=()):
+def reel(nom, titre, morceaux, keywords, broll=(), schemas=(), edl=None):
     sch = []
     for s in schemas:
         o = OFF[morceaux[s["morceau"]]["prise"]]; s = dict(s)
@@ -30,25 +30,31 @@ def reel(nom, titre, morceaux, keywords, broll=(), schemas=()):
             if k in s: s[k] = [round(x + o, 3) for x in s[k]]
         sch.append(s)
     p = {**BASE, "title": titre + " — Sparta Académie", "morceaux": morceaux, "broll": list(broll), "schemas": sch,
-         "edl": {**EDL, "keywords": keywords}}
+         "edl": {**EDL, **(edl or {}), "keywords": keywords}}
     os.makedirs(f"videos/{nom}", exist_ok=True)
     json.dump(p, open(f"videos/{nom}/plan.json", "w"), ensure_ascii=False, indent=1)
     print(nom, round(sum(m["out"] - m["in"] for m in morceaux), 1), "s de parole")
 
 # P1 — d'abord la compétence, ensuite la formation (le titre de sa diapo).
 reel("reel-parcours-competence", "D'abord la compétence", [
-  M("a", 104.7, 106.5, "serre"),                  # m00 hook
-  M("wa", 60.9, 65.6, "large", [63.3]),          # m01 le CQP n'est qu'une étape (la diapo est à l'écran)
-  M("a", 66.7, 71.4, "serre", [70.5]),           # m02 on se met en règle, comme le bac : il faut se spécialiser
-  M("a", 72.1, 76.45, "large"),                   # m03 votre projet doit évoluer avec vos compétences
-  M("wa", 107.3, 114.8, "serre", [111.4]),       # m04 mauvaise logique : la mode Instagram
-  M("a", 116.2, 125.9, "serre"),                  # m05 bonne logique : projet à 3 ans → certification adaptée
-  M("a", 127.1, 129.95, "large", [128.6]),       # m06 la stratégie avant l'opportunité
+  # 22/12 retours de Robin : mots entiers (« formation », « compétences », « adaptée ») et blancs retirés.
+  M("a", 104.7, 106.75, "serre"),                 # m00 hook
+  M("wa", 60.9, 62.55, "large"),                  # m01 c'est une étape dans le parcours ?
+  M("a", 64.4, 65.6, "serre"),                    # m02 c'est une seule étape (2 s de blanc retirées)
+  M("a", 66.7, 68.0, "large"),                    # m03 on se met en règle,
+  M("a", 68.4, 69.15, "serre"),                   # m04 comme le bac,
+  M("a", 70.45, 71.8, "large"),                   # m05 il faut se spécialiser
+  M("a", 72.1, 76.8, "serre"),                    # m06 votre projet doit évoluer avec vos compétences
+  M("wa", 107.65, 108.85, "large"),               # m07 mauvaise logique,
+  M("wa", 109.25, 114.8, "serre", [111.4]),      # m08 la mode Instagram
+  M("a", 116.2, 126.3, "large"),                  # m09 bonne logique : projet à 3 ans → certification adaptée
+  M("a", 127.1, 127.7, "serre"),                  # m10 donc
+  M("a", 128.05, 129.95, "large"),                # m11 d'abord la stratégie avant l'opportunité
  ], ["la compétence", "la formation", "une seule étape", "se spécialiser", "vos compétences", "opportuniste", "la mode",
      "stratégique", "certification adaptée", "la stratégie", "l'opportunité"],
- schemas=[{"type": "flow", "morceau": 5, "at": 116.3, "dur": 9.5, "titre": "BONNE LOGIQUE",
-           "etapes": [["Un projet à 3 ans"], ["La compétence", "qui manque"], ["La certification", "adaptée"]],
-           "temps": [117.6, 122.4, 124.8]}])
+ schemas=[{"type": "flow", "morceau": 9, "at": 116.3, "dur": 9.9, "titre": "BONNE LOGIQUE", "echelle": 0.62,
+           "etapes": [["Un projet à 3 ans"], ["La compétence qui manque"], ["La certification adaptée"]],
+           "temps": [117.6, 122.4, 124.8]}], edl={"sch_plein": False, "sch_haut": True})
 
 # P2 — tu ne sais pas ce que tu ne sais pas : rester humble et continuer à se former.
 reel("reel-parcours-niveau", "Tu ne sais pas ce que tu ne sais pas", [
@@ -56,12 +62,12 @@ reel("reel-parcours-niveau", "Tu ne sais pas ce que tu ne sais pas", [
   M("wa", 258.7, 262.0, "large"),                 # m01 vous vous mettez 4 sur 5, attention
   M("a", 263.3, 268.55, "serre", [265.8]),       # m02 ça nous a pris des années de terrain
   M("a", 421.1, 426.55, "large"),                 # m03 quelqu'un de plus haut niveau vous mettrait 1 sur 5
-  M("wa", 296.6, 303.95, "serre", [299.5]),      # m04 10 ans de coaching et encore des formations
+  M("wa", 296.6, 305.85, "serre", [299.5]),      # m04 (22/12 : jusqu'à « il n'y a pas longtemps », fin moins brutale) 10 ans de coaching et encore des formations
  ], ["ce que vous ne savez pas", "on est loin", "4 sur 5", "attention", "années de terrain", "standards", "1 sur 5",
      "on en apprend toujours", "10 ans", "des formations"],
- schemas=[{"type": "bars", "morceau": 3, "at": 421.2, "dur": 5.3, "titre": "TA NOTE EN TECHNIQUE",
+ schemas=[{"type": "bars", "morceau": 3, "at": 421.2, "dur": 7.0, "titre": "TA NOTE EN TECHNIQUE",
            "lignes": [["Ce que tu penses", "4 / 5", 0.8], ["Vu par plus fort que toi", "1 / 5", 0.2]],
-           "temps": [421.8, 425.8]}])
+           "temps": [421.6, 423.6]}])
 
 # P3 — la veille, ce n'est pas scroller sur Insta (la méthode en étapes).
 reel("reel-parcours-veille", "La veille, ce n'est pas scroller", [
@@ -90,7 +96,7 @@ reel("reel-parcours-cours-vivants", "En règle et des cours qui plaisent", [
   M("b", 949.9, 957.55, "serre", [953.0]),       # m04 selon le public : faut que ça bouge
   M("wb", 963.3, 965.45, "serre"),                # m05 ton studio, faut qu'il tourne
   M("b", 966.7, 972.75, "serre"),                 # m06 te protéger (loi, sécurité) sinon tu fermes
-  M("b", 973.3, 976.25, "large", [975.3]),       # m07 et il faut que tu vives : un studio rempli
+  M("b", 973.3, 976.95, "large", [975.3]),       # m07 et il faut que tu vives : un studio rempli
  ], ["hyper chiant", "s'amusent pas", "le feu", "satisfaction client", "c'est le CQP", "ça bouge", "ça pète",
      "tourner ton studio", "tu fermes la boutique", "rempli"],
  broll=[{"src": SG, "de": 21.0, "vf": crop(.5), "morceau": 4, "at": 955.6, "dur": 1.8}],   # « faut que ça bouge, que ça pète »
@@ -104,7 +110,7 @@ reel("reel-parcours-a-fond", "Tu le fais à fond", [
   M("wb", 1099.6, 1107.5, "large", [1104.3]),    # m01 cardio boxing, circuit training : ça m'éclatait
   M("b", 1114.5, 1115.35, "serre"),               # m02 j'ai jamais rechigné
   M("wb", 1138.1, 1149.35, "serre", [1142.0]),   # m03 le patron te demande de dépanner un cours de 20
-  M("b", 1153.4, 1161.75, "serre", [1157.8]),    # m04 s'engager : ça fait partie du boulot
+  M("b", 1153.4, 1162.4, "serre", [1157.8]),    # m04 s'engager : ça fait partie du boulot
  ], ["à fond", "cardio boxing", "circuit training", "m'éclatait", "jamais rechigné", "dépannes", "s'engager",
      "partie du boulot"],
  broll=[{"src": SG, "de": 24.0, "vf": crop(.45), "morceau": 1, "at": 1100.0, "dur": 1.6},   # « cardio boxing »

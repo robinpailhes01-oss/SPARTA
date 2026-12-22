@@ -48,86 +48,110 @@
   {
    "prise": "a",
    "in": 104.7,
-   "out": 106.5,
+   "out": 106.75,
    "qui": "L",
    "cadrage": "serre"
   },
   {
    "prise": "wa",
    "in": 60.9,
+   "out": 62.55,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "a",
+   "in": 64.4,
    "out": 65.6,
-   "qui": "L",
-   "cadrage": "large",
-   "flips": [
-    63.3
-   ]
-  },
-  {
-   "prise": "a",
-   "in": 66.7,
-   "out": 71.8,
-   "qui": "L",
-   "cadrage": "serre",
-   "flips": [
-    70.5
-   ]
-  },
-  {
-   "prise": "a",
-   "in": 72.1,
-   "out": 76.45,
-   "qui": "L",
-   "cadrage": "large",
-   "texte": "Nouvelles attentes clients, méthodes, outils, évolution réglementaire, votre projet doit évoluer avec vos compétences."
-  },
-  {
-   "prise": "wa",
-   "in": 107.3,
-   "out": 114.8,
-   "qui": "L",
-   "cadrage": "serre",
-   "flips": [
-    111.4
-   ],
-   "texte": "Une mauvaise logique, ce serait une logique un peu opportuniste. Je fais une formation Pilates ou kettlebell parce que j'ai vu sur Instagram que c'était la mode en ce moment."
-  },
-  {
-   "prise": "a",
-   "in": 116.2,
-   "out": 125.9,
    "qui": "L",
    "cadrage": "serre"
   },
   {
    "prise": "a",
+   "in": 66.7,
+   "out": 68.0,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "a",
+   "in": 68.4,
+   "out": 69.15,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "a",
+   "in": 70.45,
+   "out": 71.8,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "a",
+   "in": 72.1,
+   "out": 76.8,
+   "qui": "L",
+   "cadrage": "serre",
+   "texte": "Nouvelles attentes clients, méthodes, outils, évolution réglementaire, votre projet doit évoluer avec vos compétences."
+  },
+  {
+   "prise": "wa",
+   "in": 107.65,
+   "out": 108.85,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "wa",
+   "in": 109.25,
+   "out": 114.8,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    111.4
+   ]
+  },
+  {
+   "prise": "a",
+   "in": 116.2,
+   "out": 126.3,
+   "qui": "L",
+   "cadrage": "large"
+  },
+  {
+   "prise": "a",
    "in": 127.1,
+   "out": 127.7,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "a",
+   "in": 128.05,
    "out": 129.95,
    "qui": "L",
-   "cadrage": "large",
-   "flips": [
-    128.6
-   ]
+   "cadrage": "large"
   }
  ],
  "broll": [],
  "schemas": [
   {
    "type": "flow",
-   "morceau": 5,
+   "morceau": 9,
    "at": 116.3,
-   "dur": 9.5,
+   "dur": 9.9,
    "titre": "BONNE LOGIQUE",
+   "echelle": 0.62,
    "etapes": [
     [
      "Un projet à 3 ans"
     ],
     [
-     "La compétence",
-     "qui manque"
+     "La compétence qui manque"
     ],
     [
-     "La certification",
-     "adaptée"
+     "La certification adaptée"
     ]
    ],
    "temps": [
@@ -140,12 +164,12 @@
  "edl": {
   "cap_style": "epure",
   "cap_max_chars": 26,
-  "sch_plein": true,
+  "sch_plein": false,
   "end_card": {
-   "logo": "assets/brand/logo_or_blanc.png",
-   "dur": 2.4,
-   "cta": "DEMANDE LE **PROGRAMME**"
+   "logo": "assets/brand/logo_academie_or_blanc.png",
+   "dur": 2.4
   },
+  "sch_haut": true,
   "keywords": [
    "la compétence",
    "la formation",

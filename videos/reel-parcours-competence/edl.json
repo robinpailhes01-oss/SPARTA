@@ -7,7 +7,7 @@
   {
    "id": "m00",
    "in": 104.7,
-   "out": 106.5,
+   "out": 106.75,
    "src": "assets/fc/m00.mp4",
    "src_offset": 104.4,
    "origin": "50% 27%",
@@ -18,37 +18,31 @@
   {
    "id": "m01",
    "in": 2060.9,
-   "out": 2065.6,
+   "out": 2062.55,
    "src": "assets/fc/m01.mp4",
    "src_offset": 2060.6,
    "origin": "69% 27%",
    "tight_scale": 1.6,
    "wide_scale": 1.0,
-   "cadrage": "large",
-   "flips": [
-    2063.3
-   ]
+   "cadrage": "large"
   },
   {
    "id": "m02",
-   "in": 66.7,
-   "out": 71.8,
+   "in": 64.4,
+   "out": 65.6,
    "src": "assets/fc/m02.mp4",
-   "src_offset": 66.4,
+   "src_offset": 64.1,
    "origin": "50% 27%",
    "tight_scale": 1.3,
    "wide_scale": 1.0,
-   "cadrage": "serre",
-   "flips": [
-    70.5
-   ]
+   "cadrage": "serre"
   },
   {
    "id": "m03",
-   "in": 72.1,
-   "out": 76.45,
+   "in": 66.7,
+   "out": 68.0,
    "src": "assets/fc/m03.mp4",
-   "src_offset": 71.8,
+   "src_offset": 66.4,
    "origin": "50% 27%",
    "tight_scale": 1.3,
    "wide_scale": 1.0,
@@ -56,10 +50,54 @@
   },
   {
    "id": "m04",
-   "in": 2107.3,
-   "out": 2114.8,
+   "in": 68.4,
+   "out": 69.15,
    "src": "assets/fc/m04.mp4",
-   "src_offset": 2107.0,
+   "src_offset": 68.1,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m05",
+   "in": 70.45,
+   "out": 71.8,
+   "src": "assets/fc/m05.mp4",
+   "src_offset": 70.15,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m06",
+   "in": 72.1,
+   "out": 76.8,
+   "src": "assets/fc/m06.mp4",
+   "src_offset": 71.8,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "serre"
+  },
+  {
+   "id": "m07",
+   "in": 2107.65,
+   "out": 2108.85,
+   "src": "assets/fc/m07.mp4",
+   "src_offset": 2107.35,
+   "origin": "69% 27%",
+   "tight_scale": 1.6,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m08",
+   "in": 2109.25,
+   "out": 2114.8,
+   "src": "assets/fc/m08.mp4",
+   "src_offset": 2108.95,
    "origin": "69% 27%",
    "tight_scale": 1.6,
    "wide_scale": 1.0,
@@ -69,29 +107,37 @@
    ]
   },
   {
-   "id": "m05",
+   "id": "m09",
    "in": 116.2,
-   "out": 125.9,
-   "src": "assets/fc/m05.mp4",
+   "out": 126.3,
+   "src": "assets/fc/m09.mp4",
    "src_offset": 115.9,
+   "origin": "50% 27%",
+   "tight_scale": 1.3,
+   "wide_scale": 1.0,
+   "cadrage": "large"
+  },
+  {
+   "id": "m10",
+   "in": 127.1,
+   "out": 127.7,
+   "src": "assets/fc/m10.mp4",
+   "src_offset": 126.8,
    "origin": "50% 27%",
    "tight_scale": 1.3,
    "wide_scale": 1.0,
    "cadrage": "serre"
   },
   {
-   "id": "m06",
-   "in": 127.1,
+   "id": "m11",
+   "in": 128.05,
    "out": 129.95,
-   "src": "assets/fc/m06.mp4",
-   "src_offset": 126.8,
+   "src": "assets/fc/m11.mp4",
+   "src_offset": 127.75,
    "origin": "50% 27%",
    "tight_scale": 1.3,
    "wide_scale": 1.0,
-   "cadrage": "large",
-   "flips": [
-    128.6
-   ]
+   "cadrage": "large"
   }
  ],
  "broll": [],
@@ -99,19 +145,17 @@
   {
    "type": "flow",
    "at": 116.3,
-   "dur": 9.5,
+   "dur": 9.9,
    "titre": "BONNE LOGIQUE",
    "etapes": [
     [
      "Un projet à 3 ans"
     ],
     [
-     "La compétence",
-     "qui manque"
+     "La compétence qui manque"
     ],
     [
-     "La certification",
-     "adaptée"
+     "La certification adaptée"
     ]
    ],
    "temps": [
@@ -119,7 +163,8 @@
     122.4,
     124.8
    ],
-   "seg": "m05"
+   "seg": "m09",
+   "echelle": 0.62
   }
  ],
  "punch": {
@@ -129,11 +174,12 @@
  },
  "cap_style": "epure",
  "cap_max_chars": 26,
- "sch_plein": true,
+ "sch_plein": false,
  "end_card": {
   "logo": "assets/brand/logo_academie_or_blanc.png",
   "dur": 2.4
  },
+ "sch_haut": true,
  "keywords": [
   "la compétence",
   "la formation",

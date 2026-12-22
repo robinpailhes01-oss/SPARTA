@@ -109,7 +109,7 @@
   {
    "prise": "b",
    "in": 973.3,
-   "out": 976.25,
+   "out": 976.95,
    "qui": "L",
    "cadrage": "large",
    "flips": [
@@ -160,9 +160,8 @@
   "cap_max_chars": 26,
   "sch_plein": true,
   "end_card": {
-   "logo": "assets/brand/logo_or_blanc.png",
-   "dur": 2.4,
-   "cta": "DEMANDE LE **PROGRAMME**"
+   "logo": "assets/brand/logo_academie_or_blanc.png",
+   "dur": 2.4
   },
   "keywords": [
    "hyper chiant",

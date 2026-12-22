@@ -57,7 +57,7 @@
   {
    "id": "m04",
    "in": 2296.6,
-   "out": 2303.95,
+   "out": 2305.85,
    "src": "assets/fc/m04.mp4",
    "src_offset": 2296.3,
    "origin": "69% 27%",
@@ -74,7 +74,7 @@
   {
    "type": "bars",
    "at": 421.2,
-   "dur": 5.3,
+   "dur": 7.0,
    "titre": "TA NOTE EN TECHNIQUE",
    "lignes": [
     [
@@ -89,8 +89,8 @@
     ]
    ],
    "temps": [
-    421.8,
-    425.8
+    421.6,
+    423.6
    ],
    "seg": "m03"
   }

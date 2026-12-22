@@ -13,7 +13,7 @@ OFF = {"t": 0, "w": 1000}
 AC, SG = "rushes/coaching/action1.mp4", "rushes/coaching/smallgroup.mp4"
 def crop(cx): return f"crop=608:1080:{int(min(max(cx * 1920 - 304, 0), 1312))}:0,"
 EDL = {"cap_style": "epure", "cap_max_chars": 26, "sch_plein": True,
-       "end_card": {"logo": "assets/brand/logo_or_blanc.png", "dur": 2.4, "cta": "DEMANDE LE **PROGRAMME**"}}
+       "end_card": {"logo": "assets/brand/logo_academie_or_blanc.png", "dur": 2.4}}
 def M(p, a, b, cad, flips=None, texte=None):
     d = {"prise": p, "in": a, "out": b, "qui": "L", "cadrage": cad}
     if flips: d["flips"] = flips
@@ -39,7 +39,7 @@ reel("reel-mindset-le-pire", "On imagine toujours le pire", [
   M("t", 116.6, 121.3, "large"),                 # m03 à l'arrivée, même pas un dixième
   M("w", 133.2, 136.4, "serre"),                 # m04 combien de fois le pire s'est passé ?
   M("t", 94.5, 99.5, "serre", [97.8]),          # m05 le trac sur scène : il part jamais, il s'atténue
-  M("t", 100.3, 102.95, "large"),                # m06 tu banalises, elle devient normale
+  M("t", 100.3, 103.45, "large"),                # m06 tu banalises, elle devient normale
   M("w", 104.5, 107.5, "serre"),                 # m07 t'as moins peur de l'inconnu
  ], ["le pire", "des films", "50 000 scénarios", "insomnies", "un dixième", "le trac", "s'atténue", "normale", "l'inconnu"],
  schemas=[{"type": "vs", "morceau": 3, "at": 116.7, "dur": 4.5, "titre": "TA TÊTE VS LA RÉALITÉ",
@@ -78,7 +78,7 @@ reel("reel-mindset-excuses", "Les excuses de tes clients", [
 
 # R9 — la limite du coaching : prendre ses responsabilités.
 reel("reel-mindset-responsabilite", "La limite du coaching", [
-  M("t", 332.45, 336.95, "serre", [335.8]),     # m00 hook : si tu mets pas d'actions en place, je ne peux plus rien pour toi
+  M("t", 332.45, 337.40, "serre", [335.8]),     # m00 hook : si tu mets pas d'actions en place, je ne peux plus rien pour toi
   M("w", 347.1, 349.5, "large"),                 # m01 le problème persiste… on n'en parle plus
   M("t", 349.9, 355.1, "serre"),                 # m02 soit tu changes, soit tu acceptes de rester
   M("t", 362.4, 370.4, "large", [365.0, 369.2]),# m03 si tu n'es pas prêt à péter le blocage, je suis limité
