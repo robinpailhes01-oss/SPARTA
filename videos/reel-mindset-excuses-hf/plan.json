@@ -1,0 +1,142 @@
+{
+ "fps": 30,
+ "modele": "large-v3",
+ "prises": {
+  "t": "rushes/interventions/mindset.mov",
+  "w": "rushes/interventions/mindset.mov"
+ },
+ "vf": {
+  "t": "crop=1080:1920:860:500,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4",
+  "w": "scale=1080:1920:flags=lanczos,zscale=t=linear:npl=203,format=gbrpf32le,zscale=p=bt709,tonemap=tonemap=hable:desat=0,zscale=t=bt709:m=bt709:r=tv,format=yuv420p,fps=30,unsharp=5:5:0.4"
+ },
+ "cadres": {
+  "t": {
+   "L": {
+    "origin": "50% 27%",
+    "tight_scale": 1.3,
+    "wide_scale": 1.0
+   }
+  },
+  "w": {
+   "L": {
+    "origin": "66% 27%",
+    "tight_scale": 1.6,
+    "wide_scale": 1.0
+   }
+  }
+ },
+ "title": "Les excuses de tes clients — Sparta Académie",
+ "morceaux": [
+  {
+   "prise": "t",
+   "in": 1049.3,
+   "out": 1051.95,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1050.8
+   ],
+   "texte": "Arrête de parler, fais. Ce genre de phrase, ça ne marche jamais."
+  },
+  {
+   "prise": "w",
+   "in": 969.25,
+   "out": 973.45,
+   "qui": "L",
+   "cadrage": "large",
+   "flips": [
+    971.3
+   ],
+   "texte": "Ils ont toujours un truc pour dire qu'ils font péter l'entraînement parce qu'ils sont pas en forme, ils se cherchent tout le temps des excuses."
+  },
+  {
+   "prise": "t",
+   "in": 979.5,
+   "out": 985.6,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    982.5
+   ]
+  },
+  {
+   "prise": "t",
+   "in": 1030.5,
+   "out": 1034.45,
+   "qui": "L",
+   "cadrage": "serre"
+  },
+  {
+   "prise": "w",
+   "in": 1034.85,
+   "out": 1039.45,
+   "qui": "L",
+   "cadrage": "serre",
+   "texte": "Donc si tu lui dis maintenant, arrête de parler, agis. Ouais, mais il a un point de blocage, il ne peut pas."
+  },
+  {
+   "prise": "t",
+   "in": 1041.9,
+   "out": 1045.9,
+   "qui": "L",
+   "cadrage": "serre",
+   "flips": [
+    1043.4
+   ],
+   "texte": "C'est trouver le point de blocage qui fait que, pourquoi, il parle et il n'agit pas."
+  }
+ ],
+ "broll": [
+  {
+   "src": "rushes/coaching/smallgroup.mp4",
+   "de": 12.0,
+   "vf": "crop=608:1080:656:0,",
+   "morceau": 2,
+   "at": 983.3,
+   "dur": 1.9
+  }
+ ],
+ "schemas": [
+  {
+   "type": "flow",
+   "morceau": 3,
+   "at": 1030.6,
+   "dur": 3.9,
+   "titre": "ENTRE LES DEUX",
+   "etapes": [
+    [
+     "Parler"
+    ],
+    [
+     "Point de blocage"
+    ],
+    [
+     "Agir"
+    ]
+   ],
+   "temps": [
+    1032.2,
+    1033.7,
+    1034.1
+   ]
+  }
+ ],
+ "edl": {
+  "cap_style": "epure",
+  "cap_max_chars": 26,
+  "sch_plein": true,
+  "end_card": {
+   "logo": "assets/brand/logo_or_blanc.png",
+   "dur": 2.4,
+   "cta": "DEMANDE LE **PROGRAMME**"
+  },
+  "keywords": [
+   "ça ne marche jamais",
+   "des excuses",
+   "trouver des solutions",
+   "point de blocage",
+   "il ne peut pas",
+   "n'agit pas"
+  ]
+ }
+}
