@@ -57,3 +57,4 @@
 - Mindset 4 et 6, Parcours 4 et 6, Polo 1 : validés par Robin.
 - Test Higgsfield sur Mindset « excuses » : dans rushes/finis/tests/, en attente de l'avis de Robin. 40 crédits restants.
 - Source Parcours pro re-téléchargée dans rushes/interventions/parcours.mov (copie de Lucas).
+- 23/12 : Parcours 1 refait (« ça m'éclatait » en entier). Robin valide le reste. Les 42 vidéos lui ont été renvoyées, triées par série, pour qu'il les mette dans le Drive « Montage fini ».

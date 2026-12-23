@@ -107,7 +107,7 @@ reel("reel-parcours-cours-vivants", "En règle et des cours qui plaisent", [
 # P5 — quand tu t'engages, tu le fais à fond.
 reel("reel-parcours-a-fond", "Tu le fais à fond", [
   M("b", 1117.3, 1121.65, "serre", [1119.6]),    # m00 hook
-  M("wb", 1099.6, 1107.5, "large", [1104.3]),    # m01 cardio boxing, circuit training : ça m'éclatait
+  M("wb", 1099.6, 1107.82, "large", [1104.3]),    # m01 cardio boxing, circuit training : ça m'éclatait
   M("b", 1114.5, 1115.35, "serre"),               # m02 j'ai jamais rechigné
   M("wb", 1138.1, 1149.35, "serre", [1142.0]),   # m03 le patron te demande de dépanner un cours de 20
   M("b", 1153.4, 1162.4, "serre", [1157.8]),    # m04 s'engager : ça fait partie du boulot
